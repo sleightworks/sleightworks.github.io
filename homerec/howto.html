@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使い方 - HomeRec</title>
+<meta name="description" content="HomeRec の使い方: 最初の準備、レコーダーの登録、番組表と録画予約、録画一覧、外からのリモート予約の準備、ホーム画面。">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="../assets/homerec-icon.png" alt="" width="32" height="32">HomeRec</a>
+  <nav>
+    <a href="./">紹介</a>
+    <a href="howto.html" aria-current="page">使い方</a>
+    <a href="faq.html">よくある質問</a>
+    <a href="tester.html">テスター募集</a>
+    <a href="contact.html">お問い合わせ</a>
+  </nav>
+  <a class="maker" href="../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
+</div></header>
+<main>
+  <h1>使い方</h1>
+  <p class="lead">はじめての方は、上から順に進めてください。くわしい説明は、見出しを押すと開きます。</p>
+
+  <h2>1. 最初の準備</h2>
+  <ol class="steps">
+    <li>スマホ（またはタブレット）を、レコーダーと同じ家の Wi-Fi につなぎます</li>
+    <li>Google Play から HomeRec を入れて、開きます（テスト中は、<a href="tester.html">テスターの参加</a>が必要です）</li>
+    <li>「付近のデバイスの検出、接続、相対位置の特定を HomeRec に許可しますか？」と出たら、「許可」を押します（家のレコーダー・テレビを探すために使います）</li>
+  </ol>
+  <figure class="phone"><img src="../assets/shots/perm-nearby.jpg" alt="付近のデバイスの許可の画面" loading="lazy"><span class="dev">開発中</span></figure>
+
+  <h2>2. レコーダーを登録する</h2>
+  <ol class="steps">
+    <li>設定（右上の歯車）→「機器登録・設定」を開きます</li>
+    <li>右上の ＋ を押すと、家のレコーダー・テレビを探します</li>
+    <li>見つかった機器を押して登録します。名前と色を付けておくと、予約の印で見分けやすくなります</li>
+  </ol>
+  <details><summary>見つからないとき</summary>
+    <ul>
+      <li>レコーダーの電源が「切」（待機中）でも、ネットワークから起こせる設定なら見つかります。見つからないときは、一度レコーダーの電源を入れてから探してください</li>
+      <li>スマホとレコーダーが同じ Wi-Fi（同じルーター）につながっているかを確かめてください</li>
+    </ul>
+  </details>
+
+  <section class="card highlight">
+    <h3><span class="badge">おすすめ</span>機器ごとに、名前・アイコンの色・録画モード</h3>
+    <div class="shots">
+      <figure class="phone"><img src="../assets/shots/6-device-edit.jpg" alt="機器の設定の画面" loading="lazy"><span class="dev">開発中</span></figure>
+      <figure class="phone"><img src="../assets/shots/8-devices.jpg" alt="機器の一覧（状態つき）" loading="lazy"><span class="dev">開発中</span></figure>
+    </div>
+    <p>設定 →「機器登録」で機器を押すと、<strong>名前・アイコンの色・選べる録画モード</strong>を変えられます。
+      「リビングのレコーダー」「寝室のテレビ」のように名前と色を付けると、予約一覧・録画一覧・リモコンで、どの機器か一目で分かります。</p>
+    <p>機器の一覧の右上の ⓘ を押すと、電源・HDD の残り・録画した番組の数などの状態も見られます。</p>
+    <p class="note">録画モードは、お使いのレコーダーの説明書にあるものだけを選んでください。予約の画面に、選んだものが出ます。</p>
+  </section>
+
+  <h2>3. 番組表から録画予約</h2>
+  <ol class="steps">
+    <li>下のメニューの「番組表」を開きます。上の「地デジ ▾」で放送の種類を切り替えます</li>
+    <li>番組を押すと、くわしい内容が出ます。「録画予約」を押します</li>
+    <li>レコーダー・録画モード・録画先・毎回録画を選んで、予約します</li>
+  </ol>
+  <figure class="phone"><img src="../assets/shots/2-guide.jpg" alt="番組表の画面" loading="lazy"><span class="dev">開発中</span></figure>
+  <details><summary>予約の確かめ方・変え方</summary>
+    <p>下のメニューの「録画メニュー」→「予約一覧」で確かめられます。行を押すと、変更・取り消しができます。右上の ⋮ から、並べ替え・ジャンルでまとめて表示・まとめて削除ができます。</p>
+  </details>
+
+  <h2>4. 録画を見る・整理する</h2>
+  <p>「録画メニュー」→「録画一覧」で、レコーダーの録画を見られます。番組ごとのまとめ表示、削除・保護、重複した録画を探す、などができます。</p>
+
+  <h2>5. ホーム画面</h2>
+  <p>放送中・新番組・ジャンルなどをタブで切り替えて眺められます。右上の ✎ で、タブとチャンネルの並べ替え・出す/出さないを選べます。</p>
+  <details><summary>お気に入り番組表・番組リマインダーの作り方</summary>
+    <ol class="steps">
+      <li>「検索」で言葉を入れ、必要なら「詳細」で条件（出演者だけ、[新] だけなど）を選びます</li>
+      <li>「この条件で… ▾」を押し、「お気に入り番組表を作る」（ホームのタブになる）か「番組リマインダーを作る」（見つけたら通知）を選びます</li>
+    </ol>
+  </details>
+
+  <h2>6. 外からのリモート予約（使う人だけ）</h2>
+  <p>家に置いておくもう 1 台の Android 端末（スマホ・タブレット）を「家の中継」にします。準備は、2 台の端末で画面に沿って数回ボタンを押すだけです（家の中で、5 分ほど）。</p>
+  <details><summary>しくみの図（外の端末・Google ドライブ・家の中継・レコーダーのやり取り）</summary>
+  <figure class="diagram">
+    <svg viewBox="0 0 360 600" role="img" aria-labelledby="remote-fig-title">
+      <title id="remote-fig-title">外からのリモート予約のしくみ。外の端末と家の中継は、Google ドライブを通してやり取りし、家の中継がレコーダーに予約する</title>
+      <defs>
+        <marker id="ah-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#d84332"/></marker>
+        <marker id="ah-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f6fbf"/></marker>
+      </defs>
+      <text x="20" y="18" font-size="12" fill="#555">外出先</text>
+      <rect x="20" y="26" width="320" height="64" rx="12" fill="#fff" stroke="#bbb" stroke-width="1.5"/><text x="180" y="54.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">外の端末</text><text x="180" y="74.0" text-anchor="middle" font-size="11.5" fill="#555">持ち歩くスマホ（何台でも）</text>
+      <line x1="62" y1="90" x2="62" y2="168" stroke="#d84332" stroke-width="3" marker-end="url(#ah-r)"/><text x="74" y="122.0" font-size="12" fill="#d84332" font-weight="700">① 予約を置く</text>
+      <line x1="298" y1="170" x2="298" y2="92" stroke="#1f6fbf" stroke-width="3" marker-end="url(#ah-b)"/><text x="286" y="148.0" text-anchor="end" font-size="12" fill="#1f6fbf" font-weight="700">⑥ 結果が届き、更新</text>
+      <rect x="20" y="170" width="320" height="70" rx="12" fill="#fff8e1" stroke="#e0b84a" stroke-width="1.5"/><text x="180" y="201.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">Google ドライブ</text><text x="180" y="221.0" text-anchor="middle" font-size="11.5" fill="#555">このアプリだけが使う場所・中身は暗号化</text>
+      <rect x="8" y="282" width="344" height="300" rx="16" fill="none" stroke="#d84332" stroke-width="1.5" stroke-dasharray="6 5"/>
+      <line x1="62" y1="240" x2="62" y2="318" stroke="#d84332" stroke-width="3" marker-end="url(#ah-r)"/><text x="74" y="272.0" font-size="12" fill="#d84332" font-weight="700">② 受け取る</text>
+      <line x1="298" y1="320" x2="298" y2="242" stroke="#1f6fbf" stroke-width="3" marker-end="url(#ah-b)"/><text x="286" y="298.0" text-anchor="end" font-size="12" fill="#1f6fbf" font-weight="700">⑤ 結果・番組表を置く</text>
+      <rect x="20" y="320" width="320" height="70" rx="12" fill="#fff" stroke="#bbb" stroke-width="1.5"/><text x="180" y="351.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">家の中継</text><text x="180" y="371.0" text-anchor="middle" font-size="11.5" fill="#555">家に置くスマホ・タブレット（1 台）</text>
+      <line x1="62" y1="390" x2="62" y2="478" stroke="#d84332" stroke-width="3" marker-end="url(#ah-r)"/><text x="74" y="427.0" font-size="12" fill="#d84332" font-weight="700">③ 予約する</text>
+      <line x1="298" y1="480" x2="298" y2="392" stroke="#1f6fbf" stroke-width="3" marker-end="url(#ah-b)"/><text x="286" y="453.0" text-anchor="end" font-size="12" fill="#1f6fbf" font-weight="700">④ 結果・一覧を読む</text>
+      <rect x="20" y="480" width="320" height="64" rx="12" fill="#fff" stroke="#bbb" stroke-width="1.5"/><text x="180" y="508.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">BD レコーダー</text><text x="180" y="528.0" text-anchor="middle" font-size="11.5" fill="#555">家の Wi-Fi・LAN につながっている</text>
+      <text x="20" y="574" font-size="12" fill="#d84332" font-weight="700">家の中（Wi-Fi）</text>
+    </svg>
+  </figure>
+  <ol class="flow">
+    <li><span class="r">① 外の端末</span>で予約すると、予約の内容を暗号化して Google ドライブに置きます</li>
+    <li><span class="r">② 家の中継</span>が、決めた間隔（標準は 30 分ごと）でドライブを見に行き、予約を受け取ります</li>
+    <li><span class="r">③ 家の中継</span>が、家の中からレコーダーに予約します（ふつうの予約と同じ）</li>
+    <li><span class="b">④ 家の中継</span>が、予約の結果と、予約一覧・録画一覧を読みます。毎日決めた時刻（標準は 3:00）には、番組表も読みます</li>
+    <li><span class="b">⑤ 家の中継</span>が、結果と番組表・一覧を暗号化して、ドライブに置きます</li>
+    <li><span class="b">⑥ 外の端末</span>に結果が届くと、予約一覧が更新されます。外でも、家の中継が置いた番組表・一覧を見られます</li>
+  </ol>
+  <p class="note">外の端末と家の中継は、直接はつながりません。予約がレコーダーに入るまで、家の中継がドライブを見に行く間隔（標準は 30 分）だけかかることがあります。ドライブの中身は、登録した端末でしか開けません。</p>
+  </details>
+  <details><summary>準備の手順</summary>
+    <ol class="steps">
+      <li><strong>家に置く端末</strong>: 設定 →「待機予約・リモート予約設定」で、この端末の役の「家の中継」を選び、「Google ドライブ連携を有効にする」を押して Google アカウントを選びます</li>
+      <li><strong>持ち歩く端末</strong>: 同じ画面で「外の端末」を選び、<strong>家の中継と同じ Google アカウント</strong>で連携します</li>
+      <li><strong>つなぐ</strong>: 家の中継で「QR を出す」を押し、持ち歩く端末の「QR を読み取る」で読み取ります。「登録しました」と出たら終わりです</li>
+    </ol>
+    <div class="shots">
+      <figure class="phone"><img src="../assets/shots/r1-relay.jpg" alt="家の中継の設定の画面" loading="lazy"><span class="dev">開発中</span><figcaption>① 家に置く端末：「家の中継」を選んで連携</figcaption></figure>
+      <figure class="phone"><img src="../assets/shots/r2-outside.jpg" alt="外の端末の設定の画面" loading="lazy"><span class="dev">開発中</span><figcaption>② 持ち歩く端末：「外の端末」を選んで連携</figcaption></figure>
+      <figure class="phone"><img src="../assets/shots/r3-qr.jpg" alt="ペアリングの QR の画面" loading="lazy"><span class="dev">開発中</span><figcaption>③ 家の中継の QR を読み取る</figcaption></figure>
+    </div>
+    <p class="note">QR を読み取れないときは、QR の下に出る 8 けたの登録番号を、持ち歩く端末の「登録番号を入力」で入れても登録できます。写真の名前・アカウント・QR は見本です。</p>
+    <p class="note">家の中継の端末は、電源につないだままにしておくのがおすすめです。</p>
+  </details>
+
+  <h2>7. 自動更新（番組表・予約一覧・録画一覧）</h2>
+  <p>設定 →「自動更新」で、番組表・予約一覧・録画一覧を決めた時刻に自動で取り込みます。番組表は毎晩 2 時ごろに新しくなるので、3:00 がおすすめです。</p>
+
+  <h2>8. リモコン</h2>
+  <p>下のメニューの「リモコン」で、上に並んだ機器から、操作するレコーダー・テレビを選びます。</p>
+  <ul>
+    <li>十字キー・音量は、長押しで続けて送れます</li>
+    <li>テレビを選ぶと「アプリ・入力」のタブが出ます。アプリの起動・入力の切り替えには、テレビの登録（テレビの画面に出る 4 けたの番号）が要ります</li>
+    <li>テレビを選んで「録画」を押すと、テレビが映している番組の予約の画面が開きます（初めはレコーダーが選ばれています。テレビにも選び直せます）。閉じるとリモコンに戻ります</li>
+    <li>レコーダーを選ぶと「プレーヤー」のタブが出ます。再生中の録画の題名・位置・チャプターを見ながら操作できます（下の 10.）</li>
+    <li>お使いの機種で使えないボタンは、右上のつまみ（リモコン設定）で消せます。テレビが何台かあるときは、音量を送るテレビも選べます</li>
+  </ul>
+
+  <h2>9. テレビの USB HDD（対応したブラビアだけ）</h2>
+  <ul>
+    <li>テレビを登録すると、テレビの録画が録画一覧に出ます（保護・削除ができます）</li>
+    <li>番組表で予約するときに、機器をテレビにすると、テレビに予約できます（録画モードは DR だけ）</li>
+    <li>テレビの電源が切れていると、機種によっては「電源を入れますか？」と聞きます。テレビへの予約は、家の中からだけできます</li>
+  </ul>
+
+  <h2>10. 録画の再生とプレーヤー</h2>
+  <p>録画一覧で録画を開き、下の「▶ 再生」を押すと、レコーダーが続きの位置から再生を始め、画面の下がプレーヤーになります。</p>
+  <ul>
+    <li>レコーダーの電源が切れていれば「電源を入れて再生しますか？」と聞きます。電源が入ると、テレビもブラビアリンクで一緒につきます（映らないときは、テレビの入力をレコーダーに切り替えてください）</li>
+    <li>シークバーを動かして離すと、その位置へ飛びます。一時停止・停止・前後のチャプター・10 秒戻し・15 秒送りもできます</li>
+    <li>プレーヤーのリモコンの印で、リモコンの画面へ移れます。戻ると、プレーヤーに戻ります</li>
+    <li>レコーダーのリモコン（物理）で再生を始めた録画も、HomeRec のリモコンの「プレーヤー」のタブで操作できます</li>
+  </ul>
+
+  <p class="note">わからないことは、<a href="faq.html">よくある質問</a>か<a href="contact.html">お問い合わせ</a>へ。</p>
+</main>
+<footer class="site-footer"><div class="inner">
+  <a href="privacy.html">プライバシーポリシー</a> ・ <a href="contact.html">お問い合わせ</a> ・ <a href="../">sleightworks のアプリ</a><br>
+  HomeRec は個人の開発者が作っている非公式のアプリで、Sony グループとは関係ありません。「Sony」「BRAVIA」「Video &amp; TV SideView」は Sony グループの商標です。<br>
+  © sleightworks
+</div></footer>
+</body>
+</html>

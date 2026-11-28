@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" role="img" aria-label="sleightworks">
+  <title>sleightworks</title>
+  <!-- しるし: 少しずらして重ねた 2 枚のカード（sleight = 手さばき）。手前のカードに、きらめき -->
+  <g transform="translate(4 4)">
+    <rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/>
+    <rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/>
+    <path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" fill="var(--logo-spark, #ffffff)"/>
+  </g>
+  <!-- 文字: 線の太さを変えて、sleight は軽く、works は強く -->
+  <text x="50" y="32" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" letter-spacing=".5" fill="currentColor">
+    <tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan>
+  </text>
+</svg>

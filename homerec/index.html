@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeRec - 家の Sony の BD レコーダー・ブラビアを、スマホから</title>
+<meta name="description" content="HomeRec は、家の Sony の BD レコーダーとブラビアを、スマホ・タブレットから操作する非公式の Android アプリです。番組表・録画予約・録画一覧・リモコン・外からのリモート予約・テレビの USB HDD 録画。Video &amp; TV SideView の終了（2027年3月30日）に向けて、作者が自分で使うために作りました。">
+<meta property="og:title" content="HomeRec - 家の BD レコーダー・ブラビアをスマホから">
+<meta property="og:description" content="番組表・録画予約・リモコン・外からのリモート予約。SideView の終了に向けて作った、非公式のアプリです。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sleightworks.github.io/homerec/">
+<meta property="og:image" content="https://sleightworks.github.io/assets/og-homerec.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@sleightworks">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="../assets/homerec-icon.png" alt="" width="32" height="32">HomeRec</a>
+  <nav>
+    <a href="./" aria-current="page">紹介</a>
+    <a href="howto.html">使い方</a>
+    <a href="faq.html">よくある質問</a>
+    <a href="tester.html">テスター募集</a>
+    <a href="contact.html">お問い合わせ</a>
+  </nav>
+  <a class="maker" href="../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
+</div></header>
+<main>
+  <section class="hero">
+    <img class="hero-icon" src="../assets/homerec-icon-large.png" alt="HomeRec のアイコン" width="96" height="96">
+    <h1>家のレコーダーとテレビを、<br>スマホから。</h1>
+    <p class="lead">HomeRec（ホームレック）は、家の Sony の BD レコーダーとブラビアを、スマホ・タブレットから操作する Android アプリです。
+      番組表・録画予約・録画一覧・リモコン、そして外出先からの録画予約まで、1 つのアプリでできます。</p>
+    <div class="buttons">
+      <a class="button" href="tester.html">テスターに参加する</a>
+      <a class="button secondary" href="#features">できることを見る</a>
+    </div>
+    <p class="note"><strong>開発中です</strong>（Google Play のテスト版）。Sony とは関係の無い、個人の開発者が作っている<strong>非公式のアプリ</strong>です。</p>
+  </section>
+
+  <h2>作ったわけ</h2>
+  <p>毎日使っていた「Video &amp; TV SideView」が、2027 年 3 月 30 日に終わります。代わりになるアプリが見つからなかったので、作者が自分で使うために作り始めました。
+    「同じように困っている人にも使ってほしい」と思い、Google Play で公開する準備をしています。</p>
+  <div class="shots">
+    <figure class="phone"><img src="../assets/shots/1-home.jpg" alt="ホームの画面（赤・スマホ）" loading="lazy"><span class="dev">開発中</span></figure>
+    <figure class="phone"><img src="../assets/shots/4-titles-blue.jpg" alt="録画一覧の画面（青・スマホ）" loading="lazy"><span class="dev">開発中</span></figure>
+    <figure class="tablet"><img src="../assets/shots/7-tablet-guide.jpg" alt="番組表の画面（赤・タブレット）" loading="lazy"><span class="dev">開発中</span></figure>
+  </div>
+  <p class="note">画面の色は、赤・青から、好きな色に変えられます。タブレットでは、広い画面に合わせて表示します。写真は開発中のもので、作り物のデータ（体験モード）で撮っています。</p>
+
+  <h2 id="features">目玉の機能</h2>
+  <div class="cards">
+    <section class="card highlight">
+      <h3><span class="badge">目玉</span>外から録画予約（リモート予約）</h3>
+      <figure class="phone"><img src="../assets/shots/3-timers.jpg" alt="予約一覧の画面" loading="lazy"><span class="dev">開発中</span></figure>
+      <p>外出先から、番組表を見て録画予約。家に置いたもう 1 台のスマホ・タブレット（家の中継）が、家のレコーダーに予約を入れます。
+        <strong>パソコンやサーバーを用意する必要はありません。</strong></p>
+      <details><summary>しくみを詳しく</summary>
+        <p>家の中継と持ち歩く端末は、あなたの Google ドライブ（このアプリだけが使う場所）を通して、予約の内容と結果をやり取りします。
+          置くデータは暗号化していて、ほかの人やアプリからは読めません。開発者のサーバーも通りません。</p>
+        <p>家のレコーダーに届かないときは「待機予約」として端末にためておき、家の Wi-Fi につながったら自動で送ることもできます。</p>
+      </details>
+    </section>
+    <section class="card highlight">
+      <h3><span class="badge">目玉</span>録画の再生と、プレーヤー</h3>
+      <figure class="phone"><img src="../assets/shots/player.jpg" alt="プレーヤーの画面（録画を再生中）" loading="lazy"><span class="dev">開発中</span></figure>
+      <p>録画を選んで「再生」を押すと、レコーダーがテレビで再生し、スマホがプレーヤーになります。
+        <strong>シークバーで見たい場面まで一気に飛ばせる</strong>のは、物理リモコンにはできないことです。</p>
+      <details><summary>できることを詳しく</summary>
+        <ul>
+          <li>題名・いまの位置と長さ・チャプター（3/6 など）を見ながら、一時停止・停止・前後のチャプター・10 秒戻し・15 秒送り</li>
+          <li>レコーダーの電源が切れていれば「電源を入れて再生しますか？」と聞き、続きの位置から再生します（テレビもブラビアリンクで一緒につきます）</li>
+          <li>レコーダーのリモコンで再生を始めた録画も、リモコンの「プレーヤー」のタブに題名・位置・チャプターが出ます。USB HDD の録画も、ディスク（位置とチャプター）も</li>
+          <li>放送を見ているときは、いま受信している局と番組名が出ます</li>
+        </ul>
+      </details>
+    </section>
+    <section class="card highlight">
+      <h3><span class="badge">目玉</span>レコーダーとテレビのリモコン</h3>
+      <figure class="phone"><img src="../assets/shots/5-remote.jpg" alt="リモコンの画面" loading="lazy"><span class="dev">開発中</span></figure>
+      <p>レコーダーとブラビアを、スマホがリモコン代わりに。大きめの文字のボタンで、十字キー・音量は長押しで続けて送れます。ブラビアのアプリの起動や、入力の切り替えも 1 回押すだけ。</p>
+      <details><summary>できることを詳しく</summary>
+        <ul>
+          <li>テレビが何台あっても、音量を送るテレビを選べます</li>
+          <li>お使いの機種で使えないボタンは、リモコン設定で消せます</li>
+          <li>テレビを選んで「録画」を押すと、いま映っている番組の予約の画面が開きます。レコーダーにもテレビにも予約できます</li>
+          <li>レコーダーを選んでいるときは、「プレーヤー」のタブで再生中の録画を操作できます</li>
+        </ul>
+      </details>
+    </section>
+    <section class="card highlight">
+      <h3><span class="badge">目玉</span>番組リマインダー（見逃しを防ぐ通知）</h3>
+      <figure class="phone"><img src="../assets/shots/reminders.jpg" alt="番組リマインダーの一覧" loading="lazy"><span class="dev">開発中</span></figure>
+      <p>メーカーのサーバーからのおすすめは届かない代わりに、<strong>自分で決めた条件</strong>で、見逃したくない番組をお知らせします。
+        好きな出演者・シリーズの名前・「[新]」（新番組）などに当たる番組が番組表に新しく出たら、通知が届きます。</p>
+      <details><summary>できることを詳しく</summary>
+        <ul>
+          <li>条件は、検索と同じ形で作れます（キーワード・除く言葉・題名だけか出演者まで・[新][字][再] などの印・ジャンル・放送の種類・予約済みや録画済みを除く）</li>
+          <li>番組表を毎日自動で取り込んだあとに探し、一度知らせた番組は二度知らせません</li>
+          <li>通知を押すと当たった番組を見て、そのまま録画予約できます</li>
+        </ul>
+      </details>
+    </section>
+    <section class="card highlight">
+      <h3><span class="badge">目玉</span>ホーム画面と検索</h3>
+      <figure class="phone"><img src="../assets/shots/1-home-blue.jpg" alt="ホームの画面（青）" loading="lazy"><span class="dev">開発中</span></figure>
+      <p>放送中・新番組・ドラマ・アニメなどを、タブで切り替えて眺められます。検索は、番組表・予約・録画を<strong>まとめて</strong>探せます（出演者だけ、[新] だけ、なども）。</p>
+    </section>
+    <section class="card highlight">
+      <h3><span class="badge">目玉</span>自分好みに、見分けやすく</h3>
+      <figure class="phone"><img src="../assets/shots/6-device-edit.jpg" alt="機器の設定の画面" loading="lazy"><span class="dev">開発中</span></figure>
+      <p>画面の色（赤・青など）、アプリを開いたときの画面（ホーム・番組表・予約一覧・録画一覧・リモコン）を選べます。
+        レコーダーやテレビには、名前とアイコンの色を付けられるので、何台あっても、予約や録画がどの機器のものか一目で分かります。</p>
+    </section>
+  </div>
+
+  <h2>HomeRec のしくみ</h2>
+  <p>HomeRec は、<strong>レコーダーが受信して配っている番組表</strong>をもとに、番組表・予約・ホーム画面・検索・リマインダーを作っています。
+    メーカーのアプリのようなサーバーは使わないので、番組の写真やランキング・おすすめは出せません。</p>
+  <p>その代わりに、手元の番組表から「放送中」「新番組」「ドラマ」などのホーム画面を作ったり、好きな出演者や「[新]」を見つけて通知したり、番組表・予約・録画をまとめて探せるようにしたりと、工夫しています。
+    サーバーを使わないので、メーカーのサービスが終わっても、使い続けられます。</p>
+
+  <h2>できること（一覧）</h2>
+  <div class="table-wrap"><table>
+    <tr><th>機能</th><th>HomeRec</th><th>メモ</th></tr>
+    <tr><td>番組表（地デジ・BS・CS・BS4K）</td><td>○</td><td>レコーダーが受信した番組表を使います</td></tr>
+    <tr><td>録画予約（録画モード・録画先・毎回録画）</td><td>○</td><td>録画モードは、お使いの機種に合わせて選べます</td></tr>
+    <tr><td>予約の変更・取り消し・まとめて削除</td><td>○</td><td></td></tr>
+    <tr><td>外からの録画予約（リモート予約）</td><td>○</td><td>家に置くもう 1 台の端末と、Google アカウントを使います</td></tr>
+    <tr><td>録画一覧（保護・削除・番組ごとのまとめ）</td><td>○</td><td>本体の HDD・USB HDD</td></tr>
+    <tr><td>録画の再生とプレーヤー（シーク・チャプター・10 秒戻し・15 秒送り）</td><td>○</td><td>レコーダーに再生させて、テレビに映します。リモコンで始めた再生も操作できます</td></tr>
+    <tr><td>重複した録画を探す</td><td>○</td><td></td></tr>
+    <tr><td>検索（番組表・予約・録画をまとめて）</td><td>○</td><td>出演者だけ、[新] だけ、なども</td></tr>
+    <tr><td>おまかせ録画（キーワード録画）の条件</td><td>○</td><td>レコーダーの条件を、スマホから作る・変える</td></tr>
+    <tr><td>リモコン（レコーダー・テレビ）</td><td>○</td><td>テレビのアプリの起動・入力の切り替えも</td></tr>
+    <tr><td>テレビの USB HDD の録画・予約</td><td>○</td><td>USB HDD 録画に対応したブラビア</td></tr>
+    <tr><td>テレビで見ている番組を録画（リモコンの「録画」）</td><td>○</td><td></td></tr>
+    <tr><td>番組リマインダー（通知）</td><td>○</td><td>好きな出演者・「[新]」など、条件に当たる番組が番組表に出たら通知。見逃しを防げます</td></tr>
+    <tr><td>ウィジェット（レコーダーを起こす）</td><td>○</td><td>ホーム画面から 1 回押すだけ</td></tr>
+    <tr><td>体験モード</td><td>○</td><td>レコーダーが無くても、作り物のデータで触れます</td></tr>
+    <tr><td>画面の色・アプリを開いたときの画面・機器ごとの名前と色</td><td>○</td><td>リモコンを最初に開くこともできます</td></tr>
+    <tr><td>複数のレコーダー・タブレットの広い画面・英語の表示</td><td>○</td><td></td></tr>
+    <tr><td>録画をスマホで見る（宅内・外出先の視聴）</td><td>×</td><td>下の「録画を見るには」をご覧ください</td></tr>
+    <tr><td>ランキング・おすすめ（メーカーのサーバーの情報）</td><td>×</td><td>代わりに、手元の番組表から作るホーム画面があります</td></tr>
+  </table></div>
+  <p class="note">SideView に無かった機能: シークできるプレーヤー、アプリを開いたときの画面を選べる（リモコンも）、番組リマインダー、手元の番組表から作るホーム画面、機器ごとの名前とアイコンの色、テレビで見ている番組を録画、検索の強化など。</p>
+
+  <h2>録画を見るには</h2>
+  <p>HomeRec には、<strong>録画をスマホで再生する機能はありません</strong>（録画の配信は著作権の保護のしくみの中にあり、個人のアプリでは扱えないためです）。
+    スマホで見たいときは、DiXiM Play などの再生アプリをお使いください。</p>
+  <p>レコーダーが節電の待機中だと、再生アプリからつながらないことがあります。HomeRec のウィジェットを押すとレコーダーを起こせるので、再生アプリと組み合わせて使えます。</p>
+  <div class="shots">
+    <figure class="phone"><img src="../assets/shots/widget-red.jpg" alt="ホーム画面のウィジェット（赤）" loading="lazy"><span class="dev">開発中</span></figure>
+    <figure class="phone"><img src="../assets/shots/widget-blue.jpg" alt="ホーム画面のウィジェット（青）" loading="lazy"><span class="dev">開発中</span></figure>
+  </div>
+  <p class="note">ホーム画面の左の「起こす」が HomeRec のウィジェット、右下が HomeRec のアイコンです。アプリの色に合わせて、ウィジェットとアイコンの色も変わります。</p>
+  <p class="note">「DiXiM」は株式会社デジオンの商標です。HomeRec とは関係ありません。</p>
+
+  <h2>安心して使っていただくために</h2>
+  <details open><summary>データは、開発者に送りません</summary>
+    <ul>
+      <li>HomeRec は、家のレコーダー・テレビと直接やり取りします。<strong>開発者のサーバーはありません</strong></li>
+      <li>リモート予約を使うときだけ、あなた自身の Google ドライブ（このアプリだけが使う場所）にデータを置きます。データは<strong>暗号化</strong>（AES-GCM）していて、開発者にも読めません</li>
+      <li>アプリの動作の記録は端末の中だけに置き、あなたが共有を選んだときだけ外に出ます</li>
+    </ul>
+  </details>
+  <details><summary>アプリを更新するたびに、安全の点検をしています</summary>
+    <ul>
+      <li>使っている部品に、知られた弱点（脆弱性）が無いかの点検（SCA）</li>
+      <li>アプリのコードに、危ない書き方が無いかの点検（SAST）</li>
+      <li>自動のテスト（370 件以上）をすべて通してから公開</li>
+    </ul>
+    <p>公開のあとも、弱点が見つかれば直していきます。</p>
+  </details>
+  <details><summary>レコーダーとスマホに負担をかけません</summary>
+    <ul>
+      <li>一度読んだ番組表・予約・録画一覧は覚えておき、<strong>6 時間たつまでは、画面を開いても読み直しません</strong>（更新ボタンで、いつでも読み直せます）</li>
+      <li>ほかの一覧も「ついでに」まとめて読むので、何度も問い合わせません</li>
+      <li>番組表は 1 日 1 回、夜中にまとめて取り込みます</li>
+      <li>家の外では、届かないレコーダーへの問い合わせを送りません（電池と通信の節約）</li>
+      <li>アプリは軽く作っています（配る物の大きさは約 7 MB）</li>
+    </ul>
+  </details>
+
+  <h2>使うのに必要なもの</h2>
+  <table>
+    <tr><th>レコーダー</th><td>家のネットワークにつないだ Sony の BD レコーダー<br>
+      <span class="note">動作を確認した機種: BDZ-FBT2000・BDZ-EW510。ほかの機種は、テスターの皆さんと確認していきます。</span></td></tr>
+    <tr><th>テレビ（使う場合）</th><td>家のネットワークにつないだブラビア<br>
+      <span class="note">動作を確認した機種: KDL-46W900A。</span></td></tr>
+    <tr><th>スマホ・タブレット</th><td>Android 9 以上<br><span class="note">iPhone 版は、Android 版の反応を見て作る予定です。</span></td></tr>
+    <tr><th>場所</th><td>家の Wi-Fi（レコーダーと同じネットワーク）。外から使うリモート予約には、家に置いておくもう 1 台の Android 端末と、Google アカウントが必要です</td></tr>
+  </table>
+
+  <h2>テスターを募集しています</h2>
+  <p>Google Play で公開するために、テストに参加してくださる方を募集しています。<strong>Sony のレコーダー・ブラビアをお持ちの方を優先</strong>します。
+    いろいろな機種で試していただけると、対応できる機種が増え、多くの方が使えるようになります。</p>
+  <p>テストに参加してくださった方には、本公開のあとも、有料の機能を無償で使えるようにします。</p>
+  <p><a class="button" href="tester.html">参加の方法を見る</a></p>
+</main>
+<footer class="site-footer"><div class="inner">
+  <a href="privacy.html">プライバシーポリシー</a> ・ <a href="contact.html">お問い合わせ</a> ・ <a href="../">sleightworks のアプリ</a><br>
+  HomeRec は個人の開発者が作っている非公式のアプリで、Sony グループとは関係ありません。「Sony」「BRAVIA」「Video &amp; TV SideView」は Sony グループの商標です。<br>
+  © sleightworks
+</div></footer>
+</body>
+</html>

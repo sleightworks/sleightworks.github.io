@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>よくある質問 - HomeRec</title>
+<meta name="description" content="HomeRec のよくある質問: 対応機種、テレビ、SideView との違い、安全・データの扱い、料金、うまく動かないとき。">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="../assets/homerec-icon.png" alt="" width="32" height="32">HomeRec</a>
+  <nav>
+    <a href="./">紹介</a>
+    <a href="howto.html">使い方</a>
+    <a href="faq.html" aria-current="page">よくある質問</a>
+    <a href="tester.html">テスター募集</a>
+    <a href="contact.html">お問い合わせ</a>
+  </nav>
+  <a class="maker" href="../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
+</div></header>
+<main>
+  <h1>よくある質問</h1>
+
+  <h2>使えるもの</h2>
+  <details><summary>どのレコーダー・テレビで使えますか？</summary>
+    <p>家のネットワークにつないだ Sony の BD レコーダーとブラビアを対象にしています。動作を確認した機種は、レコーダーが BDZ-FBT2000・BDZ-EW510、テレビが KDL-46W900A です。
+      ほかの機種は、テスターの皆さんに確認していただきながら増やしていきます。</p>
+    <p>機種によって、選べる録画モードやリモコンのボタンが違います。アプリは機種ごとの違いを自動では見分けないので、機器の設定（録画モード）やリモコン設定（使わないボタン）で、お使いの機種に合わせてください。</p>
+  </details>
+  <details><summary>iPhone で使えますか？</summary>
+    <p>いまは Android だけです（Android 9 以上）。iPhone 版は、Android 版の反応を見て作る予定です。</p>
+  </details>
+  <details><summary>テレビ（ブラビア）は操作できますか？</summary>
+    <p>できます。リモコン（音量・チャンネル・十字キーなど）、アプリの起動、入力の切り替え、テレビでいま見ている番組の録画予約（リモコンの「録画」）ができます。
+      USB HDD 録画に対応したブラビアなら、テレビの録画の一覧・保護・削除と、テレビへの録画予約もできます。</p>
+    <p class="note">テレビの電源が切れているときに予約すると、機種によっては「電源を入れますか？」と聞きます。テレビへの予約は、家の中からだけできます（外からテレビの電源を入れないため）。</p>
+  </details>
+  <details><summary>録画をスマホで見られますか？</summary>
+    <p>HomeRec には、録画をスマホで再生する機能はありません。DiXiM Play などの再生アプリをお使いください。
+      レコーダーが節電の待機中でつながらないときは、HomeRec のウィジェットでレコーダーを起こしてから、再生アプリを開いてください。</p>
+  </details>
+
+  <h2>外からの予約（リモート予約）</h2>
+  <details><summary>外から予約するには、何が必要ですか？</summary>
+    <p><strong>家に置いておく、もう 1 台の Android 端末（「家の中継」）が必ず必要です。</strong>HomeRec にはメーカーのようなサーバーが無いので、家の中継が、外の端末からの予約を受け取って、家のレコーダーに入れます。</p>
+    <ul>
+      <li>家の中継: 使っていないスマホ・タブレットでかまいません。家の Wi-Fi につなぎ、電源につないだままにしておくのがおすすめです</li>
+      <li>外の端末: いつも持ち歩くスマホ</li>
+      <li>Google アカウント: 家の中継と外の端末が、Google ドライブ（このアプリだけが使う場所）を通して、予約の内容と結果をやり取りします。データは暗号化しています</li>
+    </ul>
+    <p>家の中継は、決まった間隔で頼まれた予約を確かめるので、レコーダーに届くまで少し時間がかかります。結果は、外の端末の予約一覧の「リモート・待機予約」で見られます。</p>
+  </details>
+  <details><summary>家族で使えますか？</summary>
+    <p>使えます。家の中では、家族それぞれのスマホに HomeRec を入れれば、同じレコーダーを操作できます。</p>
+    <p>外からのリモート予約を家族で使うときは、家の中継は 1 台のまま、家族の外の端末を何台でも登録できます。このとき、<strong>Google ドライブの連携は、家の中継と同じ Google アカウント</strong>にしてください（家族で共有できる Google アカウントを、HomeRec の連携のためだけに使う方法がおすすめです。スマホのふだんのアカウントは、そのままでかまいません）。</p>
+  </details>
+
+  <h2>SideView から乗り換える</h2>
+  <details><summary>SideView との違いは？</summary>
+    <ul>
+      <li>画面の並びや使い方は、SideView に近づけています</li>
+      <li>外からの録画予約は、家に置いたもう 1 台の端末を使う方式です（メーカーのサーバーを使いません）</li>
+      <li>ランキング（メーカーのサーバーの情報）はありません。代わりに、手元の番組表から作るホーム画面と、番組リマインダーがあります</li>
+      <li>録画をスマホで見る機能はありません（上の質問をご覧ください）</li>
+      <li>SideView に無かった機能もあります: シークできるプレーヤー、テレビで見ている番組を録画、検索の強化、重複した録画を探す、予約の確認など</li>
+    </ul>
+  </details>
+  <details><summary>SideView の予約は消えますか？</summary>
+    <p>予約はレコーダーの中にあるので、アプリを変えても消えません。HomeRec の予約一覧にも、そのまま出ます。</p>
+  </details>
+
+  <h2>安心して使えますか</h2>
+  <details><summary>非公式のアプリですが、安全ですか？</summary>
+    <p>HomeRec は、Sony とは関係の無い個人の開発者が作っているアプリです。安心して使っていただけるよう、次のことをしています。</p>
+    <ul>
+      <li><strong>開発者のサーバーはありません。</strong>アプリは、家のレコーダー・テレビと直接やり取りします</li>
+      <li>新しいバージョンを出すたびに、使っている部品に知られた弱点（脆弱性）が無いかの点検（SCA）と、コードに危ない書き方が無いかの点検（SAST）をしています</li>
+      <li>自動のテスト（370 件以上）をすべて通してから公開しています</li>
+      <li>公開のあとも、弱点が見つかれば直していきます</li>
+    </ul>
+  </details>
+  <details><summary>データはどこに送られますか？</summary>
+    <p>HomeRec は、家のレコーダー・テレビと直接やり取りします。外からのリモート予約を使うときだけ、あなたの Google ドライブ（このアプリだけが使う場所）にデータを置きます。
+      データは暗号化（AES-GCM）していて、ほかの人や開発者には読めません。くわしくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+  </details>
+  <details><summary>レコーダーに負担はかかりませんか？</summary>
+    <p>一度読んだ番組表・予約・録画一覧は覚えておき、6 時間たつまでは読み直しません。ほかの一覧も「ついでに」まとめて読み、番組表は 1 日 1 回、夜中にまとめて取り込みます。
+      レコーダーに何度も問い合わせないように作っています。</p>
+  </details>
+  <details><summary>アプリは重くないですか？</summary>
+    <p>軽く作っています（配る物の大きさは約 7 MB）。録画が千件を超えても、読み込みは裏で行い、画面が止まらないようにしています。</p>
+  </details>
+
+  <h2>料金</h2>
+  <details><summary>料金はかかりますか？</summary>
+    <p>テスト中は無料です。本公開では、一部を有料の機能にする予定です。テストに参加してくださった方には、本公開のあとも、有料の機能を無償で使えるようにします。</p>
+  </details>
+
+  <h2>うまく動かないとき</h2>
+  <details><summary>番組表や一覧が「読めませんでした」と出る</summary>
+    <ul>
+      <li>家の Wi-Fi につながっているかを確認してください（家の外では、レコーダーには届きません）</li>
+      <li>右上の ⏻ でレコーダーを起こしてから、もう一度読み直してください</li>
+    </ul>
+  </details>
+  <details><summary>家の外で「家の外のため…」と出る</summary>
+    <p>家の外では、レコーダーに直接は届かないので、前に読んだ情報を出しています。外から予約するには、<a href="howto.html">リモート予約の準備</a>が必要です。</p>
+  </details>
+  <details><summary>通知が来ない</summary>
+    <p>設定 →「通知」で、「通知を使う」と、その種類が入になっているか、端末の設定で HomeRec の通知が許可されているかを確認してください。</p>
+  </details>
+
+  <p class="note">解決しないときは、<a href="contact.html">お問い合わせ</a>からお知らせください。</p>
+</main>
+<footer class="site-footer"><div class="inner">
+  <a href="privacy.html">プライバシーポリシー</a> ・ <a href="contact.html">お問い合わせ</a> ・ <a href="../">sleightworks のアプリ</a><br>
+  HomeRec は個人の開発者が作っている非公式のアプリで、Sony グループとは関係ありません。「Sony」「BRAVIA」「Video &amp; TV SideView」は Sony グループの商標です。<br>
+  © sleightworks
+</div></footer>
+</body>
+</html>

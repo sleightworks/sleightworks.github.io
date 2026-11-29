@@ -24,7 +24,7 @@
     <a href="./">紹介</a>
     <a href="howto.html" aria-current="page">使い方</a>
     <a href="faq.html">よくある質問</a>
-    <a href="tester.html">テスター募集</a>
+    <a href="tester.html">モニター募集</a>
     <a href="contact.html">お問い合わせ</a>
   </nav>
   <a class="maker" href="../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
@@ -36,7 +36,7 @@
   <h2>1. 最初の準備</h2>
   <ol class="steps">
     <li>スマホ（またはタブレット）を、レコーダーと同じ家の Wi-Fi につなぎます</li>
-    <li>Google Play から HomeRec を入れて、開きます（テスト中は、<a href="tester.html">テスターの参加</a>が必要です）</li>
+    <li>Google Play から HomeRec を入れて、開きます（テスト中は、<a href="tester.html">モニターへの参加</a>が必要です）</li>
     <li>「付近のデバイスの検出、接続、相対位置の特定を HomeRec に許可しますか？」と出たら、「許可」を押します（家のレコーダー・テレビを探すために使います）</li>
   </ol>
   <figure class="phone"><img src="../assets/shots/perm-nearby.jpg" alt="付近のデバイスの許可の画面" loading="lazy"><span class="dev">開発中</span></figure>
@@ -91,27 +91,77 @@
 
   <h2>6. 外からのリモート予約（使う人だけ）</h2>
   <p>家に置いておくもう 1 台の Android 端末（スマホ・タブレット）を「家の中継」にします。準備は、2 台の端末で画面に沿って数回ボタンを押すだけです（家の中で、5 分ほど）。</p>
-  <details><summary>しくみの図（外の端末・Google ドライブ・家の中継・レコーダーのやり取り）</summary>
+  <details open><summary>しくみの絵（外出先のスマホ・Google ドライブ・家の中継・レコーダーのやり取り）</summary>
   <figure class="diagram">
-    <svg viewBox="0 0 360 600" role="img" aria-labelledby="remote-fig-title">
-      <title id="remote-fig-title">外からのリモート予約のしくみ。外の端末と家の中継は、Google ドライブを通してやり取りし、家の中継がレコーダーに予約する</title>
+    <svg viewBox="0 0 360 520" role="img" aria-labelledby="remote-fig-title">
+      <title id="remote-fig-title">外からのリモート予約のしくみの絵。外出先のスマホと、家の中継（タブレット）は、Google ドライブを通してやり取りし、家の中継がレコーダーに予約する</title>
       <defs>
         <marker id="ah-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#d84332"/></marker>
         <marker id="ah-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f6fbf"/></marker>
       </defs>
-      <text x="20" y="18" font-size="12" fill="#555">外出先</text>
-      <rect x="20" y="26" width="320" height="64" rx="12" fill="#fff" stroke="#bbb" stroke-width="1.5"/><text x="180" y="54.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">外の端末</text><text x="180" y="74.0" text-anchor="middle" font-size="11.5" fill="#555">持ち歩くスマホ（何台でも）</text>
-      <line x1="62" y1="90" x2="62" y2="168" stroke="#d84332" stroke-width="3" marker-end="url(#ah-r)"/><text x="74" y="122.0" font-size="12" fill="#d84332" font-weight="700">① 予約を置く</text>
-      <line x1="298" y1="170" x2="298" y2="92" stroke="#1f6fbf" stroke-width="3" marker-end="url(#ah-b)"/><text x="286" y="148.0" text-anchor="end" font-size="12" fill="#1f6fbf" font-weight="700">⑥ 結果が届き、更新</text>
-      <rect x="20" y="170" width="320" height="70" rx="12" fill="#fff8e1" stroke="#e0b84a" stroke-width="1.5"/><text x="180" y="201.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">Google ドライブ</text><text x="180" y="221.0" text-anchor="middle" font-size="11.5" fill="#555">このアプリだけが使う場所・中身は暗号化</text>
-      <rect x="8" y="282" width="344" height="300" rx="16" fill="none" stroke="#d84332" stroke-width="1.5" stroke-dasharray="6 5"/>
-      <line x1="62" y1="240" x2="62" y2="318" stroke="#d84332" stroke-width="3" marker-end="url(#ah-r)"/><text x="74" y="272.0" font-size="12" fill="#d84332" font-weight="700">② 受け取る</text>
-      <line x1="298" y1="320" x2="298" y2="242" stroke="#1f6fbf" stroke-width="3" marker-end="url(#ah-b)"/><text x="286" y="298.0" text-anchor="end" font-size="12" fill="#1f6fbf" font-weight="700">⑤ 結果・番組表を置く</text>
-      <rect x="20" y="320" width="320" height="70" rx="12" fill="#fff" stroke="#bbb" stroke-width="1.5"/><text x="180" y="351.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">家の中継</text><text x="180" y="371.0" text-anchor="middle" font-size="11.5" fill="#555">家に置くスマホ・タブレット（1 台）</text>
-      <line x1="62" y1="390" x2="62" y2="478" stroke="#d84332" stroke-width="3" marker-end="url(#ah-r)"/><text x="74" y="427.0" font-size="12" fill="#d84332" font-weight="700">③ 予約する</text>
-      <line x1="298" y1="480" x2="298" y2="392" stroke="#1f6fbf" stroke-width="3" marker-end="url(#ah-b)"/><text x="286" y="453.0" text-anchor="end" font-size="12" fill="#1f6fbf" font-weight="700">④ 結果・一覧を読む</text>
-      <rect x="20" y="480" width="320" height="64" rx="12" fill="#fff" stroke="#bbb" stroke-width="1.5"/><text x="180" y="508.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">BD レコーダー</text><text x="180" y="528.0" text-anchor="middle" font-size="11.5" fill="#555">家の Wi-Fi・LAN につながっている</text>
-      <text x="20" y="574" font-size="12" fill="#d84332" font-weight="700">家の中（Wi-Fi）</text>
+      <!-- 外出先のスマホ -->
+      <g>
+        <rect x="40" y="22" width="68" height="122" rx="12" fill="#2f3640"/>
+        <rect x="46" y="36" width="56" height="92" rx="3" fill="#e8f1fb"/>
+        <rect x="52" y="44" width="44" height="10" rx="2" fill="#d84332"/>
+        <rect x="52" y="60" width="44" height="6" rx="2" fill="#9db7d3"/><rect x="52" y="71" width="34" height="6" rx="2" fill="#9db7d3"/>
+        <rect x="52" y="82" width="44" height="6" rx="2" fill="#9db7d3"/><rect x="52" y="93" width="28" height="6" rx="2" fill="#9db7d3"/>
+        <rect x="52" y="108" width="44" height="13" rx="6" fill="#d84332"/><text x="74" y="118" text-anchor="middle" font-size="8" fill="#fff" font-weight="700">予約</text>
+        <rect x="64" y="134" width="20" height="4" rx="2" fill="#7f8b99"/>
+      </g>
+      <text x="74" y="164" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">外出先のスマホ</text>
+      <!-- Google ドライブ（雲） -->
+      <g fill="#fff8e1" stroke="#e0b84a" stroke-width="1.5">
+        <circle cx="236" cy="84" r="28"/><circle cx="268" cy="62" r="34"/><circle cx="302" cy="86" r="26"/>
+        <rect x="212" y="84" width="114" height="30" rx="15"/>
+      </g>
+      <g fill="#fff8e1"><rect x="214" y="80" width="110" height="32"/><circle cx="268" cy="66" r="31"/><circle cx="236" cy="86" r="25"/><circle cx="302" cy="88" r="23"/></g>
+      <g transform="translate(260 52)"><path d="M3 9 V5 a5 5 0 0 1 10 0 V9" fill="none" stroke="#8a6d1f" stroke-width="2"/><rect x="0" y="9" width="16" height="12" rx="2" fill="#8a6d1f"/></g>
+      <text x="268" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#222">Google ドライブ</text>
+      <text x="268" y="132" text-anchor="middle" font-size="10.5" fill="#555">中身は暗号化</text>
+      <!-- スマホ ⇄ ドライブ -->
+      <line x1="116" y1="66" x2="204" y2="66" stroke="#d84332" stroke-width="3" marker-end="url(#ah-r)"/>
+      <text x="160" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#d84332">① 予約を置く</text>
+      <line x1="204" y1="104" x2="116" y2="104" stroke="#1f6fbf" stroke-width="3" marker-end="url(#ah-b)"/>
+      <text x="160" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#1f6fbf">⑥ 結果が届く</text>
+      <!-- 家 -->
+      <path d="M20 262 L180 192 L340 262" fill="none" stroke="#d84332" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="36" y="258" width="288" height="250" rx="6" fill="#fdf3f1" stroke="#d84332" stroke-width="1.5"/>
+      <text x="50" y="282" font-size="12" font-weight="700" fill="#d84332">家の中（Wi-Fi）</text>
+      <g transform="translate(66 300)" fill="none" stroke="#d84332" stroke-width="2.2" stroke-linecap="round" opacity=".6">
+        <path d="M0 14 a20 20 0 0 1 28 0"/><path d="M6 20 a11 11 0 0 1 16 0"/><circle cx="14" cy="26" r="1.8" fill="#d84332"/>
+      </g>
+      <!-- 家の中継（タブレット） -->
+      <g>
+        <rect x="208" y="300" width="112" height="78" rx="8" fill="#2f3640"/>
+        <rect x="215" y="307" width="98" height="64" rx="2" fill="#e8f1fb"/>
+        <rect x="222" y="314" width="84" height="8" rx="2" fill="#1f6fbf"/>
+        <rect x="222" y="328" width="60" height="5" rx="2" fill="#9db7d3"/><rect x="222" y="338" width="76" height="5" rx="2" fill="#9db7d3"/><rect x="222" y="348" width="50" height="5" rx="2" fill="#9db7d3"/>
+        <path d="M252 378 L246 392 H282 L276 378" fill="#7f8b99"/>
+      </g>
+      <text x="264" y="410" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">家の中継</text>
+      <text x="264" y="425" text-anchor="middle" font-size="10" fill="#555">家に置くタブレット・スマホ</text>
+      <!-- ドライブ ⇄ 家の中継 -->
+      <line x1="236" y1="140" x2="236" y2="292" stroke="#d84332" stroke-width="3" marker-end="url(#ah-r)"/>
+      <text x="229" y="236" text-anchor="end" font-size="11" font-weight="700" fill="#d84332">② 受け取る</text>
+      <line x1="292" y1="294" x2="292" y2="142" stroke="#1f6fbf" stroke-width="3" marker-end="url(#ah-b)"/>
+      <text x="299" y="186" font-size="11" font-weight="700" fill="#1f6fbf">⑤ 結果</text>
+      <text x="299" y="200" font-size="11" font-weight="700" fill="#1f6fbf">を置く</text>
+      <!-- BD レコーダー -->
+      <g>
+        <rect x="52" y="430" width="140" height="38" rx="4" fill="#2b2b2b"/>
+        <rect x="62" y="441" width="38" height="12" rx="2" fill="#4fc3f7"/>
+        <text x="81" y="450.5" text-anchor="middle" font-size="8" fill="#08324a" font-weight="700">REC</text>
+        <rect x="112" y="445" width="66" height="3" rx="1.5" fill="#666"/>
+        <circle cx="182" cy="458" r="2.4" fill="#e53935"/>
+        <rect x="60" y="468" width="14" height="4" fill="#444"/><rect x="170" y="468" width="14" height="4" fill="#444"/>
+      </g>
+      <text x="122" y="490" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">BD レコーダー</text>
+      <!-- 家の中継 ⇄ レコーダー -->
+      <line x1="214" y1="384" x2="172" y2="424" stroke="#d84332" stroke-width="3" marker-end="url(#ah-r)"/>
+      <text x="200" y="450" font-size="11" font-weight="700" fill="#d84332">③ 予約する</text>
+      <line x1="148" y1="424" x2="192" y2="382" stroke="#1f6fbf" stroke-width="3" marker-end="url(#ah-b)"/>
+      <text x="160" y="380" text-anchor="end" font-size="11" font-weight="700" fill="#1f6fbf">④ 結果を読む</text>
     </svg>
   </figure>
   <ol class="flow">

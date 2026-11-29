@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>使い方 - HomeRec</title>
-<meta name="description" content="HomeRec の使い方: 最初の準備、レコーダーの登録、番組表と録画予約、録画一覧、外からのリモート予約の準備、ホーム画面。">
+<meta name="description" content="HomeRec の使い方: 最初にすること（4 つの手順）、レコーダーの登録、番組表と録画予約、録画一覧、外からのリモート予約、リモコン、体験モード、うまく動かないとき。">
 <link rel="canonical" href="https://sleightworks.github.io/homerec/howto.html">
 <meta property="og:title" content="使い方 - HomeRec">
-<meta property="og:description" content="HomeRec の使い方: 最初の準備、レコーダーの登録、番組表と録画予約、録画一覧、外からのリモート予約の準備、ホーム画面。">
+<meta property="og:description" content="HomeRec の使い方: 最初にすること（4 つの手順）、レコーダーの登録、番組表と録画予約、録画一覧、外からのリモート予約、リモコン、体験モード、うまく動かないとき。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sleightworks.github.io/homerec/howto.html">
 <meta property="og:image" content="https://sleightworks.github.io/assets/og-homerec.png">
@@ -33,7 +33,18 @@
   <h1>使い方</h1>
   <p class="lead">はじめての方は、上から順に進めてください。くわしい説明は、見出しを押すと開きます。</p>
 
-  <h2>1. 最初の準備</h2>
+  <section class="card highlight">
+    <h3><span class="badge">最初にすること</span>この 4 つで使い始められます（10 分ほど）</h3>
+    <ol class="steps">
+      <li><strong>同じ Wi-Fi につなぐ</strong>: スマホを、レコーダーと同じ家の Wi-Fi につなぎ、HomeRec を開いて「許可」を押します（<a href="#start">1.</a>）</li>
+      <li><strong>機器を登録する</strong>: 設定 →「機器登録・設定」→ 右上の ＋ で、家のレコーダー・テレビを探して登録します（<a href="#register">2.</a>）</li>
+      <li><strong>番組表を開く</strong>: 下のメニューの「番組表」を開くと、レコーダーから番組表を読みます（10 秒ほど。読み直すときは右上の ⟳）。番組を押して「録画予約」で予約できます（<a href="#guide">3.</a>）</li>
+      <li><strong>自動更新を入れる</strong>: 設定 →「自動更新」で時刻を決めると、番組表・予約一覧・録画一覧が毎日新しくなります（<a href="#auto">7.</a>）</li>
+    </ol>
+    <p class="note">外からも予約したいときは、このあと <a href="#remote">6. 外からのリモート予約</a>の準備をします。Sony の機器をお持ちでない方は、<a href="#demo">体験モード</a>で試せます。</p>
+  </section>
+
+  <h2 id="start">1. 最初の準備</h2>
   <ol class="steps">
     <li>スマホ（またはタブレット）を、レコーダーと同じ家の Wi-Fi につなぎます</li>
     <li>Google Play から HomeRec を入れて、開きます（テスト中は、<a href="tester.html">モニターへの参加</a>が必要です）</li>
@@ -41,7 +52,7 @@
   </ol>
   <figure class="phone"><img src="../assets/shots/perm-nearby.jpg" alt="付近のデバイスの許可の画面" loading="lazy"><span class="dev">開発中</span></figure>
 
-  <h2>2. レコーダーを登録する</h2>
+  <h2 id="register">2. レコーダーを登録する</h2>
   <ol class="steps">
     <li>設定（右上の歯車）→「機器登録・設定」を開きます</li>
     <li>右上の ＋ を押すと、家のレコーダー・テレビを探します</li>
@@ -66,7 +77,7 @@
     <p class="note">録画モードは、お使いのレコーダーの説明書にあるものだけを選んでください。予約の画面に、選んだものが出ます。</p>
   </section>
 
-  <h2>3. 番組表から録画予約</h2>
+  <h2 id="guide">3. 番組表から録画予約</h2>
   <ol class="steps">
     <li>下のメニューの「番組表」を開きます。上の「地デジ ▾」で放送の種類を切り替えます</li>
     <li>番組を押すと、くわしい内容が出ます。「録画予約」を押します</li>
@@ -89,7 +100,7 @@
     </ol>
   </details>
 
-  <h2>6. 外からのリモート予約（使う人だけ）</h2>
+  <h2 id="remote">6. 外からのリモート予約（使う人だけ）</h2>
   <p>家に置いておくもう 1 台の Android 端末（スマホ・タブレット）を「家の中継」にします。準備は、2 台の端末で画面に沿って数回ボタンを押すだけです（家の中で、5 分ほど）。</p>
   <details open><summary>しくみの絵（外出先のスマホ・Google ドライブ・家の中継・レコーダーのやり取り）</summary>
   <figure class="diagram">
@@ -189,7 +200,7 @@
     <p class="note">家の中継の端末は、電源につないだままにしておくのがおすすめです。</p>
   </details>
 
-  <h2>7. 自動更新（番組表・予約一覧・録画一覧）</h2>
+  <h2 id="auto">7. 自動更新（番組表・予約一覧・録画一覧）</h2>
   <p>設定 →「自動更新」で、番組表・予約一覧・録画一覧を決めた時刻に自動で取り込みます。番組表は毎晩 2 時ごろに新しくなるので、3:00 がおすすめです。</p>
 
   <h2>8. リモコン</h2>
@@ -217,6 +228,31 @@
     <li>プレーヤーのリモコンの印で、リモコンの画面へ移れます。戻ると、プレーヤーに戻ります</li>
     <li>レコーダーのリモコン（物理）で再生を始めた録画も、HomeRec のリモコンの「プレーヤー」のタブで操作できます</li>
   </ul>
+
+  <h2 id="demo">11. 体験モード（機器をお持ちでない方）</h2>
+  <p>Sony のレコーダー・テレビが無くても、作り物のレコーダーとテレビで、HomeRec の画面を触れます。</p>
+  <ol class="steps">
+    <li>設定（右上の歯車）→「ヘルプと情報」を開きます</li>
+    <li>「体験モードで試す」を押します。作り物のレコーダー・テレビが登録され、番組表・予約・録画一覧・リモコンを試せます</li>
+    <li>やめるときは、同じ画面の「体験モードを終了する」を押します</li>
+  </ol>
+  <p class="note">機器を登録しているあいだは、体験モードは使えません。予約や操作は作り物の機器に向けたもので、本物の機器には何も送りません。</p>
+
+  <h2 id="trouble">12. うまく動かないとき</h2>
+  <ul>
+    <li>まず、スマホがレコーダーと同じ Wi-Fi につながっているか、レコーダー・テレビの電源プラグが入っているかを確かめてください</li>
+    <li>レコーダー・テレビのアドレスが変わると、つながらないことがあります。設定 →「機器登録・設定」で、もう一度探すと直ることがあります</li>
+    <li><a href="faq.html">よくある質問</a>に、よくある困りごとをまとめています</li>
+  </ul>
+  <details><summary>動作の記録を送る（調べるための手がかり）</summary>
+    <p>うまく動かなかったときは、アプリの「動作の記録」を送っていただくと、原因を調べやすくなります。</p>
+    <ol class="steps">
+      <li>設定 →「ヘルプと情報」で、「開発オプション」を ON にします（「動作の記録」の行が出ます）</li>
+      <li>「動作の記録」を開き、「記録を共有」を押します</li>
+      <li>メールなどで写すか、<a href="contact.html">お問い合わせ</a>のフォームに貼り付けて送ってください</li>
+    </ol>
+    <p class="note">記録には、ご自宅の機器のアドレスなどが入っています。送る相手を確かめてから共有してください。記録は端末の中だけにあり、自動ではどこへも送りません。</p>
+  </details>
 
   <p class="note">わからないことは、<a href="faq.html">よくある質問</a>か<a href="contact.html">お問い合わせ</a>へ。</p>
 </main>

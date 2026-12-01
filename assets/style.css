@@ -115,3 +115,8 @@ th { background: var(--soft); }
 .app-head { display: flex; align-items: center; gap: 12px; }
 .app-head h3 { margin: 0; }
 .app-icon { width: 56px; height: 56px; border-radius: 12px; flex: none; }
+
+/* 更新履歴: 日付と中身の並び */
+.changes dt { font-weight: 700; margin-top: 18px; }
+.changes dd { margin: 4px 0 0 0; }
+.changes ul { margin: 4px 0; padding-left: 1.3em; }

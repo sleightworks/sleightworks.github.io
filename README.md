@@ -1,6 +1,6 @@
 # HomeRec — Video & TV SideView の代わりに使えるスマホ向けアプリ（Android 版。iPhone 版も準備中）
 
-**HomeRec（ホームレック）** は、家の **Sony の BD レコーダー** と **ブラビア** を、スマホ・タブレットから操作するスマホ・タブレット向けのアプリ（いまは Android 版。iPhone 版も開発の準備中）です。
+**HomeRec（ホームレック）** は、家の **Sony の BD レコーダー** と **ブラビア** を、スマホ・タブレットから操作するアプリです（いまは Android 版。iPhone 版も開発の準備中）。
 2027 年 3 月 30 日にサービスを終える「Video & TV SideView」の代わりとして、個人の開発者（sleightworks）が作っています。
 
 - サイト（使い方・よくある質問）: https://sleightworks.github.io/homerec/

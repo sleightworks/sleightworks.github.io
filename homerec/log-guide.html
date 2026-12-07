@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>動作ログの読み方 - HomeRec</title>
+<meta name="description" content="HomeRec の動作ログ（アプリがしたことの記録）の読み方。記録の形、場面ごとの記録の意味と試すこと、通信のエラーの中身、うまく動いているときの例。ご自身の AI アプリに動作ログを読んでもらうときの手引きにもなります。">
+<link rel="canonical" href="https://sleightworks.github.io/homerec/log-guide.html">
+<meta property="og:title" content="動作ログの読み方 - HomeRec">
+<meta property="og:description" content="HomeRec の動作ログ（アプリがしたことの記録）の読み方。記録の形、場面ごとの記録の意味と試すこと、通信のエラーの中身、うまく動いているときの例。ご自身の AI アプリに動作ログを読んでもらうときの手引きにもなります。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sleightworks.github.io/homerec/log-guide.html">
+<meta property="og:image" content="https://sleightworks.github.io/assets/og-homerec.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@sleightworks">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- アクセス解析（GoatCounter。クッキーを使わず、IP アドレスも残さない。プライバシーポリシーの「このサイトのアクセス解析」） -->
+<script data-goatcounter="https://sleightworks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="../assets/homerec-icon.png" alt="" width="32" height="32">HomeRec</a>
+  <nav>
+    <a href="./">紹介</a>
+    <a href="howto.html">使い方</a>
+    <a href="devices.html">対応機種</a>
+    <a href="faq.html">よくある質問</a>
+    <a href="tester.html">モニター募集</a>
+    <a href="contact.html">お問い合わせ</a>
+  </nav>
+  <a class="maker" href="../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
+</div></header>
+<main>
+  <h1>動作ログの読み方</h1>
+  <p>HomeRec は、アプリがしたことと、レコーダー・テレビ・Google ドライブから返ったことを「動作ログ」に残しています。
+    うまく動かないときは、動作ログを読むと、どこで止まったかが分かります。このページは、動作ログを読む方と、
+    動作ログを読んで原因を調べる AI アプリ（ChatGPT など）のための手引きです。</p>
+  <p class="note">AI アプリへの頼み方は、<a href="faq.html#ask-ai">よくある質問の「ご自身の AI アプリで解決を試す」</a>にあります。</p>
+
+  <h2>動作ログの開き方と形</h2>
+  <ul>
+    <li>アプリの 設定 →「ヘルプと情報」→「動作ログ」で開きます。新しい記録が上です。記録はこの端末の中だけにあり、自動では外へ送りません（最大 500 件。古いものから消えます）</li>
+    <li>「記録を共有」で写した文は、古い順に 1 件 1 行で、<code>月/日 時:分:秒 種類 文</code> の形です（時刻は日本の時刻）。
+      種類は <code>INFO</code>（したこと）・<code>WARN</code>（うまくいかなかったこと）・<code>ERROR</code>（失敗）です。アプリの画面では、［記録］［注意］［失敗］と出ます</li>
+    <li>記録の文は、アプリの言語を英語にしていても日本語です</li>
+    <li>記録には、家の機器のアドレス・機種・番組名などが入っています。送る相手・使う AI は、ご自身で選んでください</li>
+  </ul>
+  <p>読むときは、まず次の 3 つを探すと、全体の様子が分かります。</p>
+  <table>
+    <tr><th>記録</th><th>分かること</th></tr>
+    <tr><td><code>HomeRec（Android 版 …）を起動した。Android …、（端末の機種）</code></td><td>アプリを開いた時刻・アプリのバージョン・Android のバージョン・端末。ここから後ろが、その回の記録</td></tr>
+    <tr><td><code>前回、アプリが落ちた。そのときの記録:</code></td><td>前回アプリが止まった（落ちた）ときの中身。お問い合わせのときに、いちばん役立つ記録です</td></tr>
+    <tr><td><code>家の判定: （機種） は家の中（この端末 …・レコーダー …）</code></td><td>この端末が、レコーダーと同じ家のネットワークにいると判断したか。「家の外」「VPN で家につながる」もあります。判断が変わったときだけ書きます</td></tr>
+  </table>
+
+  <h2>場面ごとの記録の意味と、試すこと</h2>
+  <p>記録の「…」「（機種）」には、実際の値が入ります。<code>（…）</code> の中の英語は、Android や通信が返した理由です（下の「<a href="#errors">通信のエラーの中身</a>」）。</p>
+
+  <h3>家の中か外か（家の判定）</h3>
+  <table>
+    <tr><th>記録</th><th>意味</th><th>試すこと</th></tr>
+    <tr><td><code>家の判定: （機種） は家の外（この端末 LAN への口が無い・…）</code></td><td>端末が Wi-Fi につながっていない（モバイルデータだけ）</td><td>家にいるなら、端末の Wi-Fi を入れる。家の中継の端末なら、眠っているあいだも Wi-Fi を切らない設定にする</td></tr>
+    <tr><td><code>家の判定: （機種） は家の外（この端末 （アドレス）・レコーダー （アドレス））</code></td><td>端末とレコーダーのアドレスの組（ネットワーク）が違う</td><td>家の Wi-Fi に、別の Wi-Fi（ゲスト用・中継機の別の名前・5 GHz と 2.4 GHz で別のネットワーク）が混ざっていないかを確かめる。レコーダーのアドレスが変わったときは、設定 →「機器登録・設定」で探し直す</td></tr>
+    <tr><td><code>家の判定: （機種） は VPN で家につながる（…）</code></td><td>設定「VPN に対応する」が入で、VPN 越しにレコーダーへ届いた</td><td>家の外からの VPN でなければ、VPN 型のアプリが動いていないかを確かめる</td></tr>
+    <tr><td><code>登録した機器のアドレスを新しくし、家の中に戻った</code> / <code>（機種） のアドレスが変わっていたので、新しいアドレスで登録し直した</code></td><td>レコーダーのアドレスが変わっていたのを見つけ、自動で直した</td><td>何もしなくてよい（よく起きるなら、ルーターでレコーダーのアドレスを固定すると安定します）</td></tr>
+  </table>
+
+  <h3>機器を探す・登録する</h3>
+  <table>
+    <tr><th>記録</th><th>意味</th><th>試すこと</th></tr>
+    <tr><td><code>機器を探す。この端末のアドレス: …</code> → <code>SSDP: N 件の答え（N 台から）</code> → <code>LAN の探索: … 番に N 台が答えた（…）</code></td><td>機器を探した流れ。答えた台数が 0 なら、見つからなかった</td><td>レコーダー・テレビの電源（待機中でも可）と、端末が同じ Wi-Fi にいるかを確かめる</td></tr>
+    <tr><td><code>見つけた: レコーダー （機種）（…）</code></td><td>見つかった機器</td><td>—</td></tr>
+    <tr><td><code>待機中のソニーの機器の見込み（Telepathy だけが答えた）: …</code></td><td>寝ている（待機中の）ソニーの機器が、ありそう</td><td>レコーダーの電源を入れてから、もう一度探す</td></tr>
+    <tr><td><code>（機種） を登録できない: …</code> / <code>（機種） に登録を頼んだ（PIN …）</code></td><td>登録の途中で断られた／登録の番号（PIN）を頼んだ</td><td>テレビの画面に出た番号を入れる。テレビには、操作を許す端末の数に上限があります（よくある質問の「ソニーの機器の設定と仕様」）</td></tr>
+    <tr><td><code>（機種） の状態を読めない: …</code></td><td>登録した機器に届かない</td><td>電源・Wi-Fi・家の判定の記録を確かめる</td></tr>
+  </table>
+
+  <h3>レコーダーを起こす</h3>
+  <table>
+    <tr><th>記録</th><th>意味</th><th>試すこと</th></tr>
+    <tr><td><code>（機種） に起こす合図を送った（N 回目）</code> → <code>（機種） が起きた（最初の合図から N 秒、合図 N 回）</code></td><td>うまく起こせた</td><td>—</td></tr>
+    <tr><td><code>（機種） は、60 秒送っても起きなかった（合図 N 回）</code></td><td>起こす合図（Wake on LAN）に、レコーダーが答えなかった</td><td>レコーダーのスタンバイモードが「低消費待機」だと、起こす合図を受け付けないことがあります。「標準」（機種によっては「バランス」）か「瞬間起動」にしてください（よくある質問の「ソニーの機器の設定と仕様」）</td></tr>
+    <tr><td><code>（機種） に届かない（この端末が家の外）。起こす合図は送らない</code> / <code>家の外なので、レコーダーを起こさない</code></td><td>家の外なので、起こさなかった</td><td>家の Wi-Fi で使う（外からはリモート予約を使います）</td></tr>
+    <tr><td><code>（機種） の MAC が分からないので、起こせない</code></td><td>起こすための機器の番号が分からない</td><td>レコーダーの電源を入れた状態で、設定 →「機器登録・設定」から探し直す</td></tr>
+  </table>
+
+  <h3>番組表・予約・録画一覧</h3>
+  <table>
+    <tr><th>記録</th><th>意味</th><th>試すこと</th></tr>
+    <tr><td><code>番組表（…）を （機種） から読んだ: N 局、N 番組（…）</code></td><td>番組表を読めた</td><td>—</td></tr>
+    <tr><td><code>（機種） から番組表（…）を読めない: …</code> / <code>番組表を読めない: …</code></td><td>レコーダーから番組表を読めなかった</td><td>右上の ⏻ でレコーダーを起こしてから読み直す。理由の英語は「通信のエラーの中身」</td></tr>
+    <tr><td><code>（機種） は番組表（…）を返さなかった（その種類が無い）。次の機種を試す</code></td><td>その放送の種類（BS・CS など）の番組表が、その機種に無い</td><td>レコーダーで、その放送を受信する設定か確かめる</td></tr>
+    <tr><td><code>番組表（…）の切れた題名 N 件を、（機種） の番組表で補う</code></td><td>長い番組名が切れていたので、別のレコーダーの番組表で補った</td><td>—</td></tr>
+    <tr><td><code>（機種） の予約を読めない: …</code> / <code>（機種） の録画一覧を読めない: …</code></td><td>予約・録画の一覧を読めなかった</td><td>レコーダーを起こしてから読み直す</td></tr>
+    <tr><td><code>予約できない: …</code> / <code>予約を取り消せない: …</code> / <code>予約を変えられない: …</code></td><td>レコーダーが予約を受け付けなかった（後ろが理由）</td><td>レコーダーの予約の数・録画先の空き・重なる予約を確かめる</td></tr>
+    <tr><td><code>同じ番組の予約がもうある（884）</code></td><td>同じ番組が、もう予約されている</td><td>何もしなくてよい</td></tr>
+    <tr><td><code>できない: プレイリストに入っている録画なので、レコーダーが削除を断った（878）</code></td><td>プレイリストに入れた録画は、レコーダーが削除を断る</td><td>レコーダーで、プレイリストから外してから削除する</td></tr>
+    <tr><td><code>（機種） の録画の説明を読めないので、集めるのをやめる: …</code></td><td>録画の説明（あらすじ）を集めるのを、途中でやめた</td><td>次に録画一覧を開いたときに続きを集めます</td></tr>
+  </table>
+
+  <h3>家の外からの予約（リモート予約・待機予約）</h3>
+  <p>家の外で予約すると、まず「待機予約」になり、家の中継の端末（または家に戻ったこの端末）がレコーダーに送ります。記録は、外の端末と家の中継の両方に分かれて残ります。</p>
+  <table>
+    <tr><th>記録</th><th>どの端末</th><th>意味</th></tr>
+    <tr><td><code>待機予約にした: …（家のレコーダーに届かない。家の中継に頼む）</code></td><td>外の端末</td><td>リモート予約として受け付けた</td></tr>
+    <tr><td><code>リモート: 家の中継へリモート操作を置いた（予約 N 件…）</code></td><td>外の端末</td><td>中継先（Google ドライブ）に置いた。家の中継が次の確認で受け取る</td></tr>
+    <tr><td><code>家の中継: リモート操作を見つけた（…: 予約 N 件）</code></td><td>家の中継</td><td>外の端末からのリモート操作を受け取った</td></tr>
+    <tr><td><code>家の中継: 結果を置いた（…: 予約できた N 件・要確認 N 件…）</code></td><td>家の中継</td><td>レコーダーに送り、結果を返した</td></tr>
+    <tr><td><code>待機予約: 要確認（（番組名）: …）</code></td><td>どちらも</td><td>レコーダーに送れなかった、または確認が要る。後ろが理由（例: <code>重なる予約があります</code>・<code>放送が終わったため、送りませんでした</code>・<code>保護されているため、削除しませんでした</code>）</td></tr>
+    <tr><td><code>リモート: 家の中継がまだ送れていない操作 N 件（レコーダーにつながらなかった）</code></td><td>家の中継</td><td>家の中継からレコーダーに届かなかった。次の確認でやり直す</td></tr>
+    <tr><td><code>リモート: この端末は家の外にいる。家の中継の仕事は、家に戻るまで止める</code></td><td>家の中継</td><td>家の中継の端末が家の外と判断された（Wi-Fi が切れたなど）</td></tr>
+    <tr><td><code>リモート: 別の家の中継が写しを置いていた。…（家の中継は 1 台にする）</code></td><td>家の中継</td><td>家の中継が 2 台ある。1 台にする</td></tr>
+    <tr><td><code>リモート: Google ドライブと連携していないので、動けない</code></td><td>どちらも</td><td>Google ドライブ連携が切れている。リモートの設定で、連携を有効にし直す</td></tr>
+    <tr><td><code>リモート: この端末の鍵の包みが無い（…）</code></td><td>外の端末</td><td>家の中継とのペアリングが外れている・まだ済んでいない。続くときは、もう一度ペアリングする</td></tr>
+  </table>
+
+  <h3>家の中継の裏の仕事・自動更新</h3>
+  <table>
+    <tr><th>記録</th><th>意味</th><th>試すこと</th></tr>
+    <tr><td><code>リモート（裏の仕事）: 変わったものはありませんでした</code></td><td>家の中継の確認が、ふつうに動いた（うまく動いているときの記録）</td><td>—</td></tr>
+    <tr><td><code>リモート（裏の仕事）: 動けない（Job was cancelled）</code></td><td>Android が、裏の仕事を途中で止めた</td><td>家の中継の端末の省電力を外す（<a href="faq.html">よくある質問の「家の中継が動かない」</a>）</td></tr>
+    <tr><td>端末を操作するまで、記録が何時間も空いている</td><td>裏の仕事が動かされていない（省電力で眠らされている）</td><td>同上</td></tr>
+    <tr><td><code>自動更新: 中継先（Google ドライブ）から受け取りました（…）</code></td><td>外の端末が、家の中継の写しを受け取った</td><td>—</td></tr>
+    <tr><td><code>自動更新: 中継先（Google ドライブ）から受け取りました。家の中継がまだ新しい情報を置いていません（…）</code></td><td>家の中継が、しばらく写しを置いていない</td><td>家の中継の端末の動作ログで、裏の仕事が動いているかを見る</td></tr>
+    <tr><td><code>自動更新: 家の外なので、レコーダーから読めませんでした</code></td><td>リモートを使っていない端末が家の外にいる</td><td>家の Wi-Fi で使う</td></tr>
+    <tr><td><code>番組リマインダー: 通知の許可が無いので知らせられない（…）</code> / <code>待機予約: 通知の許可が無いので知らせられない（…）</code></td><td>通知が許可されていない</td><td>端末の設定で、HomeRec の通知を許可する</td></tr>
+  </table>
+
+  <h3>起動・そのほか</h3>
+  <table>
+    <tr><th>記録</th><th>意味</th><th>試すこと</th></tr>
+    <tr><td><code>前回は起動から N 秒で落ちたので、セーフモードで始めた（…）</code></td><td>起動してすぐ落ちたので、番組表・設定を読まずに始めた</td><td>動作ログを共有して、お問い合わせから送ってください</td></tr>
+    <tr><td><code>家の機器とつなぐ許可: …</code> / <code>通知の許可: …</code></td><td>Android の許可の結果</td><td>許可しなかったときは、端末の設定 → アプリ → HomeRec → 権限で許可する</td></tr>
+    <tr><td><code>ウィジェットから合図を送れなかった: …</code></td><td>ウィジェットのボタンが失敗した</td><td>アプリを開いて、家の判定の記録を確かめる</td></tr>
+    <tr><td><code>お知らせ: 読めない（…）</code></td><td>開発者からのお知らせを読めなかった（アプリの動きには関係しません）</td><td>—</td></tr>
+    <tr><td><code>Google Play の購入につながらない（…）</code></td><td>有料オプションの確認で、Google Play に届かなかった</td><td>Play ストアを開いて、ログインしているかを確かめる</td></tr>
+  </table>
+
+  <h2 id="errors">通信のエラーの中身</h2>
+  <p>記録の <code>（…）</code> や <code>: …</code> の後ろの英語は、Android や通信が返した理由です。よく出るものは次のとおりです。</p>
+  <table>
+    <tr><th>英語の理由（一部）</th><th>意味</th></tr>
+    <tr><td><code>failed to connect to …</code> / <code>connect timed out</code> / <code>timeout</code></td><td>相手（レコーダー・テレビ）に届かない。電源が切れている・寝ている・別のネットワークにいる</td></tr>
+    <tr><td><code>ECONNREFUSED</code> / <code>Connection refused</code></td><td>相手には届いたが、断られた。機器が起動の途中・その機能が切れている</td></tr>
+    <tr><td><code>Read timed out</code></td><td>つながったが、答えが返らなかった。機器が忙しい（録画中・ダビング中など）</td></tr>
+    <tr><td><code>Unable to resolve host "www.googleapis.com"</code></td><td>端末がインターネットにつながっていない（Wi-Fi が切れている・眠っている）</td></tr>
+    <tr><td><code>Job was cancelled</code></td><td>Android が、裏の仕事を止めた（省電力）</td></tr>
+    <tr><td><code>HTTP 401</code> / <code>HTTP 403</code></td><td>Google ドライブの許可が切れた。リモートの設定で連携し直す</td></tr>
+  </table>
+
+  <h2>うまく動いているときの例</h2>
+  <ul>
+    <li>起動: <code>HomeRec（Android 版 …）を起動した。…</code> のあとに <code>番組表（…）を （機種） から読んだ: N 局、N 番組</code></li>
+    <li>レコーダーを起こす: <code>（機種） が起きた（最初の合図から N 秒、合図 N 回）</code></li>
+    <li>家の中継: <code>リモート（裏の仕事）: 変わったものはありませんでした</code> が、選んだ確認の間隔ごとに並ぶ（Android の決まりで、少し遅れることがあります）</li>
+    <li>外の端末: <code>自動更新: 中継先（Google ドライブ）から受け取りました（…）</code></li>
+  </ul>
+
+  <h2>解決しないとき</h2>
+  <p>動作ログを読んでも、AI アプリに聞いても解決しないときは、<a href="contact.html">お問い合わせ</a>から、困っていることと動作ログ（AI アプリに聞いたときは、その答えも）を送ってください。
+    お返事が必要なときは、お返事を受け取るメールアドレスを必ずご記入ください。</p>
+</main>
+<footer class="site-footer"><div class="inner">
+  <a href="changes.html">更新履歴</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="contact.html">お問い合わせ</a> ・ <a href="https://note.com/sleightworks">開発のお話（note）</a> ・ <a href="https://x.com/sleightworks">X（@sleightworks）</a> ・ <a href="../">sleightworks のアプリ</a><br>
+  HomeRec は個人の開発者が作っている非公式のアプリで、Sony グループとは関係ありません。「Sony」「BRAVIA」「Video &amp; TV SideView」は Sony グループの商標です。<br>
+  © sleightworks
+</div></footer>
+</body>
+</html>

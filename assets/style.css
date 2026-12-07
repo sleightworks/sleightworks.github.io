@@ -120,3 +120,6 @@ th { background: var(--soft); }
 .changes dt { font-weight: 700; margin-top: 18px; }
 .changes dd { margin: 4px 0 0 0; }
 .changes ul { margin: 4px 0; padding-left: 1.3em; }
+
+/* AI アプリに貼り付ける文（よくある質問）。折り返して、横に流れないようにする */
+pre.prompt { white-space: pre-wrap; word-break: break-word; background: rgba(127,127,127,.12); border-radius: 8px; padding: 12px; font-size: .9em; line-height: 1.6; }

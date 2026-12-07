@@ -1,1 +1,1 @@
-{"adsFrom":"2026-12-21T10:00:00+09:00","notices":[]}
+{"adsFrom":"2026-12-21T10:00:00+09:00","notices":[{"id":"2026-12-07-check-a","title":"お知らせの確認 1（開発用）","body":"開発中のバージョンで、お知らせの出方を確認するためのものです。すぐに消します。","minVersion":62,"maxVersion":62,"lang":"ja"},{"id":"2026-12-07-check-b","title":"お知らせの確認 2（開発用）","body":"窓と NEW の印の確認です。\nこの文は、確認が終わったらすぐに消します。","url":"https://sleightworks.github.io/homerec/faq.html","minVersion":62,"maxVersion":62,"lang":"ja"}]}

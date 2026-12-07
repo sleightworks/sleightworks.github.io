@@ -145,8 +145,9 @@
   <p>記録の <code>（…）</code> や <code>: …</code> の後ろの英語は、Android や通信が返した理由です。よく出るものは次のとおりです。</p>
   <table>
     <tr><th>英語の理由（一部）</th><th>意味</th></tr>
-    <tr><td><code>failed to connect to …</code> / <code>connect timed out</code> / <code>timeout</code></td><td>相手（レコーダー・テレビ）に届かない。電源が切れている・寝ている・別のネットワークにいる</td></tr>
+    <tr><td><code>つながらない（SocketTimeoutException: failed to connect to …）</code> / <code>connect timed out</code> / <code>timeout</code></td><td>相手（レコーダー・テレビ）に届かない。電源が切れている・寝ている・別のネットワークにいる</td></tr>
     <tr><td><code>ECONNREFUSED</code> / <code>Connection refused</code></td><td>相手には届いたが、断られた。機器が起動の途中・その機能が切れている</td></tr>
+    <tr><td><code>Software caused connection abort</code></td><td>通信の途中で、端末の側で切れた（Wi-Fi の切り替え・電波が弱い・画面を消して通信が止められた）</td></tr>
     <tr><td><code>Read timed out</code></td><td>つながったが、答えが返らなかった。機器が忙しい（録画中・ダビング中など）</td></tr>
     <tr><td><code>Unable to resolve host "www.googleapis.com"</code></td><td>端末がインターネットにつながっていない（Wi-Fi が切れている・眠っている）</td></tr>
     <tr><td><code>Job was cancelled</code></td><td>Android が、裏の仕事を止めた（省電力）</td></tr>

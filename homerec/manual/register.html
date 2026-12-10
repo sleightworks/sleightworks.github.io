@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>機器を登録する - HomeRec の使い方</title>
+<meta name="description" content="レコーダー・テレビ・ホームシアターを探して登録する。見つからないとき、名前と色、登録の解除。">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://sleightworks.github.io/homerec/manual/register.html">
+<meta property="og:title" content="機器を登録する - HomeRec の使い方">
+<meta property="og:description" content="レコーダー・テレビ・ホームシアターを探して登録する。見つからないとき、名前と色、登録の解除。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sleightworks.github.io/homerec/manual/register.html">
+<meta property="og:image" content="https://sleightworks.github.io/assets/og-homerec.png?v=2">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+<!-- アクセス解析（GoatCounter。クッキーを使わず、IP アドレスも残さない。プライバシーポリシーの「このサイトのアクセス解析」） -->
+<script data-goatcounter="https://sleightworks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="../"><img src="../../assets/homerec-icon.png" alt="" width="32" height="32">HomeRec</a>
+  <nav>
+    <a href="../">紹介</a>
+    <a href="./" aria-current="page">使い方</a>
+    <a href="../devices.html">対応機種</a>
+    <a href="../faq.html">よくある質問</a>
+    <a href="../tester.html">モニター募集</a>
+    <a href="../contact.html">お問い合わせ</a>
+  </nav>
+  <a class="maker" href="../../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
+</div></header>
+<div class="manual">
+<nav class="toc" aria-label="使い方の目次">
+  <form class="toc-search" action="find.html" method="get" role="search">
+    <input type="search" name="q" placeholder="使い方を検索" aria-label="使い方を検索">
+    <button type="submit">検索</button>
+  </form>
+  <details>
+  <summary>目次を開く</summary>
+  <ul>
+    <li><a class="top-link" href="./">使い方のトップ</a></li>
+  </ul>
+  <h2>はじめに</h2>
+  <ul>
+    <li><a href="start.html">はじめの準備</a></li>
+    <li><a href="register.html" aria-current="page">機器を登録する</a></li>
+    <li><a href="ai.html">AI に聞く（おすすめ）</a></li>
+    <li><a href="demo.html">体験モードで試す</a></li>
+    <li><a href="sideview.html">SideView との違い</a></li>
+  </ul>
+  <h2>基本の操作</h2>
+  <ul>
+    <li><a href="home.html">ホーム</a></li>
+    <li><a href="guide.html">番組表を見る</a></li>
+    <li><a href="reserve.html">番組表から録画予約する</a></li>
+    <li><a href="timers.html">予約を見る・変える・取り消す</a></li>
+    <li><a href="titles.html">録画を見る・再生する</a></li>
+    <li><a href="search.html">番組・録画を探す</a></li>
+    <li><a href="remote.html">リモコン</a></li>
+  </ul>
+  <h2>便利な使い方</h2>
+  <ul>
+    <li><a href="outside.html">外から予約する（家の中継）</a></li>
+    <li><a href="player.html">プレーヤー（録画の再生を操作する）</a></li>
+    <li><a href="rules.html">おまかせ録画（条件で自動で予約）</a></li>
+    <li><a href="reminders.html">番組リマインダー</a></li>
+    <li><a href="auto-update.html">自動更新</a></li>
+    <li><a href="widget.html">ウィジェット</a></li>
+    <li><a href="favorites.html">お気に入り番組表のタブ</a></li>
+    <li><a href="tv-apps.html">テレビのアプリ・入力・USB HDD</a></li>
+  </ul>
+  <h2>設定</h2>
+  <ul>
+    <li><a href="settings.html">設定の一覧</a></li>
+    <li><a href="extended.html">拡張設定</a></li>
+  </ul>
+  <h2>困ったとき</h2>
+  <ul>
+    <li><a href="../faq.html">よくある質問</a></li>
+    <li><a href="../log-guide.html">動作ログの読み方</a></li>
+    <li><a href="../contact.html">お問い合わせ</a></li>
+  </ul>
+  </details>
+</nav>
+<script>/* 広い画面では目次を開いておく（狭い画面はたたんで、本文を先に見せる） */
+if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc details").open = true;</script>
+<main>
+  <p class="crumbs"><a href="./">使い方</a> ＞ はじめに</p>
+  <h1>機器を登録する</h1>
+  <p class="lead">家のレコーダー・テレビ（ブラビア）・ホームシアターを探して、HomeRec に登録します。一度登録すれば、次からは電源が切れていても（待機中でも）アプリから起こせます。</p>
+
+  <h2 id="steps">登録のしかた</h2>
+  <ol class="steps">
+    <li>レコーダー・テレビの<strong>電源を入れて</strong>おきます（機種によっては、電源が切れているあいだは見つからない・登録できないことがあります）</li>
+    <li>設定（右上の歯車）→「<strong>機器登録・設定</strong>」を開きます</li>
+    <li>右上の ＋（機器を探して登録する）を押します。家の機器を探します（10 秒ほど）</li>
+    <li>「見つかった機器（まだ登録していない）」に出た機器の「<strong>登録する</strong>」を押します</li>
+  </ol>
+  <figure class="phone"><img src="../../assets/shots/8-devices.jpg" alt="機器の一覧の画面" loading="lazy"><figcaption>登録した機器の一覧</figcaption></figure>
+
+  <h2 id="tv">テレビ・ホームシアターの登録（4 けたの番号）</h2>
+  <ul>
+    <li>テレビの「登録する」を押すと、テレビの画面に 4 けたの番号（PIN）が出ます。HomeRec の「テレビに出た番号を入れてください」の欄に入れると、登録できます</li>
+    <li>ホームシアターは、ホームシアターをつないでいるテレビの画面に 4 けたの番号が出ます。同じように入れます（ホームシアターは、バージョン 0.6.48 から）</li>
+    <li>「PIN が違うか、時間が過ぎました」と出たら、もう一度「登録する」を押すと、新しい番号が出ます</li>
+    <li>「登録できる端末の数を超えています」と出たら、テレビ（ホームシアター）の設定で、使っていない登録済みの機器を 1 つ消してから、もう一度押します（一例: ［モバイル機器の登録解除］。名前は機種によって違います）</li>
+  </ul>
+
+  <h2 id="notfound">見つからないとき</h2>
+  <ul>
+    <li>スマホとレコーダーが、同じ Wi-Fi（同じルーター）につながっているかを確認してください</li>
+    <li>「待機中のソニーの機器があります」と出たら、リモコンでレコーダーの電源を入れてから、もう一度 ＋ を押します</li>
+    <li>テレビは、電源が切れていると見つかりません。電源を入れてから探してください</li>
+    <li>「この端末からの操作を受け付けていません」と出たら、レコーダーの設定で、この端末を許可してから（一例: ［ホームサーバー設定］＞［未登録機器一覧］でこの端末を登録する）、もう一度「登録する」を押します</li>
+    <li>家の中なのに「家の外」と出るときは、「<a href="extended.html">拡張設定</a>」の「ネットワークの調査（3 分）」で状況を調べられます</li>
+  </ul>
+
+  <h2 id="state">機器の状態を見る・起こす</h2>
+  <ul>
+    <li>右上の ⓘ（詳しく表示する）を押すと、電源・HDD の録画可能容量・録画した番組の数などの状態も出ます</li>
+    <li>レコーダーを起こして情報を新しくするときは、⟳（レコーダーを起こして、情報を新しくする）を押します（最長 60 秒）</li>
+    <li>「60 秒待っても起きませんでした」と出るときは、レコーダーの待機の設定（一例: スタンバイモード）が「低消費待機」になっていないかを確認してください。「標準」や「瞬間起動」にすると起こせます（設定の名前は機種によって違います）</li>
+  </ul>
+
+  <h2 id="edit">名前・色・並び・録画モード</h2>
+  <ul>
+    <li>右上の「編集」で、機器の並べ替え・名前とアイコンの色の変更・登録解除ができます。「リビングのレコーダー」のように名前と色を付けると、予約一覧・録画一覧・リモコンで、どの機器か一目で分かります</li>
+    <li>名前を空にすると、機器が答えた名前（機種名）に戻ります</li>
+    <li>レコーダーでは「選べる録画モード」も選べます。DR（高画質）はいつも選ばれます。ほかは、お使いのレコーダーの説明書にある録画モードだけを選んでください（予約の画面に出ます）</li>
+  </ul>
+  <figure class="phone"><img src="../../assets/shots/6-device-edit.jpg" alt="機器の設定の画面" loading="lazy"><figcaption>機器ごとの名前・色・録画モード</figcaption></figure>
+
+  <h2 id="remove">登録を解除する</h2>
+  <ul>
+    <li>「編集」で機器を選び、「登録解除」を押します。機器の中の録画や予約は消えません。また ＋ で探せば、登録し直せます</li>
+    <li>その機器あての待機予約・リモート操作があるときは、一緒に消えます</li>
+  </ul>
+
+  <h2 id="source">番組表を読むレコーダー（2 台以上のとき）</h2>
+  <p>レコーダーを 2 台以上登録すると、受信できる局の多いほうから番組表を読むように勧めることがあります。あとから変えるときは、設定 →「チャンネル設定」の「番組表の取得元レコーダー」で選びます（<a href="settings.html#channels">設定の一覧</a>）。</p>
+  <div class="platform"><strong>iPhone 版との違い</strong>: iPhone 版は準備中です（できたら、違う所をここに書きます）。</div>
+  <div class="pager"><a href="start.html">← はじめの準備</a><a href="ai.html">AI に聞く（おすすめ） →</a></div>
+</main>
+</div>
+<footer class="site-footer"><div class="inner">
+  <a href="../changes.html">更新履歴</a> ・ <a href="../notices.html">お知らせの履歴</a> ・ <a href="../privacy.html">プライバシーポリシー</a> ・ <a href="../contact.html">お問い合わせ</a> ・ <a href="https://note.com/sleightworks">開発のお話（note）</a> ・ <a href="https://x.com/sleightworks">X（@sleightworks）</a> ・ <a href="../../">sleightworks のアプリ</a><br>
+  HomeRec は個人の開発者が作っている非公式のアプリで、Sony グループとは関係ありません。「Sony」「BRAVIA」「Video &amp; TV SideView」は Sony グループの商標です。<br>
+  © sleightworks
+</div></footer>
+</body>
+</html>

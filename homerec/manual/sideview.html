@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SideView との違い - HomeRec の使い方</title>
+<meta name="description" content="Video &amp; TV SideView と HomeRec の機能の比べ: できること・できないこと・使い方の違い。">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://sleightworks.github.io/homerec/manual/sideview.html">
+<meta property="og:title" content="SideView との違い - HomeRec の使い方">
+<meta property="og:description" content="Video &amp; TV SideView と HomeRec の機能の比べ: できること・できないこと・使い方の違い。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sleightworks.github.io/homerec/manual/sideview.html">
+<meta property="og:image" content="https://sleightworks.github.io/assets/og-homerec.png?v=2">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+<!-- アクセス解析（GoatCounter。クッキーを使わず、IP アドレスも残さない。プライバシーポリシーの「このサイトのアクセス解析」） -->
+<script data-goatcounter="https://sleightworks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="../"><img src="../../assets/homerec-icon.png" alt="" width="32" height="32">HomeRec</a>
+  <nav>
+    <a href="../">紹介</a>
+    <a href="./" aria-current="page">使い方</a>
+    <a href="../devices.html">対応機種</a>
+    <a href="../faq.html">よくある質問</a>
+    <a href="../tester.html">モニター募集</a>
+    <a href="../contact.html">お問い合わせ</a>
+  </nav>
+  <a class="maker" href="../../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
+</div></header>
+<div class="manual">
+<nav class="toc" aria-label="使い方の目次">
+  <form class="toc-search" action="find.html" method="get" role="search">
+    <input type="search" name="q" placeholder="使い方を検索" aria-label="使い方を検索">
+    <button type="submit">検索</button>
+  </form>
+  <details>
+  <summary>目次を開く</summary>
+  <ul>
+    <li><a class="top-link" href="./">使い方のトップ</a></li>
+  </ul>
+  <h2>はじめに</h2>
+  <ul>
+    <li><a href="start.html">はじめの準備</a></li>
+    <li><a href="register.html">機器を登録する</a></li>
+    <li><a href="ai.html">AI に聞く（おすすめ）</a></li>
+    <li><a href="demo.html">体験モードで試す</a></li>
+    <li><a href="sideview.html" aria-current="page">SideView との違い</a></li>
+  </ul>
+  <h2>基本の操作</h2>
+  <ul>
+    <li><a href="home.html">ホーム</a></li>
+    <li><a href="guide.html">番組表を見る</a></li>
+    <li><a href="reserve.html">番組表から録画予約する</a></li>
+    <li><a href="timers.html">予約を見る・変える・取り消す</a></li>
+    <li><a href="titles.html">録画を見る・再生する</a></li>
+    <li><a href="search.html">番組・録画を探す</a></li>
+    <li><a href="remote.html">リモコン</a></li>
+  </ul>
+  <h2>便利な使い方</h2>
+  <ul>
+    <li><a href="outside.html">外から予約する（家の中継）</a></li>
+    <li><a href="player.html">プレーヤー（録画の再生を操作する）</a></li>
+    <li><a href="rules.html">おまかせ録画（条件で自動で予約）</a></li>
+    <li><a href="reminders.html">番組リマインダー</a></li>
+    <li><a href="auto-update.html">自動更新</a></li>
+    <li><a href="widget.html">ウィジェット</a></li>
+    <li><a href="favorites.html">お気に入り番組表のタブ</a></li>
+    <li><a href="tv-apps.html">テレビのアプリ・入力・USB HDD</a></li>
+  </ul>
+  <h2>設定</h2>
+  <ul>
+    <li><a href="settings.html">設定の一覧</a></li>
+    <li><a href="extended.html">拡張設定</a></li>
+  </ul>
+  <h2>困ったとき</h2>
+  <ul>
+    <li><a href="../faq.html">よくある質問</a></li>
+    <li><a href="../log-guide.html">動作ログの読み方</a></li>
+    <li><a href="../contact.html">お問い合わせ</a></li>
+  </ul>
+  </details>
+</nav>
+<script>/* 広い画面では目次を開いておく（狭い画面はたたんで、本文を先に見せる） */
+if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc details").open = true;</script>
+<main>
+  <p class="crumbs"><a href="./">使い方</a> ＞ はじめに</p>
+  <h1>SideView との違い</h1>
+  <p class="lead">HomeRec は、ソニーの「Video &amp; TV SideView」（2027 年 3 月 30 日が最後の利用日）の代わりに使えるように作った、<strong>別のアプリ</strong>です。個人の開発者が作っている非公式のアプリで、ソニーとは関係ありません。SideView と同じことができる所・できない所・使い方が違う所をまとめます。</p>
+
+  <h2 id="table">主な機能の比べ</h2>
+  <div class="table-wrap"><table>
+    <tr><th>やりたいこと</th><th>HomeRec</th><th>HomeRec では</th></tr>
+    <tr><td>スマホをリモコンにする</td><td>○</td><td>レコーダー・ブラビア・ホームシアターのリモコン。テレビのアプリの起動・入力の切り替えもできます（<a href="remote.html">リモコン</a>・<a href="tv-apps.html">テレビのアプリ・入力</a>）</td></tr>
+    <tr><td>番組表を見る</td><td>○</td><td>レコーダーが受信している番組表を読みます。<strong>レコーダーが必要です</strong>（<a href="guide.html">番組表を見る</a>）</td></tr>
+    <tr><td>家の中から録画予約</td><td>○</td><td>番組表・検索から予約・変更・取り消し（<a href="reserve.html">録画予約</a>・<a href="timers.html">予約を見る・変える</a>）</td></tr>
+    <tr><td>外から録画予約</td><td>○</td><td>家に置くもう 1 台のスマホ・タブレット（家の中継）と、Google アカウントを使います（<a href="outside.html">外から予約する</a>）</td></tr>
+    <tr><td>録画の一覧を見る・整理する</td><td>○</td><td>保護・削除・重複を探す（<a href="titles.html">録画を見る・再生する</a>）</td></tr>
+    <tr><td>録画を再生する</td><td>△</td><td>レコーダーに再生させて、<strong>テレビに映します</strong>。スマホで一時停止・シーク・チャプターを操作できます（<a href="player.html">プレーヤー</a>）</td></tr>
+    <tr><td>番組を探す</td><td>○</td><td>番組表とこれまでの録画から、言葉でまとめて探します（<a href="search.html">番組・録画を探す</a>）</td></tr>
+    <tr><td>おまかせ・まる録</td><td>○</td><td>レコーダー本体の条件を、アプリから作る・変える・消す（<a href="rules.html">おまかせ録画</a>）</td></tr>
+    <tr><td>番組を知らせてもらう</td><td>○</td><td>条件に当たる番組が番組表に新しく出たら知らせます（放送の前に知らせる機能ではありません）（<a href="reminders.html">番組リマインダー</a>）</td></tr>
+    <tr><td>外からどこでも視聴</td><td>×</td><td rowspan="3">録画をスマホで再生する機能はありません。録画の再生には、ほかの再生アプリ（DiXiM Play など）をお使いください（使える機種は、各アプリの案内でご確認ください）</td></tr>
+    <tr><td>家じゅうどこでも視聴</td><td>×</td></tr>
+    <tr><td>ワイヤレスおでかけ転送</td><td>×</td></tr>
+    <tr><td>番組の写真・ランキング</td><td>×</td><td>メーカーのサーバーの情報は使いません。代わりに、手元の番組表から、放送中・新番組・お気に入りの番組をホームに並べます（<a href="home.html">ホーム</a>）</td></tr>
+  </table></div>
+  <p class="note">○ できる　△ やり方が違う　× できない。動くことを確認した機種は<a href="../devices.html">対応機種</a>をご覧ください。</p>
+
+  <h2 id="diff">使い方の違い</h2>
+  <ul>
+    <li><strong>メーカーのサーバーを使いません</strong>: 家の中では、スマホからレコーダーへ直接つなぎます。家の外からは、家の中継（家に置く端末）と Google ドライブを通します</li>
+    <li><strong>予約は消えません</strong>: 予約はレコーダーの中にあるので、SideView で入れた予約も、HomeRec の予約一覧にそのまま出ます</li>
+    <li><strong>家の外で予約したとき</strong>: 予約がレコーダーに入るまで、家の中継が確かめる間隔だけかかることがあります（結果が届いたら、予約一覧が更新されます）</li>
+    <li><strong>端末</strong>: Android 9 以上です。iPhone 版は、開発の準備を進めています</li>
+    <li><strong>登録のやり直し</strong>: HomeRec は別のアプリなので、レコーダー・テレビの登録は、HomeRec でもう一度します（<a href="register.html">機器を登録する</a>）。テレビは、登録できる端末の数に上限があります</li>
+  </ul>
+
+  <h2 id="more">HomeRec で足した主な使い方</h2>
+  <ul>
+    <li><a href="titles.html#duplicates">重複を探す</a>: 同じ番組の録画を見つけて、まとめて消す</li>
+    <li><a href="favorites.html">お気に入り番組表のタブ</a>: 検索の条件から、ホームに自分だけの番組表を作る</li>
+    <li><a href="timers.html">待機予約</a>: 家のレコーダーに届かないときの予約を、家の Wi-Fi に戻ったら送る</li>
+    <li><a href="auto-update.html">自動更新</a>: 番組表・予約一覧・録画一覧を、決めた時刻に新しくする</li>
+    <li><a href="widget.html">ウィジェット</a>: ホーム画面から、レコーダーを起こす</li>
+    <li><a href="ai.html">AI に聞く</a>: ご自身の AI アプリに、このサイトを読んでから答えてもらう</li>
+  </ul>
+  <p class="note">SideView の終了について（ソニーのお知らせ）は、「<a href="../sideview.html">SideView が終わったら</a>」にまとめています。</p>
+  <div class="pager"><a href="demo.html">← 体験モードで試す</a><a href="home.html">ホーム →</a></div>
+</main>
+</div>
+<footer class="site-footer"><div class="inner">
+  <a href="../changes.html">更新履歴</a> ・ <a href="../notices.html">お知らせの履歴</a> ・ <a href="../privacy.html">プライバシーポリシー</a> ・ <a href="../contact.html">お問い合わせ</a> ・ <a href="https://note.com/sleightworks">開発のお話（note）</a> ・ <a href="https://x.com/sleightworks">X（@sleightworks）</a> ・ <a href="../../">sleightworks のアプリ</a><br>
+  HomeRec は個人の開発者が作っている非公式のアプリで、Sony グループとは関係ありません。「Sony」「BRAVIA」「Video &amp; TV SideView」は Sony グループの商標です。<br>
+  © sleightworks
+</div></footer>
+</body>
+</html>

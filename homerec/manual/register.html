@@ -99,7 +99,19 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>右上の ＋（機器を探して登録する）を押します。家の機器を探します（10 秒ほど）</li>
     <li>「見つかった機器（まだ登録していない）」に出た機器の「<strong>登録する</strong>」を押します</li>
   </ol>
-  <figure class="phone"><img src="../../assets/shots/8-devices.jpg" alt="機器の一覧の画面" loading="lazy"><figcaption>登録した機器の一覧</figcaption></figure>
+  <figure class="phone"><img src="../../assets/manual/m-devices.jpg" alt="機器の一覧の画面" loading="lazy"><figcaption>登録した機器の一覧</figcaption></figure>
+
+  <div class="important" id="quality">
+    <span class="label">重要！</span><h3>レコーダーを登録したら、録画モードをレコーダーに合わせてください</h3>
+    <p>選べる録画モードは、レコーダーの機種によって違います（たとえば、古い機種には EER が無いことがあります）。HomeRec は機種の名前からは見分けられないため、最初は 8 つ（DR・XR・XSR・SR・LSR・LR・ER・EER）すべてを予約の画面に出します。レコーダーに無い録画モードで予約すると、予約できないおそれがあります。</p>
+    <ol>
+      <li>お使いのレコーダーにある録画モードを確認します。レコーダーの<strong>説明書</strong>（録画モードの一覧の表）か、<strong>レコーダーの画面</strong>（リモコンで番組表から予約するときに選べる録画モード）で確認できます</li>
+      <li>HomeRec の設定（右上の歯車）→「機器登録・設定」→ 右上の「編集」→ レコーダーを押します</li>
+      <li>「<strong>選べる録画モード</strong>」で、レコーダーに無いものを外し、「設定」を押します（DR はどの機種にもあるので、いつも選ばれています）</li>
+    </ol>
+    <p>レコーダーを 2 台以上登録したときは、1 台ずつ合わせてください。EER を外すと、予約の画面では ER が「ER（長時間）」と出ます。</p>
+  <figure class="phone"><img src="../../assets/manual/m-device-edit.jpg" alt="機器の編集の窓（名前・アイコンの色・選べる録画モード）" loading="lazy"><figcaption>「選べる録画モード」で、レコーダーに無いものを外す</figcaption></figure>
+  </div>
 
   <h2 id="tv">テレビ・ホームシアターの登録（4 けたの番号）</h2>
   <ul>
@@ -129,9 +141,8 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <ul>
     <li>右上の「編集」で、機器の並べ替え・名前とアイコンの色の変更・登録解除ができます。「リビングのレコーダー」のように名前と色を付けると、予約一覧・録画一覧・リモコンで、どの機器か一目で分かります</li>
     <li>名前を空にすると、機器が答えた名前（機種名）に戻ります</li>
-    <li>レコーダーでは「選べる録画モード」も選べます。DR（高画質）はいつも選ばれます。ほかは、お使いのレコーダーの説明書にある録画モードだけを選んでください（予約の画面に出ます）</li>
+    <li>レコーダーでは「選べる録画モード」も選べます。DR（高画質）はいつも選ばれます。ほかは、お使いのレコーダーの説明書にある録画モードだけを選んでください（予約の画面に出ます。<a href="#quality">録画モードを合わせる</a>）</li>
   </ul>
-  <figure class="phone"><img src="../../assets/shots/6-device-edit.jpg" alt="機器の設定の画面" loading="lazy"><figcaption>機器ごとの名前・色・録画モード</figcaption></figure>
 
   <h2 id="remove">登録を解除する</h2>
   <ul>

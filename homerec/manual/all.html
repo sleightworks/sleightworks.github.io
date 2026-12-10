@@ -115,7 +115,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
 
   <h3 id="start-first">最初にすること（4 つ）</h3>
   <ol class="steps">
-    <li><strong>機器を登録する</strong>: 設定（右上の歯車）→「機器登録・設定」→ 右上の ＋ で、家のレコーダー・テレビを探して登録します（<a href="#register">機器を登録する</a>）</li>
+    <li><strong>機器を登録する</strong>: 設定（右上の歯車）→「機器登録・設定」→ 右上の ＋ で、家のレコーダー・テレビを探して登録します（<a href="#register">機器を登録する</a>）。<strong>レコーダーを登録したら、録画モードをレコーダーに合わせます</strong>（<a href="#register-quality">重要！ 録画モードを合わせる</a>）</li>
     <li><strong>番組表を開く</strong>: 下のメニューの「番組表」を開くと、レコーダーから番組表を読みます（10 秒ほど）（<a href="#guide">番組表を見る</a>）</li>
     <li><strong>予約してみる</strong>: 番組を押して「録画予約」を押します（<a href="#reserve">番組表から録画予約する</a>）</li>
     <li><strong>自動更新を決める</strong>: 設定 →「自動更新」で、番組表・予約一覧・録画一覧を毎日決めた時刻に新しくします（<a href="#auto-update">自動更新</a>）</li>
@@ -129,6 +129,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li><strong>右上の ⟳</strong>: その画面の情報を、レコーダーから読み直します</li>
   </ul>
   <p class="note">わからないことは、<a href="#ai">ご自身の AI アプリに聞く</a>と、やりたいことに合わせて手順を教えてもらえます。</p>
+  <figure class="phone"><img src="../../assets/manual/m-recmenu.jpg" alt="録画メニューの画面" loading="lazy"><figcaption>下のメニューの「録画メニュー」</figcaption></figure>
   <div class="platform"><strong>iPhone 版との違い</strong>: iPhone 版は準備中です（できたら、違う所をここに書きます）。</div>
   
   </section>
@@ -145,7 +146,19 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>右上の ＋（機器を探して登録する）を押します。家の機器を探します（10 秒ほど）</li>
     <li>「見つかった機器（まだ登録していない）」に出た機器の「<strong>登録する</strong>」を押します</li>
   </ol>
-  <figure class="phone"><img src="../../assets/shots/8-devices.jpg" alt="機器の一覧の画面" loading="lazy"><figcaption>登録した機器の一覧</figcaption></figure>
+  <figure class="phone"><img src="../../assets/manual/m-devices.jpg" alt="機器の一覧の画面" loading="lazy"><figcaption>登録した機器の一覧</figcaption></figure>
+
+  <div class="important" id="quality">
+    <span class="label">重要！</span><h4>レコーダーを登録したら、録画モードをレコーダーに合わせてください</h4>
+    <p>選べる録画モードは、レコーダーの機種によって違います（たとえば、古い機種には EER が無いことがあります）。HomeRec は機種の名前からは見分けられないため、最初は 8 つ（DR・XR・XSR・SR・LSR・LR・ER・EER）すべてを予約の画面に出します。レコーダーに無い録画モードで予約すると、予約できないおそれがあります。</p>
+    <ol>
+      <li>お使いのレコーダーにある録画モードを確認します。レコーダーの<strong>説明書</strong>（録画モードの一覧の表）か、<strong>レコーダーの画面</strong>（リモコンで番組表から予約するときに選べる録画モード）で確認できます</li>
+      <li>HomeRec の設定（右上の歯車）→「機器登録・設定」→ 右上の「編集」→ レコーダーを押します</li>
+      <li>「<strong>選べる録画モード</strong>」で、レコーダーに無いものを外し、「設定」を押します（DR はどの機種にもあるので、いつも選ばれています）</li>
+    </ol>
+    <p>レコーダーを 2 台以上登録したときは、1 台ずつ合わせてください。EER を外すと、予約の画面では ER が「ER（長時間）」と出ます。</p>
+  <figure class="phone"><img src="../../assets/manual/m-device-edit.jpg" alt="機器の編集の窓（名前・アイコンの色・選べる録画モード）" loading="lazy"><figcaption>「選べる録画モード」で、レコーダーに無いものを外す</figcaption></figure>
+  </div>
 
   <h3 id="register-tv">テレビ・ホームシアターの登録（4 けたの番号）</h3>
   <ul>
@@ -175,9 +188,8 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <ul>
     <li>右上の「編集」で、機器の並べ替え・名前とアイコンの色の変更・登録解除ができます。「リビングのレコーダー」のように名前と色を付けると、予約一覧・録画一覧・リモコンで、どの機器か一目で分かります</li>
     <li>名前を空にすると、機器が答えた名前（機種名）に戻ります</li>
-    <li>レコーダーでは「選べる録画モード」も選べます。DR（高画質）はいつも選ばれます。ほかは、お使いのレコーダーの説明書にある録画モードだけを選んでください（予約の画面に出ます）</li>
+    <li>レコーダーでは「選べる録画モード」も選べます。DR（高画質）はいつも選ばれます。ほかは、お使いのレコーダーの説明書にある録画モードだけを選んでください（予約の画面に出ます。<a href="#register-quality">録画モードを合わせる</a>）</li>
   </ul>
-  <figure class="phone"><img src="../../assets/shots/6-device-edit.jpg" alt="機器の設定の画面" loading="lazy"><figcaption>機器ごとの名前・色・録画モード</figcaption></figure>
 
   <h3 id="register-remove">登録を解除する</h3>
   <ul>
@@ -206,6 +218,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   </ol>
   <p class="note">「AIに使い方を聞く」は、バージョン 0.6.47 からあります。それより前のバージョンでは、下の文をコピーして使ってください。</p>
 
+  <figure class="phone"><img src="../../assets/manual/m-help.jpg" alt="ヘルプと情報の画面" loading="lazy"><figcaption>設定 →「ヘルプと情報」の「AIに使い方を聞く」</figcaption></figure>
   <h3 id="ai-copy">サイトの文をコピーして使う</h3>
   <p>スマホの別の画面やパソコンで AI アプリを使うときは、次の文の「コピー」を押して（または文を長押しして選んで）コピーし、AI アプリのチャットに貼り付けます。「アプリのバージョン」「わたしの機器」「やりたいこと・わからないこと」の行を書き足して送ってください。</p>
   <pre class="prompt">HomeRec（Sony の BD レコーダー・テレビを家の Wi-Fi で操作するスマホのアプリ）の使い方を教えてください。
@@ -261,6 +274,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   </ol>
   <p>体験モードのあいだは、画面の上に「体験モード中: 作り物のレコーダー・テレビ・番組です」と出ます。</p>
 
+  <figure class="phone"><img src="../../assets/manual/m-empty.jpg" alt="機器が無いときのホームの画面" loading="lazy"><figcaption>機器が無いときのホーム（「体験モードで試す」）</figcaption></figure>
   <h3 id="demo-end">やめ方</h3>
   <ul>
     <li>上の帯の「終了する」か、設定 →「ヘルプと情報」→「体験モードを終了する」を押します。作り物のレコーダー・テレビの登録が外れます</li>
@@ -303,7 +317,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <ul>
     <li><strong>メーカーのサーバーを使いません</strong>: 家の中では、スマホからレコーダーへ直接つなぎます。家の外からは、家の中継（家に置く端末）と Google ドライブを通します</li>
     <li><strong>予約は消えません</strong>: 予約はレコーダーの中にあるので、SideView で入れた予約も、HomeRec の予約一覧にそのまま出ます</li>
-    <li><strong>家の外で予約したとき</strong>: 予約がレコーダーに入るまで、家の中継が確かめる間隔だけかかることがあります（結果が届いたら、予約一覧が更新されます）</li>
+    <li><strong>家の外で予約したとき</strong>: 予約がレコーダーに入るまで、家の中継が確認する間隔だけかかることがあります（結果が届いたら、予約一覧が更新されます）</li>
     <li><strong>端末</strong>: Android 9 以上です。iPhone 版は、開発の準備を進めています</li>
     <li><strong>登録のやり直し</strong>: HomeRec は別のアプリなので、レコーダー・テレビの登録は、HomeRec でもう一度します（<a href="#register">機器を登録する</a>）。テレビは、登録できる端末の数に上限があります</li>
   </ul>
@@ -333,7 +347,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li><strong>ジャンル</strong>: ドラマ・アニメなど、選んだジャンルの番組（ジャンルのタブは足せます）</li>
     <li><strong>お気に入り番組表</strong>: 検索の条件から作った、自分だけのタブ（<a href="#favorites">お気に入り番組表のタブ</a>）</li>
   </ul>
-  <figure class="phone"><img src="../../assets/shots/1-home.jpg" alt="ホームの画面" loading="lazy"><figcaption>ホーム</figcaption></figure>
+  <figure class="phone"><img src="../../assets/manual/m-home.jpg" alt="ホームの画面" loading="lazy"><figcaption>ホーム</figcaption></figure>
   <p class="note">番組表を読んでいない放送の種類の番組は出ません。はじめに「番組表」を一度開いてください。</p>
 
   <h3 id="home-settings">タブとチャンネルを選ぶ（ホームの設定）</h3>
@@ -364,7 +378,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>読み直すときは、右上の ⟳（番組表を新しくする）を押します。毎日決めた時刻に読むには、<a href="#auto-update">自動更新</a>を使います</li>
     <li>画面の上に「（時刻）に（機種）から読みました」と、いつ・どのレコーダーから読んだかが出ます</li>
   </ul>
-  <figure class="phone"><img src="../../assets/shots/2-guide.jpg" alt="番組表の画面" loading="lazy"><figcaption>番組表</figcaption></figure>
+  <figure class="phone"><img src="../../assets/manual/m-guide.jpg" alt="番組表の画面" loading="lazy"><figcaption>番組表</figcaption></figure>
 
   <h3 id="guide-move">放送の種類・日付を切り替える</h3>
   <ul>
@@ -414,19 +428,19 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
         <ul>
           <li><strong>機器</strong>: 録画するレコーダー（2 台以上登録したとき）</li>
           <li><strong>録画先</strong>: HDD か USB HDD</li>
-          <li><strong>録画モード</strong>: DR（高画質）・SR（標準）・EER（長時間）など。選べるものは機種によって違います</li>
+          <li><strong>録画モード</strong>: DR（高画質）・SR（標準）・EER（長時間）など。選べるものは機種によって違います。<strong>最初に、レコーダーにある録画モードだけが出るように合わせてください</strong>（<a href="#register-quality">重要！ 録画モードを合わせる</a>）</li>
           <li><strong>毎回録画</strong>: しない・番組名で毎回・毎日・毎週・月〜金・月〜土</li>
         </ul>
       </li>
       <li>「<strong>OK</strong>」を押すと、レコーダーに予約が入ります。「予約しました。」と出たら終わりです</li>
     </ol>
-    <figure class="phone"><img src="../../assets/shots/2-guide.jpg" alt="番組表の画面" loading="lazy"><figcaption>番組表（番組を押して予約へ）</figcaption></figure>
+    <figure class="phone"><img src="../../assets/manual/m-reserve.jpg" alt="録画予約の画面" loading="lazy"><figcaption>録画予約の画面（録画先・毎回録画・録画モードを選んで OK）</figcaption></figure>
   </div>
-  <div class="shot">ここに「録画予約」の画面の写真（体験モードで撮って差し替えます）</div>
+  <figure class="phone"><img src="../../assets/manual/m-program.jpg" alt="番組の詳しい画面" loading="lazy"><figcaption>番組の詳しい画面（右下の「録画予約」）</figcaption></figure>
 
   <h3 id="reserve-s2">予約した番組の印</h3>
   <ul>
-    <li>予約した番組は、番組表に印が付きます。「予約リスト」（録画メニュー）でも確かめられます</li>
+    <li>予約した番組は、番組表に印が付きます。「予約リスト」（録画メニュー）でも確認できます</li>
     <li>同じ番組は 1 件だけ予約できます。もう予約されている番組では「この番組は、もう予約されています」と出ます（録画先や録画モードを変えたいときは、<a href="#timers">予約を変える</a>）</li>
   </ul>
 
@@ -456,15 +470,15 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <h2>予約を見る・変える・取り消す</h2>
   
   
-  <p class="lead">下のメニューの「録画メニュー」→「予約一覧」で、レコーダーに入っている予約を確かめ、変更・取り消しができます。SideView などほかのアプリで入れた予約も出ます。</p>
+  <p class="lead">下のメニューの「録画メニュー」→「予約一覧」で、レコーダーに入っている予約を確認し、変更・取り消しができます。SideView などほかのアプリで入れた予約も出ます。</p>
 
   <h3 id="timers-tabs">予約一覧の 3 つのタブ</h3>
   <ul>
     <li><strong>予約リスト</strong>: ふつうの予約（毎回録画を含む）</li>
-    <li><strong>おまかせ予約リスト</strong>: レコーダーのおまかせ・まる録が入れた予約（<a href="#rules">おまかせ録画</a>）</li>
     <li><strong>リモート・待機予約</strong>: 家のレコーダーに届かないときに入れた予約・変更・取り消しの、送る前・結果待ちのもの（<a href="#timers-waiting">下の説明</a>）</li>
+    <li><strong>おまかせ予約リスト</strong>: レコーダーのおまかせ・まる録が入れた予約（<a href="#rules">おまかせ録画</a>）</li>
   </ul>
-  <figure class="phone"><img src="../../assets/shots/3-timers.jpg" alt="予約一覧の画面" loading="lazy"><figcaption>予約一覧</figcaption></figure>
+  <figure class="phone"><img src="../../assets/manual/m-timers.jpg" alt="予約一覧の画面" loading="lazy"><figcaption>予約一覧</figcaption></figure>
 
   <h3 id="timers-change">予約を変える・取り消す</h3>
   <ol class="steps">
@@ -510,7 +524,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>上から引っ張るか、右上の ⟳ で、レコーダーを起こして読み直します</li>
     <li>テレビ（対応したブラビア）の USB HDD の録画も出ます（<a href="#tv-apps-usb">テレビの USB HDD</a>）</li>
   </ul>
-  <figure class="phone"><img src="../../assets/shots/4-titles.jpg" alt="録画一覧の画面" loading="lazy"><figcaption>録画一覧</figcaption></figure>
+  <figure class="phone"><img src="../../assets/manual/m-titles.jpg" alt="録画一覧の画面" loading="lazy"><figcaption>録画一覧</figcaption></figure>
 
   <h3 id="titles-menu">絞り込み・並べ替え・まとめ表示</h3>
   <p>右上の ⋮ から選びます。</p>
@@ -528,6 +542,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>「未視聴を外す」「未視聴に戻す」で、未視聴の印を変えられます</li>
   </ul>
 
+  <figure class="phone"><img src="../../assets/manual/m-title.jpg" alt="録画の詳しい画面" loading="lazy"><figcaption>録画の詳しい画面（下に再生・保護・削除）</figcaption></figure>
   <h3 id="titles-play">テレビで再生する</h3>
   <ol class="steps">
     <li>録画を開き、下の「<strong>再生</strong>」を押します</li>
@@ -547,7 +562,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <ul>
     <li>右上の ⋮ →「重複を探す」で、同じ題名で長さの近い録画を、録画の説明（あらすじ）で比べて見つけます</li>
     <li>「同じ放送（題名・長さ・説明が同じ）」「毎回同じ説明の番組（別の回かもしれません）」「題名と長さだけが同じ（説明が無い）」に分けて出します。「同じ放送」だけ、後の放送を初めから選んでいます</li>
-    <li>残す録画を確かめて、「選んだ録画を削除」を押します。重複の録画がすべて消える番組があるときは、注意が出ます</li>
+    <li>残す録画を確認して、「選んだ録画を削除」を押します。重複の録画がすべて消える番組があるときは、注意が出ます</li>
   </ul>
 
   <h3 id="titles-away">家の外では</h3>
@@ -569,6 +584,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   </ol>
   <p class="note">録画を内容や出演者で探すには、録画の説明を読み終わっている必要があります（「録画の説明を読んでいます」と出ているあいだは、読み終わると探せます）。結果が多いときは、初めのものだけを出すので、言葉を足して絞ってください。</p>
 
+  <figure class="phone"><img src="../../assets/manual/m-search.jpg" alt="検索の結果の画面" loading="lazy"><figcaption>検索の結果（番組表・予約・録画のタブ）</figcaption></figure>
   <h3 id="search-detail">詳細検索（条件で絞る）</h3>
   <p>「詳細検索」を開くと、次の条件で絞り込めます。</p>
   <ul>
@@ -609,7 +625,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>画面の上に並んだ機器から、操作するものを選びます</li>
     <li>電源のボタンで、待機中の機器も起こせます（テレビは、ネットワークから電源を入れる設定が入のとき）</li>
   </ul>
-  <figure class="phone"><img src="../../assets/shots/5-remote.jpg" alt="リモコンの画面" loading="lazy"><figcaption>リモコン</figcaption></figure>
+  <figure class="phone"><img src="../../assets/manual/m-remote.jpg" alt="リモコンの画面" loading="lazy"><figcaption>リモコン</figcaption></figure>
 
   <h3 id="remote-tabs">タブ</h3>
   <ul>
@@ -751,11 +767,12 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <h3 id="rules-open">開き方</h3>
   <p>下のメニューの「録画メニュー」→「<strong>おまかせ録画</strong>」で、レコーダーに入っている条件の一覧が出ます。</p>
 
+  <figure class="phone"><img src="../../assets/manual/m-rules.jpg" alt="おまかせ録画の画面" loading="lazy"><figcaption>おまかせ録画（条件が無いとき）</figcaption></figure>
   <h3 id="rules-make">条件を作る</h3>
   <ol class="steps">
     <li>上の ＋（おまかせ録画を作る）を押します。検索の「この条件で… ▾」→「おまかせ録画を作る（レコーダー）」からも作れます</li>
     <li>レコーダー・キーワード（空白で区切って 5 つまで。「全部を含む」か「どれかを含む」）・含まない言葉（2 つまで）・ジャンル・放送の種類・時間帯を選びます</li>
-    <li>「今の番組表で、当たる番組 何件」の目安が出ます。「該当する番組を見る」で中身も確かめられます</li>
+    <li>「今の番組表で、当たる番組 何件」の目安が出ます。「該当する番組を見る」で中身も確認できます</li>
     <li>「確認へ」→「この内容で設定してよいですか？」で「<strong>設定する</strong>」を押します</li>
   </ol>
   <p class="note">設定するのは、確認の画面に出ている項目だけです（検索の探す場所・印などは、本体の条件には入りません）。チャンネルの絞り込みは、レコーダー本体の画面で設定できます。</p>
@@ -782,9 +799,9 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>名前を決めて作ります</li>
   </ol>
   <p>ホームのタブの「このタブの新しい番組を、リマインダーで知らせる」からも作れます。</p>
-  <figure class="phone"><img src="../../assets/shots/reminders.jpg" alt="番組リマインダーの画面" loading="lazy"><figcaption>番組リマインダー</figcaption></figure>
+  <figure class="phone"><img src="../../assets/manual/m-reminders.jpg" alt="番組リマインダーの画面" loading="lazy"><figcaption>番組リマインダー</figcaption></figure>
 
-  <h3 id="reminders-list">一覧で確かめる</h3>
+  <h3 id="reminders-list">一覧で確認する</h3>
   <ul>
     <li>「録画メニュー」→「番組リマインダー」で、作ったリマインダーと、新しく見つかった番組の数・いま番組表で当たる番組の数が出ます</li>
     <li>押すと、検索の画面で、条件と当たる番組を見られます。そこから予約したり、条件を変えて上書きしたりできます</li>
@@ -814,6 +831,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   </ul>
   <p class="note">家の Wi-Fi につながっているときだけ、家のレコーダーから読みます（レコーダーが待機中なら起こします）。端末の節電で、時刻より遅れることがあります。画面に、前回と次の自動更新の時刻が出ます。</p>
 
+  <figure class="phone"><img src="../../assets/manual/m-auto.jpg" alt="自動更新の画面" loading="lazy"><figcaption>自動更新</figcaption></figure>
   <h3 id="auto-update-now">今すぐ新しくする</h3>
   <p>「<strong>最新の情報に更新</strong>」を押すと、家のレコーダーから番組表・予約一覧・録画一覧をまとめて読みます。</p>
 
@@ -843,7 +861,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <h3 id="widget-use">使い方</h3>
   <ul>
     <li>ウィジェットを押すと、登録したレコーダー全部に、起こす合図を送ります（4 秒おきに 3 回）。「送信中」→「（時刻）送信」と出ます</li>
-    <li>起きたかどうかは待ちません。確かめるときは、アプリの機器の画面か、リモコンで見てください</li>
+    <li>起きたかどうかは待ちません。確認するときは、アプリの機器の画面か、リモコンで見てください</li>
     <li>家の外では「外出中」と出て、使えません（起こす合図は、家の Wi-Fi からしか届きません）</li>
     <li>「送れず」と出たときは、アプリの「動作ログ」に理由が残っています</li>
     <li>ウィジェットの色は、設定 →「一般設定」の「メインカラー」に合わせて、赤か青になります</li>
@@ -865,6 +883,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   </ol>
   <p class="note">ホームの設定の「お気に入り番組表を作る」を押すと、検索の画面へ移って同じように作れます。</p>
 
+  <figure class="phone"><img src="../../assets/manual/m-home-settings.jpg" alt="ホームの設定の画面" loading="lazy"><figcaption>ホームの設定（✎ から開く）</figcaption></figure>
   <h3 id="favorites-edit">変える・消す</h3>
   <ul>
     <li>ホームの右上の ✎（ホームの設定）→「ホームのタブ」で、タブの行を押すと、表示する数・並べ方・名前を変える・このタブを消す、を選べます</li>
@@ -898,6 +917,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>家の外では使えません</li>
   </ul>
 
+  <figure class="phone"><img src="../../assets/manual/m-tv-apps.jpg" alt="リモコンのアプリ・入力の画面" loading="lazy"><figcaption>リモコンの「アプリ・入力」</figcaption></figure>
   <h3 id="tv-apps-usb">テレビの USB HDD（対応したブラビアだけ）</h3>
   <ul>
     <li>テレビを登録すると、テレビの USB HDD の録画が、録画一覧に出ます（保護・削除ができます。テレビの録画には、番組の説明はありません）</li>
@@ -913,6 +933,8 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   
   
   <p class="lead">右上の歯車で開く「設定」の項目と、それぞれで変えられることです。</p>
+
+  <figure class="phone"><img src="../../assets/manual/m-settings.jpg" alt="設定の画面" loading="lazy"><figcaption>設定（右上の歯車）</figcaption></figure>
 
   <h3 id="settings-paid">広告を無効にする（有料オプション）</h3>
   <p>購入すると、広告が出なくなり、起動したときに開く画面・家の中継がリモート操作を確認する間隔も選べます。くわしくは<a href="../faq.html">よくある質問</a>の有料オプションの項をご覧ください。</p>
@@ -979,6 +1001,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <h3 id="extended-switch">拡張オプションを使う</h3>
   <p>一番上の「<strong>拡張オプションを使う</strong>」をオンにすると、下の項目を選べるようになります。オフのあいだは、下の項目は効きません。</p>
 
+  <figure class="phone"><img src="../../assets/manual/m-extended.jpg" alt="拡張設定の画面" loading="lazy"><figcaption>拡張設定（拡張オプションを使うをオンにすると選べる）</figcaption></figure>
   <h3 id="extended-vpn">VPN に対応する</h3>
   <p>次のような人のための設定です。オンにすると、スマホとレコーダーのネットワークが違っても、レコーダーを直接操作します。</p>
   <ul>

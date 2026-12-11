@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外から予約する（家の中継） - HomeRec の使い方</title>
+<meta name="description" content="家に置くもう 1 台の端末を家の中継にして、家の外から予約・リモート操作する。">
+<link rel="canonical" href="https://sleightworks.github.io/homerec/manual/outside.html">
+<meta property="og:title" content="外から予約する（家の中継） - HomeRec の使い方">
+<meta property="og:description" content="家に置くもう 1 台の端末を家の中継にして、家の外から予約・リモート操作する。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sleightworks.github.io/homerec/manual/outside.html">
+<meta property="og:image" content="https://sleightworks.github.io/assets/og-homerec.png?v=2">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+<!-- アクセス解析（GoatCounter。クッキーを使わず、IP アドレスも残さない。プライバシーポリシーの「このサイトのアクセス解析」） -->
+<script data-goatcounter="https://sleightworks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="../"><img src="../../assets/homerec-icon.png" alt="" width="32" height="32">HomeRec</a>
+  <nav>
+    <a href="../">紹介</a>
+    <a href="./" aria-current="page">使い方</a>
+    <a href="../devices.html">対応機種</a>
+    <a href="../faq.html">よくある質問</a>
+    <a href="../tester.html">モニター募集</a>
+    <a href="../contact.html">お問い合わせ</a>
+  </nav>
+  <a class="maker" href="../../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
+</div></header>
+<div class="manual">
+<nav class="toc" aria-label="使い方の目次">
+  <form class="toc-search" action="find.html" method="get" role="search">
+    <input type="search" name="q" placeholder="使い方を検索" aria-label="使い方を検索">
+    <button type="submit">検索</button>
+  </form>
+  <details>
+  <summary>目次を開く</summary>
+  <ul>
+    <li><a class="top-link" href="./">使い方のトップ</a></li>
+  </ul>
+  <h2>はじめに</h2>
+  <ul>
+    <li><a href="start.html">はじめの準備</a></li>
+    <li><a href="register.html">機器を登録する</a></li>
+    <li><a href="ai.html">AI に聞く（おすすめ）</a></li>
+    <li><a href="demo.html">体験モードで試す</a></li>
+    <li><a href="sideview.html">SideView との違い</a></li>
+  </ul>
+  <h2>基本の操作</h2>
+  <ul>
+    <li><a href="home.html">ホーム</a></li>
+    <li><a href="guide.html">番組表を見る</a></li>
+    <li><a href="reserve.html">番組表から録画予約する</a></li>
+    <li><a href="timers.html">予約を見る・変える・取り消す</a></li>
+    <li><a href="titles.html">録画を見る・再生する</a></li>
+    <li><a href="search.html">番組・録画を探す</a></li>
+    <li><a href="remote.html">リモコン</a></li>
+  </ul>
+  <h2>便利な使い方</h2>
+  <ul>
+    <li><a href="outside.html" aria-current="page">外から予約する（家の中継）</a></li>
+    <li><a href="player.html">プレーヤー（録画の再生を操作する）</a></li>
+    <li><a href="rules.html">おまかせ録画（条件で自動で予約）</a></li>
+    <li><a href="reminders.html">番組リマインダー</a></li>
+    <li><a href="auto-update.html">自動更新</a></li>
+    <li><a href="widget.html">ウィジェット</a></li>
+    <li><a href="favorites.html">お気に入り番組表のタブ</a></li>
+    <li><a href="tv-apps.html">テレビのアプリ・入力・USB HDD</a></li>
+  </ul>
+  <h2>設定</h2>
+  <ul>
+    <li><a href="settings.html">設定の一覧</a></li>
+    <li><a href="extended.html">拡張設定</a></li>
+  </ul>
+  <h2>困ったとき</h2>
+  <ul>
+    <li><a href="../faq.html">よくある質問</a></li>
+    <li><a href="../log-guide.html">動作ログの読み方</a></li>
+    <li><a href="../contact.html">お問い合わせ</a></li>
+  </ul>
+  </details>
+</nav>
+<script>/* 広い画面では目次を開いておく（狭い画面はたたんで、本文を先に見せる） */
+if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc details").open = true;</script>
+<main>
+  <p class="crumbs"><a href="./">使い方</a> ＞ 便利な使い方</p>
+  <h1>外から予約する（家の中継）</h1>
+  <p class="lead">家に置いておくもう 1 台のスマホ・タブレット（Android 端末を推奨）を「家の中継」にすると、家の外からも、番組表・予約一覧・録画一覧を見て、予約・変更・取り消しができます。準備は、2 台の端末で画面に沿って数回ボタンを押すだけです（家の中で、5 分ほど）。</p>
+
+  <h2 id="how">しくみ</h2>
+  <ol class="steps">
+    <li>外の端末で予約すると、予約の内容を暗号化して、Google ドライブ（HomeRec 専用の場所）に置きます</li>
+    <li>家の中継が、決めた間隔でドライブを見に行き、予約を受け取ります</li>
+    <li>家の中継が、家の中からレコーダーに予約します（ふつうの予約と同じ）</li>
+    <li>家の中継が、結果と、予約一覧・録画一覧を読みます。毎日決めた時刻には、番組表も読みます</li>
+    <li>家の中継が、結果と番組表・一覧を暗号化して、ドライブに置きます</li>
+    <li>外の端末に結果が届くと、予約一覧が更新されます</li>
+  </ol>
+  <p class="note">外の端末と家の中継は、直接はつながりません。メーカーのサーバーも使いません。予約がレコーダーに入るまで、家の中継がドライブを見に行く間隔だけかかることがあります。ドライブの中身は、登録した端末でしか開けません。</p>
+
+  <h2 id="setup">準備のしかた</h2>
+  <ol class="steps">
+    <li><strong>家に置く端末</strong>: 設定 →「待機予約・リモート予約設定」で、この端末の役の「<strong>家の中継</strong>」を選び、「Google ドライブ連携を有効にする」を押して Google アカウントを選びます</li>
+    <li><strong>持ち歩く端末</strong>: 同じ画面で「<strong>外の端末</strong>」を選び、家の中継と<strong>同じ Google アカウント</strong>で連携します</li>
+    <li><strong>つなぐ</strong>: 家の中継で「QR を出す」を押し、持ち歩く端末の「QR を読み取る」で読み取ります。「端末を登録しました」と出たら終わりです</li>
+  </ol>
+  <div class="shots">
+    <figure class="phone"><img src="../../assets/shots/r1-relay.jpg" alt="家の中継の設定の画面" loading="lazy"><figcaption>① 家に置く端末</figcaption></figure>
+    <figure class="phone"><img src="../../assets/shots/r2-outside.jpg" alt="外の端末の設定の画面" loading="lazy"><figcaption>② 持ち歩く端末</figcaption></figure>
+    <figure class="phone"><img src="../../assets/shots/r3-qr.jpg" alt="ペアリングの QR の画面" loading="lazy"><figcaption>③ QR を読み取る</figcaption></figure>
+  </div>
+  <p class="note">QR を読み取れないときは、QR の下に出る 8 けたの登録番号を、持ち歩く端末の「登録番号を入力」で入れても登録できます（番号は決まった時間だけ使えます）。写真の名前・アカウント・QR は見本です。</p>
+
+  <h2 id="use">家の外で使う</h2>
+  <ul>
+    <li>家の外では、画面の上に「家の外です」と出ます。番組表・一覧は Google ドライブから受け取り、予約・変更・取消と録画の削除・保護は、家の中継へのリモート操作になります</li>
+    <li>予約すると「リモートで操作しますか？」と聞きます。OK を押すと受け付け、結果は予約一覧の「リモート・待機予約」で見られます（結果が届いたら更新されます）</li>
+    <li>新しい情報がほしいときは、番組表・一覧の ⟳ を押します。ドライブから受け取ったあと、家の中継に最新の情報の取得を頼めます</li>
+    <li>時刻はすべて日本時間です</li>
+  </ul>
+
+  <h2 id="relay">家の中継の端末について</h2>
+  <ul>
+    <li>家の中継は、電源につないだままにしておいてください（電池のときは、Android の節電で確認が遅れることがあります）。HomeRec を閉じていても動きます</li>
+    <li>リモート操作を確認する間隔は、家の中継の「リモート操作を確認する間隔」で選びます（選べる間隔は<a href="../faq.html">よくある質問</a>の有料オプションの項）。毎日レコーダーから読む時刻は「<a href="auto-update.html">自動更新</a>」で決めます</li>
+    <li>家の中継が家の外に出ると、仕事を止め、外の端末に知らせます。家の中継から長く知らせが無いときも、外の端末に出ます</li>
+    <li>「リモート操作の履歴」で、外の端末から頼まれてレコーダーに送った結果を見られます</li>
+    <li>「この端末の見た目」で、相手の端末の画面に出る名前・アイコン・色を変えられます（目印です）</li>
+  </ul>
+
+  <h2 id="waiting">家の中継を使わないとき（待機予約）</h2>
+  <p>家の中継が無くても、家の外で入れた予約・変更・取り消しを、この端末にためておき、家の Wi-Fi につながったら送れます（待機予約。設定 →「待機予約・リモート予約設定」の「待機予約を使う」）。くわしくは「<a href="timers.html#waiting">予約を見る・変える・取り消す</a>」をご覧ください。</p>
+
+  <h2 id="stop">やめるとき</h2>
+  <ul>
+    <li>「Google ドライブ連携を解除する」で、連携とペアリングを解除します。家の中継で解除すると、ドライブに置いた情報を消すので、外の端末はもう一度ペアリングが要ります</li>
+    <li>役を変えると、連携とペアリングはすべてリセットされます</li>
+  </ul>
+  <div class="platform"><strong>iPhone 版との違い</strong>: iPhone 版は準備中です（できたら、違う所をここに書きます）。</div>
+  <div class="pager"><a href="remote.html">← リモコン</a><a href="player.html">プレーヤー（録画の再生を操作する） →</a></div>
+</main>
+</div>
+<footer class="site-footer"><div class="inner">
+  <a href="../changes.html">更新履歴</a> ・ <a href="../notices.html">お知らせの履歴</a> ・ <a href="../privacy.html">プライバシーポリシー</a> ・ <a href="../contact.html">お問い合わせ</a> ・ <a href="https://note.com/sleightworks">開発のお話（note）</a> ・ <a href="https://x.com/sleightworks">X（@sleightworks）</a> ・ <a href="../../">sleightworks のアプリ</a><br>
+  HomeRec は個人の開発者が作っている非公式のアプリで、Sony グループとは関係ありません。「Sony」「BRAVIA」「Video &amp; TV SideView」は Sony グループの商標です。<br>
+  © sleightworks
+</div></footer>
+</body>
+</html>

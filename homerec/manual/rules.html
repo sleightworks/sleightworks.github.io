@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>おまかせ録画（条件で自動で予約） - HomeRec の使い方</title>
+<meta name="description" content="レコーダー本体のおまかせ・まる録の条件を、アプリから作る・変える・消す。">
+<link rel="canonical" href="https://sleightworks.github.io/homerec/manual/rules.html">
+<meta property="og:title" content="おまかせ録画（条件で自動で予約） - HomeRec の使い方">
+<meta property="og:description" content="レコーダー本体のおまかせ・まる録の条件を、アプリから作る・変える・消す。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sleightworks.github.io/homerec/manual/rules.html">
+<meta property="og:image" content="https://sleightworks.github.io/assets/og-homerec.png?v=2">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+<!-- アクセス解析（GoatCounter。クッキーを使わず、IP アドレスも残さない。プライバシーポリシーの「このサイトのアクセス解析」） -->
+<script data-goatcounter="https://sleightworks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="../"><img src="../../assets/homerec-icon.png" alt="" width="32" height="32">HomeRec</a>
+  <nav>
+    <a href="../">紹介</a>
+    <a href="./" aria-current="page">使い方</a>
+    <a href="../devices.html">対応機種</a>
+    <a href="../faq.html">よくある質問</a>
+    <a href="../tester.html">モニター募集</a>
+    <a href="../contact.html">お問い合わせ</a>
+  </nav>
+  <a class="maker" href="../../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
+</div></header>
+<div class="manual">
+<nav class="toc" aria-label="使い方の目次">
+  <form class="toc-search" action="find.html" method="get" role="search">
+    <input type="search" name="q" placeholder="使い方を検索" aria-label="使い方を検索">
+    <button type="submit">検索</button>
+  </form>
+  <details>
+  <summary>目次を開く</summary>
+  <ul>
+    <li><a class="top-link" href="./">使い方のトップ</a></li>
+  </ul>
+  <h2>はじめに</h2>
+  <ul>
+    <li><a href="start.html">はじめの準備</a></li>
+    <li><a href="register.html">機器を登録する</a></li>
+    <li><a href="ai.html">AI に聞く（おすすめ）</a></li>
+    <li><a href="demo.html">体験モードで試す</a></li>
+    <li><a href="sideview.html">SideView との違い</a></li>
+  </ul>
+  <h2>基本の操作</h2>
+  <ul>
+    <li><a href="home.html">ホーム</a></li>
+    <li><a href="guide.html">番組表を見る</a></li>
+    <li><a href="reserve.html">番組表から録画予約する</a></li>
+    <li><a href="timers.html">予約を見る・変える・取り消す</a></li>
+    <li><a href="titles.html">録画を見る・再生する</a></li>
+    <li><a href="search.html">番組・録画を探す</a></li>
+    <li><a href="remote.html">リモコン</a></li>
+  </ul>
+  <h2>便利な使い方</h2>
+  <ul>
+    <li><a href="outside.html">外から予約する（家の中継）</a></li>
+    <li><a href="player.html">プレーヤー（録画の再生を操作する）</a></li>
+    <li><a href="rules.html" aria-current="page">おまかせ録画（条件で自動で予約）</a></li>
+    <li><a href="reminders.html">番組リマインダー</a></li>
+    <li><a href="auto-update.html">自動更新</a></li>
+    <li><a href="widget.html">ウィジェット</a></li>
+    <li><a href="favorites.html">お気に入り番組表のタブ</a></li>
+    <li><a href="tv-apps.html">テレビのアプリ・入力・USB HDD</a></li>
+  </ul>
+  <h2>設定</h2>
+  <ul>
+    <li><a href="settings.html">設定の一覧</a></li>
+    <li><a href="extended.html">拡張設定</a></li>
+  </ul>
+  <h2>困ったとき</h2>
+  <ul>
+    <li><a href="../faq.html">よくある質問</a></li>
+    <li><a href="../log-guide.html">動作ログの読み方</a></li>
+    <li><a href="../contact.html">お問い合わせ</a></li>
+  </ul>
+  </details>
+</nav>
+<script>/* 広い画面では目次を開いておく（狭い画面はたたんで、本文を先に見せる） */
+if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc details").open = true;</script>
+<main>
+  <p class="crumbs"><a href="./">使い方</a> ＞ 便利な使い方</p>
+  <h1>おまかせ録画（条件で自動で予約）</h1>
+  <p class="lead">レコーダー本体の「おまかせ・まる録」の条件を、アプリから作る・変える・消すことができます。条件に合う番組を、レコーダーが番組表を読むたびに自動で予約します（入った予約は、予約一覧の「おまかせ予約リスト」に出ます）。</p>
+
+  <h2 id="open">開き方</h2>
+  <p>下のメニューの「録画メニュー」→「<strong>おまかせ録画</strong>」で、レコーダーに入っている条件の一覧が出ます。</p>
+
+  <figure class="phone"><img src="../../assets/manual/m-rules.jpg" alt="おまかせ録画の画面" loading="lazy"><figcaption>おまかせ録画（条件が無いとき）</figcaption></figure>
+  <h2 id="make">条件を作る</h2>
+  <ol class="steps">
+    <li>上の ＋（おまかせ録画を作る）を押します。検索の「この条件で… ▾」→「おまかせ録画を作る（レコーダー）」からも作れます</li>
+    <li>レコーダー・キーワード（空白で区切って 5 つまで。「全部を含む」か「どれかを含む」）・含まない言葉（2 つまで）・ジャンル・放送の種類・時間帯を選びます</li>
+    <li>「今の番組表で、当たる番組 何件」の目安が出ます。「該当する番組を見る」で中身も確認できます</li>
+    <li>「確認へ」→「この内容で設定してよいですか？」で「<strong>設定する</strong>」を押します</li>
+  </ol>
+  <p class="note">設定するのは、確認の画面に出ている項目だけです（検索の探す場所・印などは、本体の条件には入りません）。チャンネルの絞り込みは、レコーダー本体の画面で設定できます。</p>
+
+  <h2 id="edit">変える・消す</h2>
+  <ul>
+    <li>一覧で条件を押すと「おまかせ録画の変更」が開きます。変えると、レコーダー本体の画面で絞り込んだチャンネルは外れます</li>
+    <li>「このおまかせ録画を削除」で、条件をレコーダーから削除します</li>
+    <li>おまかせ録画は、家の外では作る・変える・消すができません（家で読んだ条件を出します）</li>
+  </ul>
+  <div class="platform"><strong>iPhone 版との違い</strong>: iPhone 版は準備中です（できたら、違う所をここに書きます）。</div>
+  <div class="pager"><a href="player.html">← プレーヤー（録画の再生を操作する）</a><a href="reminders.html">番組リマインダー →</a></div>
+</main>
+</div>
+<footer class="site-footer"><div class="inner">
+  <a href="../changes.html">更新履歴</a> ・ <a href="../notices.html">お知らせの履歴</a> ・ <a href="../privacy.html">プライバシーポリシー</a> ・ <a href="../contact.html">お問い合わせ</a> ・ <a href="https://note.com/sleightworks">開発のお話（note）</a> ・ <a href="https://x.com/sleightworks">X（@sleightworks）</a> ・ <a href="../../">sleightworks のアプリ</a><br>
+  HomeRec は個人の開発者が作っている非公式のアプリで、Sony グループとは関係ありません。「Sony」「BRAVIA」「Video &amp; TV SideView」は Sony グループの商標です。<br>
+  © sleightworks
+</div></footer>
+</body>
+</html>

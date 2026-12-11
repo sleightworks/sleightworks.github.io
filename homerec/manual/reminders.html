@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>番組リマインダー - HomeRec の使い方</title>
+<meta name="description" content="条件に当たる番組が番組表に出たら、通知で知らせる。">
+<link rel="canonical" href="https://sleightworks.github.io/homerec/manual/reminders.html">
+<meta property="og:title" content="番組リマインダー - HomeRec の使い方">
+<meta property="og:description" content="条件に当たる番組が番組表に出たら、通知で知らせる。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sleightworks.github.io/homerec/manual/reminders.html">
+<meta property="og:image" content="https://sleightworks.github.io/assets/og-homerec.png?v=2">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+<!-- アクセス解析（GoatCounter。クッキーを使わず、IP アドレスも残さない。プライバシーポリシーの「このサイトのアクセス解析」） -->
+<script data-goatcounter="https://sleightworks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="../"><img src="../../assets/homerec-icon.png" alt="" width="32" height="32">HomeRec</a>
+  <nav>
+    <a href="../">紹介</a>
+    <a href="./" aria-current="page">使い方</a>
+    <a href="../devices.html">対応機種</a>
+    <a href="../faq.html">よくある質問</a>
+    <a href="../tester.html">モニター募集</a>
+    <a href="../contact.html">お問い合わせ</a>
+  </nav>
+  <a class="maker" href="../../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
+</div></header>
+<div class="manual">
+<nav class="toc" aria-label="使い方の目次">
+  <form class="toc-search" action="find.html" method="get" role="search">
+    <input type="search" name="q" placeholder="使い方を検索" aria-label="使い方を検索">
+    <button type="submit">検索</button>
+  </form>
+  <details>
+  <summary>目次を開く</summary>
+  <ul>
+    <li><a class="top-link" href="./">使い方のトップ</a></li>
+  </ul>
+  <h2>はじめに</h2>
+  <ul>
+    <li><a href="start.html">はじめの準備</a></li>
+    <li><a href="register.html">機器を登録する</a></li>
+    <li><a href="ai.html">AI に聞く（おすすめ）</a></li>
+    <li><a href="demo.html">体験モードで試す</a></li>
+    <li><a href="sideview.html">SideView との違い</a></li>
+  </ul>
+  <h2>基本の操作</h2>
+  <ul>
+    <li><a href="home.html">ホーム</a></li>
+    <li><a href="guide.html">番組表を見る</a></li>
+    <li><a href="reserve.html">番組表から録画予約する</a></li>
+    <li><a href="timers.html">予約を見る・変える・取り消す</a></li>
+    <li><a href="titles.html">録画を見る・再生する</a></li>
+    <li><a href="search.html">番組・録画を探す</a></li>
+    <li><a href="remote.html">リモコン</a></li>
+  </ul>
+  <h2>便利な使い方</h2>
+  <ul>
+    <li><a href="outside.html">外から予約する（家の中継）</a></li>
+    <li><a href="player.html">プレーヤー（録画の再生を操作する）</a></li>
+    <li><a href="rules.html">おまかせ録画（条件で自動で予約）</a></li>
+    <li><a href="reminders.html" aria-current="page">番組リマインダー</a></li>
+    <li><a href="auto-update.html">自動更新</a></li>
+    <li><a href="widget.html">ウィジェット</a></li>
+    <li><a href="favorites.html">お気に入り番組表のタブ</a></li>
+    <li><a href="tv-apps.html">テレビのアプリ・入力・USB HDD</a></li>
+  </ul>
+  <h2>設定</h2>
+  <ul>
+    <li><a href="settings.html">設定の一覧</a></li>
+    <li><a href="extended.html">拡張設定</a></li>
+  </ul>
+  <h2>困ったとき</h2>
+  <ul>
+    <li><a href="../faq.html">よくある質問</a></li>
+    <li><a href="../log-guide.html">動作ログの読み方</a></li>
+    <li><a href="../contact.html">お問い合わせ</a></li>
+  </ul>
+  </details>
+</nav>
+<script>/* 広い画面では目次を開いておく（狭い画面はたたんで、本文を先に見せる） */
+if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc details").open = true;</script>
+<main>
+  <p class="crumbs"><a href="./">使い方</a> ＞ 便利な使い方</p>
+  <h1>番組リマインダー</h1>
+  <p class="lead">番組表の中から、決めた条件に当たる新しい番組を自動で見つけて、決めた時刻に通知で知らせます。録画のし忘れ・見逃しを防ぐための機能です（放送の前に知らせる機能ではありません）。</p>
+
+  <h2 id="make">作り方</h2>
+  <ol class="steps">
+    <li>下のメニューの「検索」で言葉を入れ、必要なら「詳細検索」で条件（出演者だけ・[新] だけ・チャンネルなど）を選んで探します</li>
+    <li>「この条件で… ▾」→「<strong>番組リマインダーを作る（見つけたら通知）</strong>」を押します</li>
+    <li>名前を決めて作ります</li>
+  </ol>
+  <p>ホームのタブの「このタブの新しい番組を、リマインダーで知らせる」からも作れます。</p>
+  <figure class="phone"><img src="../../assets/manual/m-reminders.jpg" alt="番組リマインダーの画面" loading="lazy"><figcaption>番組リマインダー</figcaption></figure>
+
+  <h2 id="list">一覧で確認する</h2>
+  <ul>
+    <li>「録画メニュー」→「番組リマインダー」で、作ったリマインダーと、新しく見つかった番組の数・いま番組表で当たる番組の数が出ます</li>
+    <li>押すと、検索の画面で、条件と当たる番組を見られます。そこから予約したり、条件を変えて上書きしたりできます</li>
+    <li>「名前・消す・もう一度知らせる」で、名前の変更・削除・見つけた番組をもう一度知らせる、を選べます</li>
+  </ul>
+
+  <h2 id="notify">通知のしくみ</h2>
+  <ul>
+    <li>番組表を取り込んだあと（<a href="auto-update.html">自動更新</a>）に探します。一度知らせた番組は、二度知らせません</li>
+    <li>知らせる時刻は、設定 →「通知」の「番組リマインダーの通知の時刻」で、「番組表を取ったらすぐ」か、決めた時刻を選べます（番組表は深夜に取り込むので、朝などにまとめて知らせられます）</li>
+    <li>通知が届くには、端末の設定で HomeRec の通知を許可し、設定 →「通知」で「番組リマインダー」を入にしておきます</li>
+  </ul>
+  <div class="platform"><strong>iPhone 版との違い</strong>: iPhone 版は準備中です（できたら、違う所をここに書きます）。</div>
+  <div class="pager"><a href="rules.html">← おまかせ録画（条件で自動で予約）</a><a href="auto-update.html">自動更新 →</a></div>
+</main>
+</div>
+<footer class="site-footer"><div class="inner">
+  <a href="../changes.html">更新履歴</a> ・ <a href="../notices.html">お知らせの履歴</a> ・ <a href="../privacy.html">プライバシーポリシー</a> ・ <a href="../contact.html">お問い合わせ</a> ・ <a href="https://note.com/sleightworks">開発のお話（note）</a> ・ <a href="https://x.com/sleightworks">X（@sleightworks）</a> ・ <a href="../../">sleightworks のアプリ</a><br>
+  HomeRec は個人の開発者が作っている非公式のアプリで、Sony グループとは関係ありません。「Sony」「BRAVIA」「Video &amp; TV SideView」は Sony グループの商標です。<br>
+  © sleightworks
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>設定の一覧 - HomeRec の使い方</title>
+<meta name="description" content="設定の画面の項目と、それぞれで変えられること。">
+<link rel="canonical" href="https://sleightworks.github.io/homerec/manual/settings.html">
+<meta property="og:title" content="設定の一覧 - HomeRec の使い方">
+<meta property="og:description" content="設定の画面の項目と、それぞれで変えられること。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sleightworks.github.io/homerec/manual/settings.html">
+<meta property="og:image" content="https://sleightworks.github.io/assets/og-homerec.png?v=2">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+<!-- アクセス解析（GoatCounter。クッキーを使わず、IP アドレスも残さない。プライバシーポリシーの「このサイトのアクセス解析」） -->
+<script data-goatcounter="https://sleightworks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="../"><img src="../../assets/homerec-icon.png" alt="" width="32" height="32">HomeRec</a>
+  <nav>
+    <a href="../">紹介</a>
+    <a href="./" aria-current="page">使い方</a>
+    <a href="../devices.html">対応機種</a>
+    <a href="../faq.html">よくある質問</a>
+    <a href="../tester.html">モニター募集</a>
+    <a href="../contact.html">お問い合わせ</a>
+  </nav>
+  <a class="maker" href="../../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
+</div></header>
+<div class="manual">
+<nav class="toc" aria-label="使い方の目次">
+  <form class="toc-search" action="find.html" method="get" role="search">
+    <input type="search" name="q" placeholder="使い方を検索" aria-label="使い方を検索">
+    <button type="submit">検索</button>
+  </form>
+  <details>
+  <summary>目次を開く</summary>
+  <ul>
+    <li><a class="top-link" href="./">使い方のトップ</a></li>
+  </ul>
+  <h2>はじめに</h2>
+  <ul>
+    <li><a href="start.html">はじめの準備</a></li>
+    <li><a href="register.html">機器を登録する</a></li>
+    <li><a href="ai.html">AI に聞く（おすすめ）</a></li>
+    <li><a href="demo.html">体験モードで試す</a></li>
+    <li><a href="sideview.html">SideView との違い</a></li>
+  </ul>
+  <h2>基本の操作</h2>
+  <ul>
+    <li><a href="home.html">ホーム</a></li>
+    <li><a href="guide.html">番組表を見る</a></li>
+    <li><a href="reserve.html">番組表から録画予約する</a></li>
+    <li><a href="timers.html">予約を見る・変える・取り消す</a></li>
+    <li><a href="titles.html">録画を見る・再生する</a></li>
+    <li><a href="search.html">番組・録画を探す</a></li>
+    <li><a href="remote.html">リモコン</a></li>
+  </ul>
+  <h2>便利な使い方</h2>
+  <ul>
+    <li><a href="outside.html">外から予約する（家の中継）</a></li>
+    <li><a href="player.html">プレーヤー（録画の再生を操作する）</a></li>
+    <li><a href="rules.html">おまかせ録画（条件で自動で予約）</a></li>
+    <li><a href="reminders.html">番組リマインダー</a></li>
+    <li><a href="auto-update.html">自動更新</a></li>
+    <li><a href="widget.html">ウィジェット</a></li>
+    <li><a href="favorites.html">お気に入り番組表のタブ</a></li>
+    <li><a href="tv-apps.html">テレビのアプリ・入力・USB HDD</a></li>
+  </ul>
+  <h2>設定</h2>
+  <ul>
+    <li><a href="settings.html" aria-current="page">設定の一覧</a></li>
+    <li><a href="extended.html">拡張設定</a></li>
+  </ul>
+  <h2>困ったとき</h2>
+  <ul>
+    <li><a href="../faq.html">よくある質問</a></li>
+    <li><a href="../log-guide.html">動作ログの読み方</a></li>
+    <li><a href="../contact.html">お問い合わせ</a></li>
+  </ul>
+  </details>
+</nav>
+<script>/* 広い画面では目次を開いておく（狭い画面はたたんで、本文を先に見せる） */
+if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc details").open = true;</script>
+<main>
+  <p class="crumbs"><a href="./">使い方</a> ＞ 設定</p>
+  <h1>設定の一覧</h1>
+  <p class="lead">右上の歯車で開く「設定」の項目と、それぞれで変えられることです。</p>
+
+  <figure class="phone"><img src="../../assets/manual/m-settings.jpg" alt="設定の画面" loading="lazy"><figcaption>設定（右上の歯車）</figcaption></figure>
+
+  <h2 id="paid">広告を無効にする（有料オプション）</h2>
+  <p>購入すると、広告が出なくなり、起動したときに開く画面・家の中継がリモート操作を確認する間隔も選べます。くわしくは<a href="../faq.html">よくある質問</a>の有料オプションの項をご覧ください。</p>
+
+  <h2 id="general">一般設定</h2>
+  <ul>
+    <li><strong>言語</strong>: 日本語・English・端末の言語に合わせる</li>
+    <li><strong>メインカラー</strong>: 赤（標準）か青。上の帯・ウィジェットの色が変わります（ホーム画面のアイコンも変わります）</li>
+    <li><strong>起動時の画面</strong>: アプリを開いたときに出す画面（ホーム・番組表・予約一覧・録画一覧・リモコン。ホーム以外は有料オプション）</li>
+    <li><strong>設定をリセットする</strong>: 登録した機器はそのままで、見え方や覚えた選択（ジャンルの色・チャンネルの並び・機器の名前と色・予約の画面で覚えた選択・言語など）を初めに戻します</li>
+  </ul>
+
+  <h2 id="notifications">通知</h2>
+  <ul>
+    <li>HomeRec が出す通知を、種類ごとに選びます: 待機予約・リモート操作の結果／放送が近いのに待機予約・リモート予約が届いていない／番組リマインダー</li>
+    <li>「通知を使う」を切にすると、すべての通知を止めます</li>
+    <li>番組リマインダーの通知の時刻も、ここで決めます（<a href="reminders.html#notify">番組リマインダー</a>）</li>
+    <li>端末の設定で HomeRec の通知を切っていると、ここが入でも出ません。「端末の設定で許可する」から許可できます</li>
+  </ul>
+
+  <h2 id="channels">チャンネル設定</h2>
+  <ul>
+    <li>番組表に出す局を選び、左のつまみで並べ替えます（局はレコーダーから読みます。右上の ⟳ でレコーダーのチャンネル設定を取得します）</li>
+    <li>「レコーダーと合わせる」で、レコーダーで増えた・なくなった局に合わせます（残る局の並びと表示の設定は、そのままです）</li>
+    <li>「番組表の取得元レコーダー」: レコーダーが 2 台以上のとき、どのレコーダーから番組表を読むか（局の多いものがおすすめと出ます）</li>
+  </ul>
+
+  <h2 id="genres">ジャンルの色</h2>
+  <p>番組表で、どのジャンルに色を付けるかを選びます。</p>
+
+  <h2 id="devices">機器登録・設定</h2>
+  <p>レコーダー・テレビ・ホームシアターを探して登録する、状態を見る、名前・色・並び・録画モードを変える、登録を解除する（<a href="register.html">機器を登録する</a>）。</p>
+
+  <h2 id="remote">リモコン設定</h2>
+  <p>リモコンの画面の機種の並び・最初に出す機種・音量を送るテレビの組み合わせ・無効にしたボタン（<a href="remote.html#settings">リモコン</a>）。</p>
+
+  <h2 id="auto">自動更新</h2>
+  <p>番組表・予約一覧・録画一覧を、決めた時刻に取得します（<a href="auto-update.html">自動更新</a>）。</p>
+
+  <h2 id="waiting">待機予約・リモート予約設定</h2>
+  <p>家のレコーダーに届かないときの予約（待機予約）と、家の外から使うための家の中継・外の端末の設定（<a href="outside.html">外から予約する</a>）。</p>
+
+  <h2 id="extended">拡張設定</h2>
+  <p>VPN・ネットワークの調査・エラーの詳細の表示など、特別な環境や困ったときのための設定（<a href="extended.html">拡張設定</a>）。</p>
+
+  <h2 id="help">ヘルプと情報</h2>
+  <ul>
+    <li><strong>HomeRec のサイト</strong>: 使い方・よくある質問・お問い合わせをブラウザで開きます</li>
+    <li><strong>AIに使い方を聞く</strong>: ご自身の AI アプリに貼り付ける頼み方の文をコピーします（<a href="ai.html">AI に聞く</a>）</li>
+    <li><strong>お知らせ</strong>: 開発者からのお知らせ</li>
+    <li><strong>体験モードで試す</strong>（<a href="demo.html">体験モード</a>）</li>
+    <li><strong>動作ログ</strong>: アプリがしたことの記録（うまく動かないときの手がかり。<a href="../log-guide.html">動作ログの読み方</a>）。「記録を共有」「AIに質問する」もここにあります</li>
+    <li><strong>オープンソースのライセンス</strong>・<strong>アプリのバージョン</strong>（押すと Google Play のページを開きます）</li>
+  </ul>
+  <div class="platform"><strong>iPhone 版との違い</strong>: iPhone 版は準備中です（できたら、違う所をここに書きます）。</div>
+  <div class="pager"><a href="tv-apps.html">← テレビのアプリ・入力・USB HDD</a><a href="extended.html">拡張設定 →</a></div>
+</main>
+</div>
+<footer class="site-footer"><div class="inner">
+  <a href="../changes.html">更新履歴</a> ・ <a href="../notices.html">お知らせの履歴</a> ・ <a href="../privacy.html">プライバシーポリシー</a> ・ <a href="../contact.html">お問い合わせ</a> ・ <a href="https://note.com/sleightworks">開発のお話（note）</a> ・ <a href="https://x.com/sleightworks">X（@sleightworks）</a> ・ <a href="../../">sleightworks のアプリ</a><br>
+  HomeRec は個人の開発者が作っている非公式のアプリで、Sony グループとは関係ありません。「Sony」「BRAVIA」「Video &amp; TV SideView」は Sony グループの商標です。<br>
+  © sleightworks
+</div></footer>
+</body>
+</html>

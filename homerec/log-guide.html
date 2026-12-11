@@ -107,7 +107,7 @@
     <tr><td><code>機器を探す。この端末のアドレス: …</code> → <code>呼びかけに N 件の答え（N 台から）</code> → <code>LAN の探索: レコーダーの口に N 台が答えた（…）</code></td><td>機器を探した流れ。答えた台数が 0 なら、見つからなかった</td><td>レコーダー・テレビの電源（待機中でも可）と、端末が同じ Wi-Fi にいるかを確かめる</td></tr>
     <tr><td><code>見つけた: レコーダー （機種）（…）</code></td><td>見つかった機器</td><td>—</td></tr>
     <tr><td><code>寝ている見込みのソニーの機器（呼びかけにだけ答えた）: …</code> / <code>機器の情報を読めない口 N 個（断られた。寝ている機器の見込み）: …</code></td><td>寝ている（待機中の）ソニーの機器が、ありそう</td><td>レコーダーの電源を入れてから、もう一度探す</td></tr>
-    <tr><td><code>機器への呼びかけを送れない（…）。LAN の探索だけで探す</code></td><td>端末が、機器への呼びかけを送るのを断った（理由に <code>EPERM</code> とあれば、VPN 型のアプリや端末の設定が止めている）。別の探し方で続けた</td><td>見つかれば、何もしなくてよい。見つからないときは、VPN 型のアプリを止めて試す</td></tr>
+    <tr><td><code>機器への呼びかけを送れない（…）。LAN の探索だけで探す</code></td><td>端末（Android）が、機器への呼びかけを送るのを断った（理由に <code>EPERM</code> とあるときは、VPN 型のアプリが動いていると起きることがあります）。別の探し方で続けた</td><td>見つかれば、何もしなくてよい。見つからないときは、VPN 型のアプリを止めて試す</td></tr>
     <tr><td><code>（機種） を登録できない: …</code> / <code>（機種） に登録を頼んだ（PIN …）: …</code></td><td>登録の途中で断られた／登録を頼んだ結果（後ろが結果。例: <code>テレビの画面に出た番号（PIN）の入力待ち</code>・<code>登録できる端末の数を超えている</code>）</td><td>テレビの画面に出た番号を入れる。テレビには、操作を許す端末の数に上限があります（よくある質問の「ソニーの機器の設定と仕様」）</td></tr>
     <tr><td><code>（機種） の状態を読めない: …</code></td><td>登録した機器に届かない</td><td>電源・Wi-Fi・家の判定の記録を確かめる</td></tr>
   </table>
@@ -120,7 +120,7 @@
     <tr><td><code>（機種） は、ほかの操作が起こしている途中。合図は重ねて送らず、その結果を待つ</code></td><td>同じレコーダーを、2 つの操作（画面と自動更新など）が同時に起こそうとした。合図は 1 つの操作だけが送り、もう 1 つはその結果を使う</td><td>何もしなくてよい</td></tr>
     <tr><td><code>（機種） が新しいアドレス（…）で答えた（最初の合図から N 秒、合図 N 回）</code></td><td>起きたレコーダーのアドレスが変わっていた。新しいアドレスで続けた</td><td>何もしなくてよい</td></tr>
     <tr><td><code>（機種） は、60 秒送っても起きなかった（合図 N 回）</code></td><td>起こす合図（Wake on LAN）に、レコーダーが答えなかった</td><td>レコーダーのスタンバイモードが「低消費待機」だと、起こす合図を受け付けないことがあります。「標準」（機種によっては「バランス」）か「瞬間起動」にしてください（よくある質問の「ソニーの機器の設定と仕様」）</td></tr>
-    <tr><td><code>起こす合図を送れない（端末が送るのを断った: …）</code></td><td>端末が、合図を送るのを断った（理由に <code>EPERM</code> とあれば、VPN 型のアプリや端末の設定が止めている）</td><td>VPN 型のアプリを止めて試す</td></tr>
+    <tr><td><code>起こす合図を送れない（端末が送るのを断った: …）</code></td><td>端末（Android）が、合図を送るのを断った（理由に <code>EPERM</code> とあるときは、VPN 型のアプリが動いていると起きることがあります）</td><td>VPN 型のアプリを止めて試す</td></tr>
     <tr><td><code>（機種） に届かない（この端末が家の外）。起こす合図は送らない</code> / <code>家の外なので、レコーダーを起こさない</code> / <code>（機種） に VPN でつながらない（寝ている見込み）。VPN 越しには起こす合図を送らない</code></td><td>家の外なので、起こさなかった</td><td>家の Wi-Fi で使う（外からはリモート操作を使います）</td></tr>
     <tr><td><code>（機種） の MAC が分からないので、起こせない</code></td><td>起こすための機器の番号が分からない</td><td>レコーダーの電源を入れた状態で、設定 →「機器登録・設定」から探し直す</td></tr>
   </table>
@@ -220,7 +220,7 @@
     <tr><td><code>ConnectException: Failed to connect</code> / <code>ECONNREFUSED</code> / <code>Connection refused</code></td><td>相手には届いたが、断られた。機器が起動の途中・その機能が切れている</td></tr>
     <tr><td><code>Software caused connection abort</code></td><td>通信の途中で、端末の側で切れた（Wi-Fi の切り替え・電波が弱い・画面を消して通信が止められた）</td></tr>
     <tr><td><code>SocketTimeoutException: Read timed out</code></td><td>つながったが、答えが返らなかった。機器が忙しい（録画中・ダビング中など）</td></tr>
-    <tr><td><code>EPERM (Operation not permitted)</code></td><td>端末（Android）が、送るのを断った。VPN 型のアプリ・端末の設定が、家の機器への通信を止めている</td></tr>
+    <tr><td><code>EPERM (Operation not permitted)</code></td><td>端末（Android）が、送るのを断った。VPN 型のアプリが動いていると起きることがあります（ほかの理由のこともあります）</td></tr>
     <tr><td><code>UnknownHostException: Unable to resolve host "www.googleapis.com"</code></td><td>端末がインターネットにつながっていない（Wi-Fi が切れている・眠っている）</td></tr>
     <tr><td><code>Job was cancelled</code></td><td>Android が、裏の仕事を止めた（省電力）</td></tr>
     <tr><td><code>HTTP 401</code> / <code>HTTP 403</code>（Google ドライブ）</td><td>Google ドライブの許可が切れた。リモートの設定で連携し直す</td></tr>

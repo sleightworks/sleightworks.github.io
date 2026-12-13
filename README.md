@@ -30,13 +30,13 @@
 
 ## 動作を確認した機種
 
-- レコーダー: BDZ-FBT2000、BDZ-FBT3000、BDZ-ET2200、BDZ-EW510
-- テレビ（ブラビア）: KDL-46W900A、XRJ-50X90J、KJ-55X9000E
+- レコーダー: BDZ-FBT2000、BDZ-FBT3000、BDZ-ET2200、BDZ-EW510、BDZ-ZW1900
+- テレビ（ブラビア）: KDL-46W900A、XRJ-50X90J、KJ-55X9000E、KJ-43X83L
 - ホームシアター: BDV-N1WL（リモコンの操作）
 - スマホ・タブレット: Android 9 以上（iPhone 版は開発の準備中）
 
 機種ごとの確認できたことは [対応機種](https://sleightworks.github.io/homerec/devices.html) にあります。
-確認できた機種は、**モニターの皆さんのご協力で増えています**（BDZ-FBT3000・BDZ-ET2200・XRJ-50X90J・KJ-55X9000E は、ご協力くださった方の機器で確認しました）。
+確認できた機種は、**モニターの皆さんのご協力で増えています**（BDZ-FBT3000・BDZ-ET2200・BDZ-ZW1900・XRJ-50X90J・KJ-55X9000E・KJ-43X83L は、ご協力くださった方の機器で確認しました）。
 
 ### 載っていない機種について
 

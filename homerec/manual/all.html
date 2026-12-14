@@ -115,7 +115,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <h3 id="start-first">最初にすること（4 つ）</h3>
   <ol class="steps">
     <li><strong>機器を登録する</strong>: 設定（右上の歯車）→「機器登録・設定」→ 右上の ＋ で、家のレコーダー・テレビを探して登録します（<a href="#register">機器を登録する</a>）。<strong>レコーダーを登録したら、録画モードをレコーダーに合わせます</strong>（<a href="#register-quality">重要！ 録画モードを合わせる</a>）</li>
-    <li><strong>番組表を開く</strong>: 下のメニューの「番組表」を開くと、レコーダーから番組表を読みます（10 秒ほど）（<a href="#guide">番組表を見る</a>）</li>
+    <li><strong>番組表を開く</strong>: 下のメニューの「番組表」を開くと、レコーダーから番組表を読みます（10 秒ほど）（<a href="#guide">番組表を見る</a>）。<strong>同じ放送局が 2 つ並んでいたら、いつも見るほうだけを残します</strong>（<a href="#settings-subchannels">重要！ 同じ放送局が 2 つ出るとき</a>）</li>
     <li><strong>予約してみる</strong>: 番組を押して「録画予約」を押します（<a href="#reserve">番組表から録画予約する</a>）</li>
     <li><strong>自動更新を決める</strong>: 設定 →「自動更新」で、番組表・予約一覧・録画一覧を毎日決めた時刻に新しくします（<a href="#auto-update">自動更新</a>）</li>
   </ol>
@@ -147,7 +147,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   </ol>
   <figure class="phone"><img src="../../assets/manual/m-devices.jpg" alt="機器の一覧の画面" loading="lazy"><figcaption>登録した機器の一覧</figcaption></figure>
 
-  <div class="important" id="quality">
+  <div class="important" id="register-quality">
     <span class="label">重要！</span><h4>レコーダーを登録したら、録画モードをレコーダーに合わせてください</h4>
     <p>選べる録画モードは、レコーダーの機種によって違います（たとえば、古い機種には EER が無いことがあります）。HomeRec は機種の名前からは見分けられないため、最初は 8 つ（DR・XR・XSR・SR・LSR・LR・ER・EER）すべてを予約の画面に出します。レコーダーに無い録画モードで予約すると、レコーダーが<strong>別の録画モードに置き換えて</strong>予約を入れることがあります（BDZ-EW510 に EER で予約したときは、LSR で入りました）。思った録画モードで録れないので、使い始めに合わせてください。置き換わったときは、HomeRec が予約のすぐあとに「録画モードは〇〇ではなく△△で入りました」と知らせます（バージョン 0.6.48 から）。家の外から送った待機予約・リモート予約では、結果の通知と待機予約の一覧で同じことを知らせます（バージョン 0.6.49 から）。</p>
     <ol>
@@ -157,6 +157,11 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     </ol>
     <p>レコーダーを 2 台以上登録したときは、1 台ずつ合わせてください。EER を外すと、予約の画面では ER が「ER（長時間）」と出ます。</p>
   <figure class="phone"><img src="../../assets/manual/m-device-edit.jpg" alt="機器の編集の窓（名前・アイコンの色・選べる録画モード）" loading="lazy"><figcaption>「選べる録画モード」で、レコーダーに無いものを外す</figcaption></figure>
+  </div>
+
+  <div class="important" id="register-channels">
+    <span class="label">重要！</span><h4>番組表に同じ放送局が 2 つ出たら、チャンネル設定でメインだけを残してください</h4>
+    <p>「NHK総合1」と「NHK総合2」のように並ぶのは、放送局がサブチャンネルを持っているためで、登録の失敗ではありません。設定 →「チャンネル設定」で、いらないほうのチェックを外すと消えます（<a href="#settings-subchannels">理由と消し方</a>）。</p>
   </div>
 
   <h3 id="register-tv">テレビ・ホームシアターの登録（4 けたの番号）</h3>
@@ -401,6 +406,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <h3 id="guide-look">出す局・色を変える</h3>
   <ul>
     <li>番組表に出す局と並びは、設定 →「チャンネル設定」で選びます（<a href="#settings-channels">設定の一覧</a>）</li>
+    <li>同じ放送局が 2 つ並ぶのは、放送局のサブチャンネルです。片方だけにできます（<a href="#settings-subchannels">重要！ 同じ放送局が 2 つ出るとき</a>）</li>
     <li>ジャンルごとの色は、設定 →「ジャンルの色」で選びます</li>
   </ul>
 
@@ -712,6 +718,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <h3 id="outside-relay">家の中継の端末について</h3>
   <ul>
     <li>家の中継は、電源につないだままにしておいてください（電池のときは、Android の節電で確認が遅れることがあります）。HomeRec を閉じていても動きます</li>
+    <li>確認が遅れるときは、端末の電池の設定も見てください（<a href="#auto-update-background">重要！ 自動更新・通知・家の中継を止めないために</a>）</li>
     <li>リモート操作を確認する間隔は、家の中継の「リモート操作を確認する間隔」で選びます（選べる間隔は<a href="../faq.html">よくある質問</a>の有料オプションの項）。毎日レコーダーから読む時刻は「<a href="#auto-update">自動更新</a>」で決めます</li>
     <li>家の中継が家の外に出ると、仕事を止め、外の端末に知らせます。家の中継から長く知らせが無いときも、外の端末に出ます。家の外でアプリを開くと、まず中継先（Google ドライブ）から受け取り、そのとき家の中継の最後の確認が、確認の間隔の 3 倍より古ければ知らせます（30 分ごとなら 1 時間半、3 時間ごとなら 9 時間）。しばらくアプリを開いていなかっただけでは出ません</li>
     <li>「リモート操作の履歴」で、外の端末から頼まれてレコーダーに送った結果を見られます</li>
@@ -815,6 +822,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
 
   <h3 id="reminders-notify">通知のしくみ</h3>
   <ul>
+    <li><strong>決めた時刻に通知が来ないときは</strong>、端末の節電で、番組表の取り込みが遅れていることがあります（<a href="#auto-update-background">重要！ 自動更新・通知・家の中継を止めないために</a>）</li>
     <li>番組表を取り込んだあと（<a href="#auto-update">自動更新</a>）に探します。一度知らせた番組は、二度知らせません</li>
     <li>知らせる時刻は、設定 →「通知」の「番組リマインダーの通知の時刻」で、「番組表を取ったらすぐ」か、決めた時刻を選べます（番組表は深夜に取り込むので、朝などにまとめて知らせられます）</li>
     <li>通知が届くには、端末の設定で HomeRec の通知を許可し、設定 →「通知」で「番組リマインダー」を入にしておきます</li>
@@ -838,6 +846,15 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <p class="note">番組表を読めなかったとき（家の外だった・レコーダーにつながらなかった・一部の放送の種類が読めなかった）は、次の「一覧の取得」の時刻に番組表も読み直します。「一覧の取得」の時刻を 1 つも使っていなければ、6 時間後に読み直します。読み直す時刻は、結果の文に出ます（バージョン 0.6.49 から）。</p>
 
   <figure class="phone"><img src="../../assets/manual/m-auto.jpg" alt="自動更新の画面" loading="lazy"><figcaption>自動更新</figcaption></figure>
+  <div class="important" id="auto-update-background">
+    <span class="label">重要！</span><h4>自動更新・通知・家の中継を止めないために、次の 2 つを確認してください</h4>
+    <p>自動更新・番組リマインダーの通知・待機予約の送信・家の中継は、HomeRec を閉じていても動きます。端末の状態によっては、動くのが遅れることがあります。</p>
+    <ul>
+      <li><strong>自動更新の時刻には、端末を電源につないでおくのがおすすめです</strong>。電池で動いていると、端末の節電で、大きく遅れることがあります。家の中継にする端末は、いつも電源につないでおいてください</li>
+      <li><strong>それでも遅れるときは、電池の設定を変えます</strong>: 端末の設定 → アプリ → HomeRec →「電池」（「バッテリー」）を「制限なし」（「最適化しない」）にします。使っていないアプリを休止させる機能からも、HomeRec を外してください（設定の名前は機種によって違います）</li>
+    </ul>
+  </div>
+
   <h3 id="auto-update-now">今すぐ新しくする</h3>
   <p>「<strong>最新の情報に更新</strong>」を押すと、家のレコーダーから番組表・予約一覧・録画一覧をまとめて読みます。</p>
 
@@ -983,6 +1000,16 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>「レコーダーと合わせる」で、レコーダーで増えた・なくなった局に合わせます（残る局の並びと表示の設定は、そのままです）</li>
     <li>「番組表の取得元レコーダー」: レコーダーが 2 台以上のとき、どのレコーダーから番組表を読むか（局の多いものがおすすめと出ます）</li>
   </ul>
+  <div class="important" id="settings-subchannels">
+    <span class="label">重要！</span><h4>同じ放送局が 2 つ出るときは、いつも見るほうだけを残してください</h4>
+    <p>番組表に「NHK総合1」と「NHK総合2」のように、同じ放送局が 2 つ以上並ぶことがあります。故障や二重の登録ではなく、<strong>放送の仕組み</strong>によるものです。地デジと BS の放送局は、メインのチャンネルのほかに<strong>サブチャンネル</strong>を持っていることがあり、ふだんはメインと同じ番組を、ときどき別の番組（スポーツ中継の続きなど）を放送します。HomeRec は、レコーダーが受信できる局をそのまま読むので、レコーダーでサブチャンネルも選局できる設定になっていると、両方が出ます（メインとまったく同じ番組だけのサブチャンネルは、出しません）。</p>
+    <p>すっきりさせるには、次のどちらかで、メインのチャンネルだけを残します。メインは、同じ放送局の中で<strong>番号がいちばん小さいもの</strong>です（例: 011 と 012 なら 011、141 と 142 なら 141）。</p>
+    <ul>
+      <li><strong>HomeRec だけで消す（かんたん）</strong>: 設定 →「チャンネル設定」で、サブチャンネルの右のチェックを外します。番組表・ホーム・検索に出なくなります。レコーダーの設定は変わらず、チェックを入れれば元に戻ります</li>
+      <li><strong>レコーダーの番組表からも消す</strong>: レコーダーの設定（一例: ［放送受信設定］＞［地上放送チャンネル登録］）で、サブチャンネルを［選局しない］にします。そのあと、HomeRec の「チャンネル設定」の右上の ⟳ で合わせます（設定の名前は機種によって違います。レコーダーのリモコンでも選べなくなります）</li>
+    </ul>
+    <p>サブチャンネルだけで放送する番組を見たいとき・録りたいときは、消さずに残してください。名前が似ていても、いつも別の番組を放送している局（TOKYO MX1 と MX2 など）もあります。番組表で見比べてから外すと確実です。</p>
+  </div>
 
   <h3 id="settings-genres">ジャンルの色</h3>
   <p>番組表で、どのジャンルに色を付けるかを選びます。</p>

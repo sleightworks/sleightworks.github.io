@@ -105,7 +105,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
           <li><strong>毎回録画</strong>: しない・番組名で毎回・毎日・毎週・月〜金・月〜土</li>
         </ul>
       </li>
-      <li>「<strong>OK</strong>」を押すと、レコーダーに予約が入ります。「予約しました。」と出たら終わりです</li>
+      <li>「<strong>OK</strong>」を押すと、レコーダーに予約が入ります。「予約しました。」と出たら終わりです。出る前に画面を閉じても予約は続き、終わると番組の名前を付けて知らせます</li>
     </ol>
     <figure class="phone"><img src="../../assets/manual/m-reserve.jpg" alt="録画予約の画面" loading="lazy"><figcaption>録画予約の画面（録画先・毎回録画・録画モードを選んで OK）</figcaption></figure>
   </div>
@@ -114,7 +114,8 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <h2 id="s2">予約した番組の印</h2>
   <ul>
     <li>予約した番組は、番組表に印が付きます。「予約リスト」（録画メニュー）でも確認できます</li>
-    <li>同じ番組は 1 件だけ予約できます。もう予約されている番組では「この番組は、もう予約されています」と出ます（録画先や録画モードを変えたいときは、<a href="timers.html">予約を変える</a>）</li>
+    <li>予約済みの番組で「録画予約」を押すと、「予約の変更」が開きます。ほかにも予約できる機器（2 台目のレコーダー・テレビの USB HDD）があるときは、先に「新しい予約」（まだ予約していない機器に予約する）か「予約の変更」かを選びます（バージョン 0.6.51 から）</li>
+    <li>1 台の機器に、同じ番組は 1 件だけ予約できます。もう予約されている番組では「この番組は、もう予約されています」と出ます（録画先や録画モードを変えたいときは、<a href="timers.html">予約を変える</a>）</li>
   </ul>
 
   <h2 id="s3">時間が重なるとき</h2>

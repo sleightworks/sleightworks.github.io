@@ -112,7 +112,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <ul>
     <li>録画を押すと、番組内容（説明）が出ます。家の外では、家で一度開いた録画の説明だけが出ます</li>
     <li>「保護する」「保護を外す」で、消えないように守れます（保護中の録画は削除できません）</li>
-    <li>「未視聴を外す」「未視聴に戻す」で、未視聴の印を変えられます</li>
+    <li>「未視聴を外す」「未視聴に戻す」で、未視聴の印を変えられます。未視聴の録画をテレビで再生して止めると、一覧を読み直して、レコーダーの印に合わせます（バージョン 0.6.51 から）</li>
   </ul>
 
   <figure class="phone"><img src="../../assets/manual/m-title.jpg" alt="録画の詳しい画面" loading="lazy"><figcaption>録画の詳しい画面（下に再生・保護・削除）</figcaption></figure>
@@ -129,6 +129,8 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>右上の ⋮ →「まとめて削除」か「まとめて保護」を押し、録画を選んで「削除」「保護」を押します</li>
     <li>削除する前に、空く容量の目安が出ます。削除した録画は元に戻せません</li>
     <li>保護中・録画中の録画は削除しません。プレイリストに入っている録画は、レコーダーが削除を断ることがあります</li>
+    <li>レコーダーの USB HDD に録画中の録画は、保護と未視聴の印を変えられません。録画が終わってから変えてください</li>
+    <li>レコーダーに USB HDD がつながっていないときは、USB HDD の録画の削除・保護は送らず、送らなかった数を知らせます</li>
   </ul>
 
   <h2 id="duplicates">重複を探す</h2>

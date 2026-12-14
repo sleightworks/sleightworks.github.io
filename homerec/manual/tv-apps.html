@@ -113,6 +113,8 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>番組表で予約するときに、機器をテレビにすると、テレビに予約できます（録画モードは DR だけ）</li>
     <li>テレビの電源が切れていると、機種によっては「電源を入れますか？」と聞きます</li>
     <li>テレビへの予約は、家の中からだけできます</li>
+    <li>テレビの USB HDD がつながっていない（または準備中の）ときは、録画一覧にテレビの録画を出さず、上に理由を出します。つなぎ直して読み直すと、元どおり出ます</li>
+    <li>その状態でテレビに予約しようとすると、「このままでは録画されません」と先に確認します。入っている予約があれば、予約一覧の上でも知らせます（テレビは、USB HDD が無くても予約を受け付けるため）</li>
   </ul>
   <div class="platform"><strong>iPhone 版との違い</strong>: iPhone 版は準備中です（できたら、違う所をここに書きます）。</div>
   <div class="pager"><a href="favorites.html">← お気に入り番組表のタブ</a><a href="settings.html">設定の一覧 →</a></div>

@@ -7,7 +7,7 @@
 - SideView との違い: https://sleightworks.github.io/homerec/sideview.html
 - 対応機種: https://sleightworks.github.io/homerec/devices.html
 - 更新履歴: https://sleightworks.github.io/homerec/changes.html
-- いまは Google Play のクローズドテスト中です。**モニターに参加すると使えます**: https://sleightworks.github.io/homerec/tester.html
+- **近日中に Google Play で公開する準備を進めています**。モニターの募集は終了しました（ご応募ありがとうございました）: https://sleightworks.github.io/homerec/tester.html
 
 > HomeRec は Sony とは関係の無い、非公式のアプリです。「Sony」「BRAVIA」「Video & TV SideView」は Sony グループの商標です。
 
@@ -43,6 +43,8 @@
 HomeRec は、Sony が公開しているテレビの操作の資料、家電の共通の通信のしくみ（DLNA・UPnP）、公開されているオープンソースの事例と、実際の機器での確認をもとに作っています。
 そのため、同じしくみを使う Sony の BD レコーダー・ブラビアなら、**基本の機能（番組表・録画予約・録画一覧・リモコン）は使える見込み**です（確認していない機種は、保証はできません）。
 動いたこと・動かなかったことを教えていただければ、対応機種の一覧を増やしていきます。
+
+nasne（ナスネ）には、まだ対応していません。対応に向けて、[ご協力いただける方をお待ちしています](https://sleightworks.github.io/homerec/tester.html#nasne)。
 
 ## これからのこと
 

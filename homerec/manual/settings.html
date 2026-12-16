@@ -55,7 +55,7 @@
     <li><a href="home.html">ホーム</a></li>
     <li><a href="guide.html">番組表を見る</a></li>
     <li><a href="reserve.html">番組表から録画予約する</a></li>
-    <li><a href="timers.html">予約を見る・変える・取り消す</a></li>
+    <li><a href="timers.html">予約を見る・変える・削除する</a></li>
     <li><a href="titles.html">録画を見る・再生する</a></li>
     <li><a href="search.html">番組・録画を探す</a></li>
     <li><a href="remote.html">リモコン</a></li>
@@ -95,6 +95,11 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
 
   <h2 id="paid">広告を無効にする（有料オプション）</h2>
   <p>購入すると、広告が出なくなり、起動したときに開く画面・家の中継がリモート操作を確認する間隔も選べます。くわしくは<a href="../faq.html">よくある質問</a>の有料オプションの項をご覧ください。</p>
+  <ul>
+    <li>購入は、Google Play にログインしている Google アカウントに付きます。同じアカウントの端末なら、1 回の購入でどの端末でも使えます</li>
+    <li>家の中継の確認の間隔を選ぶには、<strong>家の中継の端末の Google Play にも、購入した Google アカウントでログイン</strong>してください（Google ドライブ連携のアカウントとは別でもかまいません）</li>
+    <li>購入したのに広告が出るときは、この画面の「購入を確認し直す」を押してください。お支払いの完了に時間がかかる方法で購入したときは、完了したら HomeRec を開くと反映されます</li>
+  </ul>
 
   <h2 id="general">一般設定</h2>
   <ul>
@@ -107,8 +112,8 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
 
   <h2 id="notifications">通知</h2>
   <ul>
-    <li>HomeRec が出す通知を、種類ごとに選びます: 待機予約・リモート操作の結果／放送が近いのに待機予約・リモート予約が届いていない／番組リマインダー</li>
-    <li>「通知を使う」を切にすると、すべての通知を止めます</li>
+    <li>HomeRec が出す通知を、種類ごとに選びます: 待機予約・リモート操作の結果（件数が多いときは入る分だけ並び、残りは「ほか ○ 件」と出ます。バージョン 0.6.52 から）／放送が近いのに待機予約・リモート予約が届いていない／番組リマインダー</li>
+    <li>「通知を使う」を OFF にすると、すべての通知を止めます</li>
     <li>番組リマインダーの通知の時刻も、ここで決めます（<a href="reminders.html#notify">番組リマインダー</a>）</li>
     <li>端末の設定で HomeRec の通知を切っていると、ここが入でも出ません。「端末の設定で許可する」から許可できます</li>
   </ul>
@@ -156,6 +161,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li><strong>お知らせ</strong>: 開発者からのお知らせ</li>
     <li><strong>体験モードで試す</strong>（<a href="demo.html">体験モード</a>）</li>
     <li><strong>動作ログ</strong>: アプリがしたことの記録（うまく動かないときの手がかり。<a href="../log-guide.html">動作ログの読み方</a>）。「記録を共有」「AIに質問する」もここにあります</li>
+    <li><strong>プライバシーポリシー</strong>: 情報の扱いをブラウザで開きます</li>
     <li><strong>オープンソースのライセンス</strong>・<strong>アプリのバージョン</strong>（押すと Google Play のページを開きます）</li>
   </ul>
   <div class="platform"><strong>iPhone 版との違い</strong>: iPhone 版は準備中です（できたら、違う所をここに書きます）。</div>

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>予約を見る・変える・取り消す - HomeRec の使い方</title>
-<meta name="description" content="予約一覧で予約を確かめ、変更・取り消しをする。おまかせ予約リスト、まとめて取り消す。">
+<title>予約を見る・変える・削除する - HomeRec の使い方</title>
+<meta name="description" content="予約一覧で予約を確かめ、変更・削除（取り消し）をする。おまかせ予約リスト、まとめて削除。">
 <link rel="canonical" href="https://sleightworks.github.io/homerec/manual/timers.html">
-<meta property="og:title" content="予約を見る・変える・取り消す - HomeRec の使い方">
-<meta property="og:description" content="予約一覧で予約を確かめ、変更・取り消しをする。おまかせ予約リスト、まとめて取り消す。">
+<meta property="og:title" content="予約を見る・変える・削除する - HomeRec の使い方">
+<meta property="og:description" content="予約一覧で予約を確かめ、変更・削除（取り消し）をする。おまかせ予約リスト、まとめて削除。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sleightworks.github.io/homerec/manual/timers.html">
 <meta property="og:image" content="https://sleightworks.github.io/assets/og-homerec.png?v=2">
@@ -55,7 +55,7 @@
     <li><a href="home.html">ホーム</a></li>
     <li><a href="guide.html">番組表を見る</a></li>
     <li><a href="reserve.html">番組表から録画予約する</a></li>
-    <li><a href="timers.html" aria-current="page">予約を見る・変える・取り消す</a></li>
+    <li><a href="timers.html" aria-current="page">予約を見る・変える・削除する</a></li>
     <li><a href="titles.html">録画を見る・再生する</a></li>
     <li><a href="search.html">番組・録画を探す</a></li>
     <li><a href="remote.html">リモコン</a></li>
@@ -88,29 +88,34 @@
 if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc details").open = true;</script>
 <main>
   <p class="crumbs"><a href="./">使い方</a> ＞ 基本の操作</p>
-  <h1>予約を見る・変える・取り消す</h1>
-  <p class="lead">下のメニューの「録画メニュー」→「予約一覧」で、レコーダーに入っている予約を確認し、変更・取り消しができます。SideView などほかのアプリで入れた予約も出ます。</p>
+  <h1>予約を見る・変える・削除する</h1>
+  <p class="lead">下のメニューの「録画メニュー」→「予約一覧」で、レコーダーに入っている予約を確認し、変更・削除（取り消し）ができます。SideView などほかのアプリで入れた予約も出ます。</p>
 
   <h2 id="tabs">予約一覧の 3 つのタブ</h2>
   <ul>
     <li><strong>予約リスト</strong>: ふつうの予約（毎回録画を含む）</li>
-    <li><strong>リモート・待機予約</strong>: 家のレコーダーに届かないときに入れた予約・変更・取り消しの、送る前・結果待ちのもの（<a href="#waiting">下の説明</a>）</li>
+    <li><strong>リモート・待機予約</strong>: 家のレコーダーに届かないときに入れた予約・変更・削除の、送る前・結果待ちのもの（<a href="#waiting">下の説明</a>）</li>
     <li><strong>おまかせ予約リスト</strong>: レコーダーのおまかせ・まる録が入れた予約（<a href="rules.html">おまかせ録画</a>）</li>
   </ul>
   <figure class="phone"><img src="../../assets/manual/m-timers.jpg" alt="予約一覧の画面" loading="lazy"><figcaption>予約一覧</figcaption></figure>
 
-  <h2 id="change">予約を変える・取り消す</h2>
+  <h2 id="change">予約を変える・削除する</h2>
   <ol class="steps">
     <li>予約の行を押すと「予約の変更」が開きます</li>
     <li>毎回録画・録画モード・録画先を変えて、「OK」を押します（「予約を変更しました」と出ます）</li>
-    <li>取り消すときは「予約を取り消す」→「取り消す」を押します。元に戻せません</li>
+    <li>削除する（取り消す）ときは、ゴミ箱の絵の「予約を削除」→「削除」を押します。元に戻せません</li>
+    <li>毎回録画の予約を削除すると、次の回からも録画されません</li>
   </ol>
-  <p class="note">おまかせの予約は、取り消しても、条件に当たるとレコーダーが入れ直すことがあります。止めるには、おまかせ・まる録の条件を変えます。</p>
+  <p class="note">おまかせの予約は、削除しても、条件に当たるとレコーダーが入れ直すことがあります。止めるには、おまかせ・まる録の条件を変えます。</p>
 
-  <h2 id="menu">並べ替え・まとめて取り消す</h2>
+  <h2 id="menu">並べ替え・まとめて削除する</h2>
   <ul>
     <li>右上の ⋮ から、並べ替え（録画が近い順・遠い順・番組名順）・ジャンルでまとめて表示・機器で絞り込む・まとめて削除ができます</li>
-    <li>「まとめて削除」では、取り消す予約を選んで「削除」を押します</li>
+    <li>「まとめて削除」では、左のチェックで予約を選んで、右上のゴミ箱の絵の「削除」を押します。予約の行を長押ししても始められます</li>
+    <li>確認の画面に、削除する番組の名前が 3 件まで出ます（バージョン 0.6.52 から）</li>
+    <li>レコーダーとテレビの予約を一緒に選んで削除できます（バージョン 0.6.52 から）。テレビの電源が入っていないときは、テレビの分は送らず、その数を知らせます</li>
+    <li>「機器で絞り込む」では、レコーダーのほかに、録画用の USB HDD をつないだテレビも選べます（バージョン 0.6.52 から）</li>
+    <li>「レコーダーとの通信が途中で切れました」と出たときは、予約・変更・削除ができていることがあります。予約一覧で確認してください</li>
     <li>上から引っ張ると、レコーダーを起こして読み直します（右上の ⟳ も同じです）</li>
   </ul>
 
@@ -123,8 +128,9 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
 
   <h2 id="waiting">リモート・待機予約</h2>
   <ul>
-    <li>家の外で予約・変更・取り消しをすると、家の中継を使っていれば「リモート操作中（結果待ち）」、使っていなければ「待機予約」になります</li>
+    <li>家の外で予約・変更・削除をすると、家の中継を使っていれば「リモート操作中（結果待ち）」、使っていなければ「待機予約」になります</li>
     <li>待機予約は、家の Wi-Fi につながったら自動で送ります（アプリを開いていなくても送ります。電池の節約のため、遅れることがあります）。すぐ送るときは「今すぐ送る」を押します</li>
+    <li>送っている途中でアプリが終わったときは、次に動いたときに、レコーダーの予約を確認してから送り直します。送れたか分からないものは自動では送り直さないので、予約一覧で確認してください（バージョン 0.6.52 から）</li>
     <li>送る前に家の予約と見比べ、違いがあれば「要確認」にして止めます。中身を見て「編集」「それでも入れる」「キャンセル」を選びます</li>
     <li>待機予約を使うかどうかは、設定 →「待機予約・リモート予約設定」で選びます</li>
   </ul>

@@ -55,7 +55,7 @@
     <li><a href="home.html">ホーム</a></li>
     <li><a href="guide.html">番組表を見る</a></li>
     <li><a href="reserve.html">番組表から録画予約する</a></li>
-    <li><a href="timers.html">予約を見る・変える・取り消す</a></li>
+    <li><a href="timers.html">予約を見る・変える・削除する</a></li>
     <li><a href="titles.html">録画を見る・再生する</a></li>
     <li><a href="search.html">番組・録画を探す</a></li>
     <li><a href="remote.html">リモコン</a></li>
@@ -94,8 +94,8 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <h2 id="make">作り方</h2>
   <ol class="steps">
     <li>下のメニューの「検索」で言葉を入れ、必要なら「詳細検索」で条件を選んで探します</li>
-    <li>「この条件で… ▾」→「<strong>お気に入り番組表を作る（ホームのタブ）</strong>」を押します</li>
-    <li>タブの名前（例: 夜のドラマ）を入れて「作る」を押します。名前は 10 文字までです</li>
+    <li>「この条件で作る ▾」→「<strong>お気に入り番組表を作る（ホームのタブ）</strong>」を押します</li>
+    <li>条件と、いま当たる番組の数（バージョン 0.6.52 から）・タブの名前を確認して「作る」を押します。名前は、条件から自動で入ります（例: ドラマ。バージョン 0.6.52 から）。10 文字までで、自由に変えられます</li>
   </ol>
   <p class="note">ホームの設定の「お気に入り番組表を作る」を押すと、検索の画面へ移って同じように作れます。</p>
 
@@ -109,7 +109,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   </ul>
 
   <h2 id="remind">新しい番組を知らせてもらう</h2>
-  <p>タブの「このタブの新しい番組を、リマインダーで知らせる」で、同じ条件の番組リマインダーを作れます（<a href="reminders.html">番組リマインダー</a>）。</p>
+  <p>タブの「このタブの新しい番組を、リマインダーで知らせる」で、同じ条件の番組リマインダーを作れます（<a href="reminders.html">番組リマインダー</a>）。もう作ってあるときは「リマインダーで知らせています」と出て、押すとリマインダーの一覧が開きます（バージョン 0.6.52 から）。</p>
   <div class="platform"><strong>iPhone 版との違い</strong>: iPhone 版は準備中です（できたら、違う所をここに書きます）。</div>
   <div class="pager"><a href="widget.html">← ウィジェット</a><a href="tv-apps.html">テレビのアプリ・入力・USB HDD →</a></div>
 </main>

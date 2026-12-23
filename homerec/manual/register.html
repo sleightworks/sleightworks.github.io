@@ -26,7 +26,6 @@
     <a href="./" aria-current="page">使い方</a>
     <a href="../devices.html">対応機種</a>
     <a href="../faq.html">よくある質問</a>
-    <a href="../tester.html">モニター募集（終了）</a>
     <a href="../contact.html">お問い合わせ</a>
   </nav>
   <a class="maker" href="../../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
@@ -132,8 +131,8 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
     <li>スマホとレコーダーが、同じ Wi-Fi（同じルーター）につながっているかを確認してください</li>
     <li>「待機中のソニーの機器があります」と出たら、リモコンでレコーダーの電源を入れてから、もう一度 ＋ を押します</li>
     <li>テレビは、電源が切れていると見つかりません。電源を入れてから探してください</li>
-    <li>「nasne（ナスネ）が見つかりました」と出たら、HomeRec は nasne にまだ対応していないため、登録できません</li>
-    <li>「この端末からの操作を受け付けていません」と出たら、レコーダーの設定で、この端末を許可してから（一例: ［ホームサーバー設定］＞［未登録機器一覧］でこの端末を登録する）、もう一度「登録する」を押します。一覧には、一般設定の「<a href="settings.html#general">ニックネーム</a>」の名前（初めは「型番 (HomeRec)」）で出ます</li>
+    <li>「nasne（ナスネ）が見つかりました」と出たら、HomeRec は nasne に対応していないため、登録できません</li>
+    <li>「この端末からの操作を受け付けていません」と出たら、レコーダーの設定で、この端末を許可してから（一例: ［ホームサーバー設定］＞［未登録機器一覧］でこの端末を登録する）、もう一度「登録する」を押します。それでも登録できないときは、［登録機器一覧］から使っていない機器を外してください（レコーダーに登録できる機器の数には上限があります）。一覧には、一般設定の「<a href="settings.html#general">ニックネーム</a>」の名前（初めは「型番 (HomeRec)」）で出ます</li>
     <li>「地上デジタルの放送局が違うため、登録できません」と出たら、登録済みのレコーダーと別の地域の機器の可能性があります。HomeRec は、1 つの地域の機器だけを扱います（バージョン 0.6.52 から）。引っ越しなどで前のレコーダーを使っていないときは、その登録を外してから、もう一度「登録する」を押します</li>
     <li>家の中なのに「家の外」と出るときは、「<a href="extended.html">拡張設定</a>」の「ネットワークの調査（3 分）」で状況を調べられます</li>
   </ul>
@@ -149,7 +148,8 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelector(".toc detai
   <h2 id="edit">名前・色・並び・録画モード</h2>
   <ul>
     <li>右上の「編集」で、機器の並べ替え・名前とアイコンの色の変更・登録解除ができます。「リビングのレコーダー」のように名前と色を付けると、予約一覧・録画一覧・リモコンで、どの機器か一目で分かります</li>
-    <li>名前を空にすると、機器が答えた名前（機種名）に戻ります</li>
+    <li>名前を空にすると、機器が答えた名前（機種名）に戻ります。ほかの機器と同じ名前にはできません</li>
+    <li>同じ機種を 2 台登録したときなど、ほかの機器と同じ名前の機器を登録すると、あとから登録した機器の名前の後ろに「（2）」が付きます（あとから変えられます）</li>
     <li>レコーダーでは「選べる録画モード」も選べます。DR（高画質）はいつも選ばれます。ほかは、お使いのレコーダーの説明書にある録画モードだけを選んでください（予約の画面に出ます。<a href="#quality">録画モードを合わせる</a>）</li>
   </ul>
 

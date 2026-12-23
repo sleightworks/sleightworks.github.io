@@ -7,7 +7,7 @@
 - SideView との違い: https://sleightworks.github.io/homerec/sideview.html
 - 対応機種: https://sleightworks.github.io/homerec/devices.html
 - 更新履歴: https://sleightworks.github.io/homerec/changes.html
-- **Android 版は、[Google Play](https://play.google.com/store/apps/details?id=dev.sleightworks.homerec) で事前登録を受け付けています**（iPhone・iPad 版は、App Store での公開の準備を進めています）。モニターの募集は終了しました（ご応募ありがとうございました）: https://sleightworks.github.io/homerec/tester.html
+- **Android 版は、[Google Play](https://play.google.com/store/apps/details?id=dev.sleightworks.homerec) で公開しています**（iPhone・iPad 版は、App Store での公開の準備を進めています）。モニターの募集は終了しました（ご応募ありがとうございました）: https://sleightworks.github.io/homerec/tester.html
 
 > HomeRec は Sony とは関係の無い、非公式のアプリです。「Sony」「BRAVIA」「Video & TV SideView」は Sony グループの商標です。
 
@@ -30,13 +30,13 @@
 
 ## 動作を確認した機種
 
-- レコーダー: BDZ-FBT2000、BDZ-FBT3000、BDZ-ET2200、BDZ-EW510、BDZ-ZW1900
-- テレビ（ブラビア）: KDL-46W900A、XRJ-50X90J、KJ-55X9000E、KJ-43X83L
+- レコーダー: BDZ-FBT2000、BDZ-FBT3000、BDZ-ET2200、BDZ-EW510、BDZ-ZW1900、BDZ-FBT4200、BDZ-FBW1100、BDZ-ZW1800、BDZ-ZW1000、BDZ-EW1100
+- テレビ（ブラビア）: KDL-46W900A、XRJ-50X90J、KJ-55X9000E、KJ-43X83L、XRJ-65X90J、XRJ-50X90K、KJ-43X85K
 - ホームシアター: BDV-N1WL（リモコンの操作）
 - スマホ・タブレット: Android 9 以上（iPhone・iPad 版は公開の準備中）
 
 機種ごとの確認できたことは [対応機種](https://sleightworks.github.io/homerec/devices.html) にあります。
-確認できた機種は、**モニターの皆さんのご協力で増えています**（BDZ-FBT3000・BDZ-ET2200・BDZ-ZW1900・XRJ-50X90J・KJ-55X9000E・KJ-43X83L は、ご協力くださった方の機器で確認しました）。
+確認できた機種は、**モニターの皆さんのご協力で増えています**（BDZ-FBT2000・BDZ-EW510・KDL-46W900A・BDV-N1WL のほかは、モニターの皆さん・ご協力くださった方の機器で確認しました）。
 
 ### 載っていない機種について
 

@@ -7,7 +7,7 @@
 - SideView との違い: https://sleightworks.github.io/homerec/sideview.html
 - 対応機種: https://sleightworks.github.io/homerec/devices.html
 - 更新履歴: https://sleightworks.github.io/homerec/changes.html
-- **Android 版は、[Google Play](https://play.google.com/store/apps/details?id=dev.sleightworks.homerec) で公開しています**（iPhone・iPad 版は、App Store での公開の準備を進めています）。モニターの募集は終了しました（ご応募ありがとうございました）: https://sleightworks.github.io/homerec/tester.html
+- **Android 版は、いま Google Play での公開を休止し、再開の準備をしています**（iPhone・iPad 版は、App Store での公開の準備を進めています）。モニターの募集は終了しました（ご応募ありがとうございました）: https://sleightworks.github.io/homerec/tester.html
 
 > HomeRec は Sony とは関係の無い、非公式のアプリです。「Sony」「BRAVIA」「Video & TV SideView」は Sony グループの商標です。
 

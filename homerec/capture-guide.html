@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PCAPdroid の使い方（通信の記録のお願い） - HomeRec</title>
+<meta name="description" content="HomeRec の開発にご協力くださる方へ。PCAPdroid で、Video &amp; TV SideView と torne mobile の通信を記録する手順です。">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.step { margin: 12px 0 20px; max-width: 360px; }
+.step img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.step figcaption { margin-top: 6px; font-size: .85rem; color: var(--sub); }
+main h2 + ol > li, main ol > li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="../assets/homerec-icon.png" alt="" width="32" height="32">HomeRec</a>
+  <nav>
+    <a href="./">紹介</a>
+    <a href="howto.html">使い方</a>
+    <a href="devices.html">対応機種</a>
+    <a href="faq.html">よくある質問</a>
+    <a href="contact.html">お問い合わせ</a>
+  </nav>
+  <a class="maker" href="../" aria-label="sleightworks のアプリ一覧"><svg viewBox="0 0 240 48" aria-hidden="true"><g transform="translate(4 4)"><rect x="9" y="2" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3" opacity=".55" transform="rotate(14 22 20)"/><rect x="3" y="4" width="26" height="36" rx="5" fill="currentColor"/><path d="M16 12 L18.4 19.6 L26 22 L18.4 24.4 L16 32 L13.6 24.4 L6 22 L13.6 19.6 Z" class="spark"/></g><text x="50" y="32" font-size="22" letter-spacing=".5" fill="currentColor"><tspan font-weight="300">sleight</tspan><tspan font-weight="800">works</tspan></text></svg></a>
+</div></header>
+<main>
+  <h1>PCAPdroid の使い方</h1>
+  <p class="lead">HomeRec の開発にご協力くださる方へのページです。Video &amp; TV SideView（以下、SideView）と torne mobile の通信を記録して、お送りいただくまでの手順をまとめました。準備は 5 分ほどです。</p>
+
+  <h2>PCAPdroid とは</h2>
+  <p>スマホのアプリが、どのような通信をしているかを記録する無料のアプリです。HomeRec も、この方法で SideView の通信を調べながら開発してきました。</p>
+  <ul>
+    <li>記録は、お使いのスマホの中だけに保存されます。ご自身で送るまで、外には出ません</li>
+    <li>記録するのは、選んだアプリの通信だけです。今回は SideView と torne mobile の 2 つを選びます</li>
+  </ul>
+
+  <h2>1. PCAPdroid を入れる</h2>
+  <p>似た名前のアプリと間違えないように、次のボタンから開いてください。</p>
+  <p class="buttons"><a class="button" href="https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture">Google Play で PCAPdroid を開く</a></p>
+  <p>アプリの名前が「<strong>PCAPdroid - network monitor</strong>」、その下の開発者の名前が「<strong>Emanuele Faranda</strong>」なら、正しいアプリです。有料の機能もありますが、購入は要りません。</p>
+
+  <h2>2. 準備をする（最初の 1 回だけ）</h2>
+  <ol>
+    <li>PCAPdroid を開きます。最初の説明は、左下の「スキップ」で飛ばせます。通知の送信を聞かれたら「許可」を押します</li>
+    <li>「なし（トラフィックはダンプされません）」を押し、「<strong>PCAP ファイル</strong>」を選びます</li>
+    <li>「<strong>対象アプリ</strong>」の文字を押し、一覧から「<strong>torne® mobile</strong>」と「<strong>Video &amp; TV SideView</strong>」を探して、右のスイッチをオンにします</li>
+    <li>左上の「←」で戻ります。「対象アプリ」の下に、2 つのアプリの名前が出ていれば準備完了です</li>
+  </ol>
+  <p class="note">一覧は、数字・アルファベット・日本語の順に並んでいます。スイッチをオンにしたアプリは、一覧のいちばん上へ移ります。2 つ目をオンにしたら、一覧を上まで戻して、この 2 つだけがオンになっていることを確認してください。</p>
+  <div class="shots">
+    <figure class="step"><img src="../assets/capture/main.png" width="720" height="881" alt="PCAPdroid の最初の画面。「なし」と「対象アプリ」に赤い枠" loading="lazy"><figcaption>「なし」と「対象アプリ」を、順に押します</figcaption></figure>
+    <figure class="step"><img src="../assets/capture/file.png" width="720" height="527" alt="保存の形を選ぶ窓。「PCAP ファイル」に赤い枠" loading="lazy"><figcaption>「PCAP ファイル」を選びます</figcaption></figure>
+    <figure class="step"><img src="../assets/capture/apps.png" width="720" height="276" alt="対象アプリの一覧。torne mobile と Video &amp; TV SideView のスイッチがオン" loading="lazy"><figcaption>2 つだけがオンになっていれば正解です</figcaption></figure>
+  </div>
+
+  <h2>3. 記録を始める</h2>
+  <p><strong>SideView と torne mobile を開く前に</strong>、記録を始めてください。</p>
+  <ol>
+    <li>PCAPdroid の右上の「▶」を押します</li>
+    <li>初めてのときは、確認の窓が 2 つ続けて出ます。どちらも「OK」を押します</li>
+    <li>「▶」が「■」に変われば、記録が始まっています</li>
+  </ol>
+  <p class="note">PCAPdroid は、VPN のしくみを使って、スマホの中で通信を記録します。外の VPN サーバーにはつなぎません。ほかの VPN 型のアプリをお使いのときは、記録のあいだ、そちらが止まります。</p>
+  <div class="shots">
+    <figure class="step"><img src="../assets/capture/start.png" width="720" height="881" alt="準備ができた画面。右上の開始のボタンに赤い枠" loading="lazy"><figcaption>右上の「▶」を押します</figcaption></figure>
+    <figure class="step"><img src="../assets/capture/ok.png" width="720" height="373" alt="VPN について説明する窓。「OK」に赤い枠" loading="lazy"><figcaption>1 つ目の窓</figcaption></figure>
+    <figure class="step"><img src="../assets/capture/vpn.png" width="720" height="430" alt="「接続リクエスト」の窓。「OK」に赤い枠" loading="lazy"><figcaption>2 つ目の窓</figcaption></figure>
+  </div>
+
+  <h2>4. SideView と torne mobile を使う</h2>
+  <p>記録を始めたまま、次の順にお願いします。<strong>途中で記録を止める必要はありません</strong>。HomeRec も、記録したまま使えます。</p>
+  <ol>
+    <li><strong>SideView</strong> で、5 分ほどの番組を 1 つ、nasne に予約します</li>
+    <li><strong>torne mobile</strong> で、別の 5 分ほどの番組を 1 つ、nasne に予約します</li>
+    <li>それぞれの番組が終わって 5 分ほどしたら、<strong>HomeRec</strong> の予約一覧と録画一覧を開き、録画が終わっているかを見ます</li>
+    <li>そのほかは、SideView と torne mobile を自由にお使いください</li>
+  </ol>
+  <p class="note">番組は、どちらも <strong>10 分以上先に始まるもの</strong>で、2 つの時間が重ならないように選んでください。録画が終わらないこともありますので、大切な番組の予約が近くにない時間にお願いします。止まらないときは、torne mobile で止めてください。</p>
+  <p>記録しているあいだは、次のことをお控えください。</p>
+  <ul>
+    <li><strong>動画の視聴・再生</strong>（動画の中身まで記録され、ファイルがとても大きくなります）</li>
+    <li><strong>ログインや、機器の登録のやり直し</strong>（大切な情報が記録に入らないようにするためです）</li>
+  </ul>
+
+  <h2>5. 記録を止めて、送る</h2>
+  <ol>
+    <li>PCAPdroid を開き、右上の「■」を押します</li>
+    <li>「トラフィックをファイルに保存しました」と出たら、ファイルを送ります。送り方は、下の 2 つのどちらでもかまいません</li>
+    <li>HomeRec の動作ログも、同じように送ります（設定 →「ヘルプと情報」→「動作ログ」から共有）</li>
+  </ol>
+  <div class="shots">
+    <figure class="step"><img src="../assets/capture/running.png" width="720" height="735" alt="記録中の画面。右上の終了のボタンに赤い枠" loading="lazy"><figcaption>右上の「■」を押します。まん中の数字は、記録の大きさです</figcaption></figure>
+    <figure class="step"><img src="../assets/capture/saved.png" width="720" height="193" alt="保存したことを知らせる窓。「共有」に赤い枠" loading="lazy"><figcaption>ファイル名の横に、大きさが出ます</figcaption></figure>
+  </div>
+  <h3>メールで送る（20 MB まで）</h3>
+  <p>「<strong>共有</strong>」を押し、メールのアプリを選んで送ります。新しいメールになってもかまいません。</p>
+  <h3>Google ドライブに入れる（20 MB を超えるときは、こちら）</h3>
+  <ol>
+    <li>「OK」を押して、窓を閉じます</li>
+    <li>お送りしたメールにある、Google ドライブのリンクを開きます</li>
+    <li>「＋」→「アップロード」と進み、「ダウンロード」の中の「PCAPdroid」フォルダーから、ファイルを選びます</li>
+    <li>入れ終わったら、メールでひとことお知らせください</li>
+  </ol>
+  <p class="note">このリンクは、ご協力くださる方の Google アカウントでだけ開けます。入れていただいたファイルを、ほかの方が見ることはできません。</p>
+  <h3>うまくいかないとき</h3>
+  <ul>
+    <li>窓を閉じてしまっても、ファイルは、スマホの「ダウンロード」の中の「PCAPdroid」フォルダーに残っています</li>
+    <li>途中で記録が止まっていたときは、もう一度「▶」で始めてください。ファイルが分かれますが、どちらもお送りいただければ大丈夫です</li>
+  </ul>
+
+  <h2>記録に入るもの</h2>
+  <p>番組名、ご自宅の機器の名前・番号・アドレス、SideView と torne mobile で行った操作などが入ります。<strong>お送りいただいても問題のない範囲で操作してください</strong>。いただいたファイルは、HomeRec の開発のためだけに使います。中身を調べるときに、AI（Anthropic の Claude）でも読みます。</p>
+
+  <h2>終わったら</h2>
+  <p>お送りいただいたあとは、スマホの中のファイルも、PCAPdroid も、消してかまいません。</p>
+  <p>分からないことがあれば、途中の画面のままで大丈夫ですので、メールでお気軽にお知らせください。</p>
+</main>
+<footer class="site-footer"><div class="inner">
+  <a href="changes.html">更新履歴</a> ・ <a href="notices.html">お知らせの履歴</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="contact.html">お問い合わせ</a> ・ <a href="https://note.com/sleightworks">開発のお話（note）</a> ・ <a href="https://x.com/sleightworks">X（@sleightworks）</a> ・ <a href="../">sleightworks のアプリ</a><br>
+  HomeRec は個人の開発者が作っている非公式のアプリで、Sony グループとは関係ありません。「Sony」「BRAVIA」「Video &amp; TV SideView」は Sony グループの商標です。<br>
+  © sleightworks
+</div></footer>
+</body>
+</html>
